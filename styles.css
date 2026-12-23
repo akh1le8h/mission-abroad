@@ -229,3 +229,14 @@ h3 { font-size: 1.02rem; font-weight: 650; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Target year */
+.seg.years { margin-top: 0; }
+.seg.years button { padding: 7px 14px; font-variant-numeric: tabular-nums; }
+.seg.years button[aria-pressed="true"] { background: var(--ink); color: var(--paper); box-shadow: none; }
+.d-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 28px; }
+.d-top .back { margin: 0; }
+.approx { text-decoration: underline dotted; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+.dl.approx-tile .days { font-size: 1.6rem; color: var(--ink-2); }
+.card.missed { opacity: .6; }
+.card.missed:hover { opacity: 1; }
