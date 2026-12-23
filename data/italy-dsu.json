@@ -1,0 +1,180 @@
+{
+ "id": "italy-dsu",
+ "name": "Italy Regional DSU Scholarships (Diritto allo Studio)",
+ "country": "Italy",
+ "region_label": "Lombardy · Lazio · Piedmont · Emilia-Romagna",
+ "card_line": "Need-based regional grants: yearly cash, free meals, fee waiver and housing at Italian public universities.",
+ "level": "Any degree level, renewed yearly (Master's: 2 years)",
+ "funding": "Mostly funded",
+ "funding_note": "Gives a yearly cash grant, a daily free meal and tuition exemption, but housing in residences is deducted from the grant and the amount falls as family income rises.",
+ "stipend": "€5,028–€7,419/year cash + free meal (UniMi, off-campus, 2026/27)",
+ "covers": [
+  {
+   "item": "Cash grant",
+   "detail": "University of Milan 2026/27, off-campus: €7,419 (ISEE up to €13,443.97), €6,343 or €5,028 in higher bands, plus a free daily meal (totals €8,248 / €7,172 / €5,857). Lazio DiSCo 2026/27 off-campus base: €6,571.11 plus meals worth €600. EDISU Piemonte 2026/27 off-campus: up to €8,455.33."
+  },
+  {
+   "item": "Tuition",
+   "detail": "UniMi winners are exempt from the second fee instalment (partial winners 50%). EDISU Piemonte: exemption or refund of tuition and regional tax once merit is met. Lazio DiSCo refunds the regional tax automatically."
+  },
+  {
+   "item": "Meals",
+   "detail": "Free canteen meals (UniMi: one free midday meal Monday to Saturday; Lazio: two free daily meals)."
+  },
+  {
+   "item": "Housing",
+   "detail": "Places in university residences; in Lombardy the regional flat housing rate is deducted from the grant. Off-campus rate needs a paid lease of at least 10 months."
+  },
+  {
+   "item": "Mobility",
+   "detail": "UniMi adds an international mobility allowance of €600/month for up to 10 months if you go on exchange."
+  },
+  {
+   "item": "Travel and insurance",
+   "detail": "Not covered."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "No entry grade for first-year Master's students; the grant is assessed on income. Merit is checked afterwards: UniMi needs 20 credits by 10 August 2027 (23 for limited-access courses); EDISU 20 credits; PoliMi 35 credits (Engineering) or 40 (Design) for first-semester starters. Missing it means losing the second instalment or repaying."
+  },
+  {
+   "item": "Income",
+   "detail": "UniMi 2026/27: ISEE up to €26,887.93 and ISPE up to €58,452.06. Lazio: ISEE up to €28,339.88 and ISPE up to €61,608.48. EDISU: ISEE up to €26,306.25 and ISPE up to €57,187.53."
+  },
+  {
+   "item": "Family income abroad",
+   "detail": "Non-EU students with family abroad use an 'ISEE parificato'. Documents: family composition certificate, previous year's income of every member, property and savings at 31 December with square metres, legalised and translated into Italian by the Italian Embassy or Consulate. Lazio rejects self-declarations; PoliMi processes them only through its partner CAF."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required."
+  },
+  {
+   "item": "Language",
+   "detail": "None for the grant; the course sets it (UniMi Computer Science has a compulsory B2 English course)."
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit stated."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required for the grant."
+  },
+  {
+   "item": "Enrolment",
+   "detail": "You must be admitted and enrolled at a public university in that region; the grant follows the university's region."
+  }
+ ],
+ "academic_min": "No entry % (merit = credits earned after enrolment)",
+ "above_70": false,
+ "cycle": {
+  "intake": "Sept 2027 (a.y. 2027/28)",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Apply for admission to an Italian public Master's and complete Universitaly visa pre-enrolment.",
+  "Collect family income, property and composition documents and have them legalised and translated by the Italian Embassy or Consulate in India.",
+  "When the regional call opens (2026/27 calls opened June–July 2026), apply online to the agency or university, for both grant and housing.",
+  "File the ISEE parificato at a recognised CAF by the deadline (Lazio for 2026/27: 10 December 2026).",
+  "Sign a lease of at least 10 months if not in a residence, to get the off-campus rate.",
+  "Earn the required credits by 10 August of the first year to keep the full grant."
+ ],
+ "programs": [
+  {
+   "institute": "University of Milan (Università degli Studi di Milano)",
+   "city": "Milan",
+   "course": "Computer Science (LM-18) – Interaction and Multimedia pillar: AI for Video Games, 3D Video Games, Online Game Design, Real-Time Graphics Programming",
+   "duration": "2 years (120 ECTS)",
+   "language": "English and Italian (per course)",
+   "tuition": "First instalment €146; second instalment fixed by country group (max €3,204 or €4,101.12, 2026/27); DSU winners exempt from the second",
+   "entry": "Degree in Computer Science (L-31), or at least 48 credits in computer science (INF/01 or ING-INF/05) and 12 in mathematics",
+   "link": "https://www.unimi.it/en/education/master-programme/computer-science-master",
+   "note": "2026/27 admission window was 22 Jan to 30 Oct 2026; DSU via UniMi's regional call."
+  },
+  {
+   "institute": "Politecnico di Milano",
+   "city": "Milan (Leonardo campus)",
+   "course": "MSc Computer Science and Engineering – Games, Entertainment and Learning track",
+   "duration": "2 years (120 ECTS)",
+   "language": "English",
+   "tuition": "€157.04 to €3,943.04 per year (2026/27)",
+   "entry": "Bachelor's with fundamental courses in computer science, basic sciences and engineering; minimum grade average required; extra courses often assigned",
+   "link": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
+   "note": "DSU via PoliMi's own call (2026/27 first-year deadline 5 Aug 2026)."
+  },
+  {
+   "institute": "Politecnico di Torino",
+   "city": "Turin",
+   "course": "Cinema and Media Engineering (Master's) – includes designing and developing online and offline games",
+   "duration": "2 years",
+   "language": "Italian",
+   "tuition": "Unconfirmed",
+   "entry": "Unconfirmed",
+   "link": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering",
+   "note": "Taught in Italian; DSU via EDISU Piemonte."
+  }
+ ],
+ "fit": "Suits applicants from modest-income families, since the grant is need-based with no grade cut-off. Italy's public English-taught game options sit inside computer science Master's asking for about 48 computer science credits, which non-computing graduates usually lack. The family income paperwork through the Italian Consulate also takes months.",
+ "sources": [
+  {
+   "label": "Lazio DiSCo – 2026/27 call (English)",
+   "url": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf"
+  },
+  {
+   "label": "University of Milan – regional scholarships",
+   "url": "https://www.unimi.it/en/study/financial-support/regional-scholarships"
+  },
+  {
+   "label": "University of Milan – 2026/27 regional scholarship call (Italian)",
+   "url": "https://www.unimi.it/sites/default/files/2026-07/Bando_Borse_regionali%202026-27_IT_0.pdf"
+  },
+  {
+   "label": "Politecnico di Milano – DSU call 2026/27 (Italian)",
+   "url": "https://www.polimi.it/fileadmin/user_upload/studenti/tasse-borse-agevolazioni-economiche/dsu/bando_2026-2027/Bando_Benefici_DSU_2026-2027.pdf"
+  },
+  {
+   "label": "EDISU Piemonte – first-year step by step 2026/27",
+   "url": "https://www.edisu.piemonte.it/sites/default/files/schede-informative-borse-e-contributi-documenti/bando-20262027/Step_by_step_Primi_anni_2026_27.pdf"
+  },
+  {
+   "label": "University of Milan – fees 2026/27",
+   "url": "https://www.unimi.it/en/study/bachelor-and-master-study/fees-and-how-pay-them/fees-2026/2027"
+  },
+  {
+   "label": "Politecnico di Milano – fees",
+   "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes"
+  },
+  {
+   "label": "University of Milan – Computer Science master",
+   "url": "https://www.unimi.it/en/education/master-programme/computer-science-master"
+  },
+  {
+   "label": "University of Milan – Online Game Design course",
+   "url": "https://www.unimi.it/en/education/degree-programme-courses/2026/online-game-design-0"
+  },
+  {
+   "label": "Politecnico di Milano – Computer Science and Engineering",
+   "url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering"
+  },
+  {
+   "label": "Politecnico di Torino – Cinema and Media Engineering",
+   "url": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering"
+  }
+ ],
+ "unconfirmed": [
+  "2027/28 call opening and deadline dates for every region (calls are usually published in summer).",
+  "ER.GO Emilia-Romagna 2026/27 amounts and deadlines (official pages could not be read).",
+  "Politecnico di Milano DSU amounts, income limits and tuition exemption for 2026/27 (call deferred to a Lombardy Region decision).",
+  "Lazio DiSCo merit requirement for first-year Master's students and whether it gives a tuition exemption.",
+  "Which country fee group India is in at the University of Milan.",
+  "Whether India is on the MUR list of particularly poor countries (simpler income documents).",
+  "Admission windows for 2027/28 at University of Milan and Politecnico di Milano.",
+  "Politecnico di Torino Cinema and Media Engineering tuition and entry rules.",
+  "Lazio DiSCo's document gives two different 15% ISEE thresholds (€13,974.30 and €14,169.94)."
+ ]
+}

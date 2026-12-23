@@ -1,0 +1,135 @@
+{
+ "id": "csc-china",
+ "name": "Chinese Government Scholarship (CSC)",
+ "country": "China",
+ "region_label": "East Asia",
+ "card_line": "Full CSC award: tuition, campus housing, insurance and CNY 3,000 a month for an English-taught Master's.",
+ "level": "Master's (usually 2 years); also bachelor's via the bilateral route",
+ "funding": "Fully funded",
+ "funding_note": "The full Chinese Government Scholarship waives tuition and gives free on-campus housing (or a housing subsidy), comprehensive medical insurance and a monthly stipend. Partial awards also exist, so check which one is offered. Airfare is not listed as covered on the pages read.",
+ "stipend": "CNY 3,000 per month for Master's (CNY 2,500 bachelor's, CNY 3,500 doctoral)",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Waived"
+  },
+  {
+   "item": "Housing",
+   "detail": "Free university dormitory (usually twin room), or CNY 700 per month subsidy for Master's students if off-campus living is allowed"
+  },
+  {
+   "item": "Monthly stipend",
+   "detail": "CNY 3,000 per month for Master's students"
+  },
+  {
+   "item": "Insurance",
+   "detail": "Comprehensive medical insurance"
+  },
+  {
+   "item": "Travel",
+   "detail": "Unconfirmed: airfare not listed as covered on the official pages read"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Bachelor's degree or equivalent with 'excellent academic performance'; CSC sets no percentage. Each university sets its own bar (e.g. Tongji Master of Design asks for a lower second class or above)."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required by CSC; Tongji prefers 2 years for its Master of Design"
+  },
+  {
+   "item": "Language",
+   "detail": "English-taught programmes: IELTS or TOEFL as the university requires (e.g. CUC: IELTS 6.5 / TOEFL iBT 85; Tongji: IELTS 6.0 / TOEFL iBT 80). Chinese-taught: HSK 4 or above."
+  },
+  {
+   "item": "Age",
+   "detail": "Master's applicants generally no older than 35"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Depends on programme; Tongji Master of Design asks for a portfolio up to 20 pages"
+  }
+ ],
+ "academic_min": "No CSC percentage; set by each university",
+ "above_70": null,
+ "cycle": {
+  "intake": "September 2027",
+  "opens": "Unconfirmed (university rounds usually open before Spring Festival; Tongji's CSC round for 2026 ran 25 Oct–20 Dec 2025)",
+  "deadline": "Unconfirmed (CUC says degree deadlines are usually April or May)",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Pick an English-taught programme at a university that hosts CSC scholars.",
+  "Apply through the university route (Type B / Chinese University Program) on the university's online system, or through India's dispatching authority for the bilateral route (Type A).",
+  "Complete the CSC online application at campuschina.org with the university's agency number.",
+  "Upload degree certificate, transcripts, study plan, two recommendation letters, English test score, physical examination form and portfolio where asked.",
+  "Apply in the university's CSC round, which can be as early as October to December for September entry."
+ ],
+ "programs": [
+  {
+   "institute": "Communication University of China (CUC)",
+   "city": "Beijing",
+   "course": "Master's Program in New Media: Creativity and Technology (MA in New Media)",
+   "duration": "2 years",
+   "language": "English",
+   "tuition": "Waived under full CSC",
+   "entry": "Bachelor's, IELTS 6.5 / TOEFL iBT 85",
+   "link": "https://en.cuc.edu.cn/2157/list.htm",
+   "note": "Combines new media technology with communication theory; CUC takes CSC Type A and Type B scholars"
+  },
+  {
+   "institute": "Communication University of China (CUC)",
+   "city": "Beijing",
+   "course": "Master's Program of Film and Television Production (MFA in Radio and Television)",
+   "duration": "2 years",
+   "language": "English",
+   "tuition": "Waived under full CSC",
+   "entry": "Bachelor's, IELTS 6.5 / TOEFL iBT 85",
+   "link": "https://en.cuc.edu.cn/2157/list.htm",
+   "note": "Fiction and documentary production; closer to film than games"
+  },
+  {
+   "institute": "Tongji University, College of Design and Innovation",
+   "city": "Shanghai",
+   "course": "Master of Design: Design Thinking and Sustainable Future",
+   "duration": "2 years (max 4)",
+   "language": "English",
+   "tuition": "Waived under full CSC",
+   "entry": "Bachelor's in design or related area, lower second class or above, portfolio up to 20 pages, IELTS 6.0 / TOEFL iBT 80",
+   "link": "https://tjdi.tongji.edu.cn/uploadfile/file/202512/2917669847198643568.pdf",
+   "note": "CSC offered in Round 1; a non-design bachelor's may weaken the application"
+  }
+ ],
+ "fit": "Suits applicants open to new media and design rather than pure game development, since China has very few English-taught games Master's. It is fully funded and flexible on grades, though most strong programmes ask for 80%+ (Tsinghua SIGS asks 82/100) and airfare is not covered.",
+ "sources": [
+  {
+   "label": "Study in China – Introduction to Chinese Government Scholarships",
+   "url": "https://studychina.chinaservicesinfo.com/s/202508/06/WS6131d0f1498e6a12c1205424/introduction-to-chinese-government-scholarships.html"
+  },
+  {
+   "label": "CUC International Student Admissions Q&A",
+   "url": "https://icuc.cuc.edu.cn/2026/0204/c7289a266930/page.htm"
+  },
+  {
+   "label": "CUC – Master's programs taught in English",
+   "url": "https://en.cuc.edu.cn/2157/list.htm"
+  },
+  {
+   "label": "Tongji D&I – Master of Design admissions (PDF)",
+   "url": "https://tjdi.tongji.edu.cn/uploadfile/file/202512/2917669847198643568.pdf"
+  },
+  {
+   "label": "General Requirements of 2026–2027 CSC Application (VUB copy, PDF)",
+   "url": "https://www.vub.be/sites/default/files/2025-12/2.General%20Requirements%20of%202026-2027%20Chinese%20Government%20Scholarship%20Application.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "2027 application opening and closing dates at CUC and Tongji",
+  "Whether India currently has an active Type A bilateral channel",
+  "Whether airfare is covered",
+  "CUC tuition fees and minimum grades for its English-taught Master's",
+  "Whether a non-design bachelor's meets Tongji's 'design or related area' requirement"
+ ]
+}

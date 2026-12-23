@@ -1,0 +1,128 @@
+{
+ "id": "brunei-bdgs",
+ "name": "Brunei Darussalam Government Scholarship (BDGS)",
+ "country": "Brunei",
+ "region_label": "Southeast Asia",
+ "card_line": "Brunei government award with tuition, housing, flights and BND 650 a month; UTB offers game development.",
+ "level": "Bachelor's, diploma or Master's",
+ "funding": "Fully funded",
+ "funding_note": "Covers programme fees, a room in the university residential college, one economy flight each way, comprehensive insurance and monthly personal and meal allowances, plus a yearly book allowance. No family allowances.",
+ "stipend": "BND 500 personal + BND 150 meals per month; BND 600 books per year",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Exempt from acceptance, examination, registration and orientation fees for the whole programme"
+  },
+  {
+   "item": "Housing",
+   "detail": "Residential college of the university or polytechnic (no family housing)"
+  },
+  {
+   "item": "Monthly allowance",
+   "detail": "BND 500 personal allowance and BND 150 meals allowance"
+  },
+  {
+   "item": "Books",
+   "detail": "BND 600 per year"
+  },
+  {
+   "item": "Travel",
+   "detail": "One economy ticket to Brunei and one home after completion; baggage shipment home up to BND 500 for non-ASEAN scholars"
+  },
+  {
+   "item": "Insurance",
+   "detail": "Comprehensive insurance for the scholarship period"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Unconfirmed: the MFA page sets no percentage; each university's own entry rules apply (UTB Digital Media asks for A-Level/IB-equivalent results, Maths and English)"
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required"
+  },
+  {
+   "item": "Language",
+   "detail": "GCE O Level English credit 6, IGCSE English grade C, IELTS 6.0 or TOEFL 550"
+  },
+  {
+   "item": "Age",
+   "detail": "Under 25 for diploma and bachelor's, under 35 for Master's, on 1 July of the start year"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required by the scholarship"
+  }
+ ],
+ "academic_min": "Not stated by MFA; set by each university",
+ "above_70": null,
+ "cycle": {
+  "intake": "July/August 2027 (2027/2028 session)",
+  "opens": "Unconfirmed (the MFA lists the 2027/2028 call with an application portal; the 2026/2027 call opened 15 December 2025)",
+  "deadline": "Unconfirmed (the 2026/2027 call closed 15 February 2026)",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Fill in the online BDGS application on the Ministry of Foreign Affairs portal.",
+  "Apply separately to the university as well (UTB: apply.utb.edu.bn; UBD: apply.ubd.edu.bn).",
+  "Upload ID, certified academic records, birth certificate, passport copy, English test result and two reference letters.",
+  "Be ready for a possible interview or a written English, Malay or Arabic test."
+ ],
+ "programs": [
+  {
+   "institute": "Universiti Teknologi Brunei (UTB), School of Computing and Informatics",
+   "city": "Bandar Seri Begawan",
+   "course": "BSc (Hons) Digital Media – Major in Game Development",
+   "duration": "3 years",
+   "language": "Unconfirmed (English proficiency required)",
+   "tuition": "Covered by BDGS",
+   "entry": "Maths and English O Level credit 6 (or IELTS 6.0), plus A-Level/IB 24+/Level 5 computing diploma; mature candidates assessed case by case",
+   "link": "https://www.utb.edu.bn/academics/school-of-computing-and-informatics/undergraduate-programmes/creative-computing-cc/courses/bachelor-of-science-honours-digital-media-major-in-digital-content-design-or-major-in-game-development",
+   "note": "Covers serious games, virtual environments and game programming"
+  },
+  {
+   "institute": "Universiti Brunei Darussalam (UBD)",
+   "city": "Bandar Seri Begawan",
+   "course": "BA Design & Creative Industries",
+   "duration": "Unconfirmed",
+   "language": "Unconfirmed",
+   "tuition": "Covered by BDGS",
+   "entry": "Unconfirmed",
+   "link": "https://fass.ubd.edu.bn/majors/dci-gb.html",
+   "note": "Option modules include Game Design, Introduction to Animation, CGI and transmedia production"
+  }
+ ],
+ "fit": "Suits applicants under 25 who want a fully funded game development degree with no stated grade floor. It is a second bachelor's, not a Master's, Brunei's game industry is small, and the 2027/2028 dates must be checked on the MFA portal.",
+ "sources": [
+  {
+   "label": "Brunei MFA – BDGS 2026/2027 details",
+   "url": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx"
+  },
+  {
+   "label": "Brunei MFA – Scholarship page (2027/2028 call)",
+   "url": "https://www.mfa.gov.bn/pages/scholarship.aspx"
+  },
+  {
+   "label": "UTB – BSc (Hons) Digital Media, Game Development major",
+   "url": "https://www.utb.edu.bn/academics/school-of-computing-and-informatics/undergraduate-programmes/creative-computing-cc/courses/bachelor-of-science-honours-digital-media-major-in-digital-content-design-or-major-in-game-development"
+  },
+  {
+   "label": "UBD – Design & Creative Industries",
+   "url": "https://fass.ubd.edu.bn/majors/dci-gb.html"
+  },
+  {
+   "label": "India Ministry of Education – Brunei scholarship public notice 2026–27 (PDF)",
+   "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/Public_Notice_Brunei_Darussalam_Scholarship_2026_27.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "2027/2028 opening and closing dates",
+  "Academic minimum (none stated by MFA)",
+  "Whether UTB accepts Indian Class 12 results and an existing degree for entry",
+  "Language of instruction at UTB and UBD",
+  "Duration of the UBD BA",
+  "Contents of India's Ministry of Education notice (page could not be read)"
+ ]
+}

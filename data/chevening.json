@@ -1,0 +1,204 @@
+{
+ "id": "chevening",
+ "name": "Chevening Scholarship",
+ "country": "United Kingdom",
+ "region_label": "United Kingdom",
+ "card_line": "UK government award for a fully paid one-year Master's, aimed at future leaders with work experience.",
+ "level": "Master's (1 year)",
+ "funding": "Fully funded",
+ "funding_note": "Pays full tuition, a monthly living stipend, return economy flights, visa fee and allowances; stipend amounts appear only in the award letter.",
+ "stipend": "Unconfirmed",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Paid in full for an eligible one-year taught Master's (a £22,000 cap applies only to MBA awards)."
+  },
+  {
+   "item": "Monthly stipend",
+   "detail": "Covers accommodation and living costs; higher rate in London. Amounts are not published and are set in the Final Award Letter."
+  },
+  {
+   "item": "Travel",
+   "detail": "Economy return travel to the UK by an approved route, plus a travel top-up allowance for Chevening events outside London."
+  },
+  {
+   "item": "Visa",
+   "detail": "Cost of the entry clearance (visa) application; TB test up to £75 if required."
+  },
+  {
+   "item": "Allowances",
+   "detail": "Arrival allowance and homeward departure allowance (amounts not published)."
+  },
+  {
+   "item": "Network",
+   "detail": "Engagement programme with other scholars, alumni, the FCDO and partner organisations."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "An undergraduate degree that qualifies for UK postgraduate entry, typically equivalent to a UK upper second-class (2:1) honours degree. Undergraduate studies must be finished at least two years before the application deadline."
+  },
+  {
+   "item": "Work experience",
+   "detail": "At least two years (2,800 hours) gained after completing the undergraduate degree, per the current eligibility page. Full-time, part-time, voluntary, internships, freelancing and self-employment count; up to 15 work periods can be combined."
+  },
+  {
+   "item": "Language",
+   "detail": "No English rule on the Chevening eligibility page; each university sets its own (e.g. IELTS 6.5)."
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit stated."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required by Chevening; most game design courses ask for one."
+  },
+  {
+   "item": "Course choices",
+   "detail": "Apply to three different eligible UK courses and hold at least one unconditional offer by the deadline in the timeline."
+  },
+  {
+   "item": "Return home",
+   "detail": "Must return to India for at least two years after the award; otherwise all funds must be repaid."
+  },
+  {
+   "item": "Not eligible",
+   "detail": "British or dual British citizens, UK residents, past UK-government-funded scholars, and employees or recent ex-employees of the British Council or UK government."
+  }
+ ],
+ "academic_min": "Typically UK 2:1 equivalent (no fixed %)",
+ "above_70": false,
+ "cycle": {
+  "intake": "Sept/Oct 2027 (2027/28 cycle)",
+  "opens": "4 August 2026",
+  "deadline": "6 October 2026",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Finish the bachelor's degree, then build 2,800 hours of post-degree work experience.",
+  "Pass the eligibility checker on chevening.org to unlock the form.",
+  "Choose three eligible one-year UK Master's courses and apply to them.",
+  "Complete the online application with four essays on leadership, networking, study plans and career plan, plus references.",
+  "If shortlisted, attend an interview at the British High Commission or a Deputy High Commission in India.",
+  "Secure at least one unconditional offer by the deadline to receive the final award."
+ ],
+ "programs": [
+  {
+   "institute": "University of the Arts London – London College of Communication",
+   "city": "London",
+   "course": "MA Games Design",
+   "duration": "12 months, full-time (from 2027/28)",
+   "language": "English",
+   "tuition": "£31,510 (international, 2027/28)",
+   "entry": "Honours degree or equivalent in a design-related subject; related backgrounds or industry experience considered; portfolio and project proposal; basic coding; IELTS 6.5 (5.5 each)",
+   "link": "https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc",
+   "note": "Accepts prior experiential learning (APEL) in exceptional cases."
+  },
+  {
+   "institute": "Falmouth University – The Games Academy",
+   "city": "Penryn, Cornwall",
+   "course": "MA Game Design",
+   "duration": "1 year, full-time, on campus",
+   "language": "English",
+   "tuition": "£19,950 (international, Sept 2027)",
+   "entry": "Typically 2:2 or equivalent experience; digital portfolio of about three pieces; IELTS 6.5 (6.0 speaking, 5.5 others)",
+   "link": "https://www.falmouth.ac.uk/game-design-ma",
+   "note": "Acceptance fee of £500–£2,500 deducted from tuition."
+  },
+  {
+   "institute": "Abertay University",
+   "city": "Dundee, Scotland",
+   "course": "Professional Masters in Games Development (MProf)",
+   "duration": "12 months, full-time (Sept start)",
+   "language": "English",
+   "tuition": "£19,950 (international, 2027/28)",
+   "entry": "2:1 in art, code, design, production or audio; 2:2 considered with a strong Portfolio of Evidence; personal statement",
+   "link": "https://www.abertay.ac.uk/studying/postgraduate/mprof-professional-masters-in-games-development",
+   "note": "Studio-style course with coding, art, design, audio and production roles."
+  },
+  {
+   "institute": "Goldsmiths, University of London",
+   "city": "London",
+   "course": "MA Games and Playful Design",
+   "duration": "1 year, full-time",
+   "language": "English",
+   "tuition": "£21,850 (international, 2027/28)",
+   "entry": "Degree of at least second-class standard; two creative projects; IELTS 6.5 (6.0 each); strong practitioners considered in exceptional cases",
+   "link": "https://www.gold.ac.uk/pg/ma-games-playful-design/",
+   "note": "Applications open from October for September entry."
+  },
+  {
+   "institute": "University of Liverpool",
+   "city": "Liverpool",
+   "course": "Game Design MA",
+   "duration": "12 months, full-time",
+   "language": "English",
+   "tuition": "£29,000 (international, 2027/28)",
+   "entry": "2:2 or equivalent in a related subject (e.g. Computer Science, Media Production); non-traditional applicants may interview or send work; IELTS 6.5 (5.5 each)",
+   "link": "https://www.liverpool.ac.uk/courses/game-design-ma/2027",
+   "note": "International applications close 23 August 2027; content under review for 2027."
+  }
+ ],
+ "fit": "Suits graduates with real work history: current rules want the degree finished at least two years before the deadline and 2,800 hours of work after it, freelancing included. Universities like Falmouth and Liverpool accept a 2:2, so timing matters more than marks. Recent graduates should plan two or more rounds ahead.",
+ "sources": [
+  {
+   "label": "Chevening eligibility criteria",
+   "url": "https://www.chevening.org/resource-hub/guidance/eligibility/"
+  },
+  {
+   "label": "Chevening – work experience requirement explained",
+   "url": "https://www.chevening.org/news/everything-you-need-to-know-about-the-chevening-work-experience-requirement/"
+  },
+  {
+   "label": "Chevening – what the scholarship covers",
+   "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/"
+  },
+  {
+   "label": "Chevening – degree equivalence FAQ",
+   "url": "https://www.chevening.org/faqs/how-can-i-find-out-if-my-degree-is-equivalent-to-a-uk-upper-second-21-honours/"
+  },
+  {
+   "label": "Chevening terms and conditions (Aug 2026)",
+   "url": "https://www.chevening.org/wp-content/uploads/2026/08/Terms-Conditions-Scholarships_-August-2026-1.pdf"
+  },
+  {
+   "label": "GOV.UK – 2027/28 Chevening applications open (India)",
+   "url": "https://www.gov.uk/government/news/applications-open-for-2027-to-2028-chevening-scholarships-to-study-in-the-uk"
+  },
+  {
+   "label": "Business Today – 2027/28 timeline",
+   "url": "https://www.businesstoday.in/nri/story/chevening-scholarship-opens-for-2027-28-who-can-apply-what-it-covers-key-deadline-for-indians-555345-2026-09-14"
+  },
+  {
+   "label": "UAL LCC – MA Games Design",
+   "url": "https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc"
+  },
+  {
+   "label": "Falmouth – MA Game Design",
+   "url": "https://www.falmouth.ac.uk/game-design-ma"
+  },
+  {
+   "label": "Abertay – MProf Games Development",
+   "url": "https://www.abertay.ac.uk/studying/postgraduate/mprof-professional-masters-in-games-development"
+  },
+  {
+   "label": "Goldsmiths – MA Games and Playful Design",
+   "url": "https://www.gold.ac.uk/pg/ma-games-playful-design/"
+  },
+  {
+   "label": "Liverpool – Game Design MA 2027",
+   "url": "https://www.liverpool.ac.uk/courses/game-design-ma/2027"
+  }
+ ],
+ "unconfirmed": [
+  "Monthly stipend amounts (London and outside London) are not published; they appear only in the Final Award Letter.",
+  "Arrival, departure and travel top-up allowance amounts.",
+  "Opening and closing dates for the 2028/29 and later cycles.",
+  "Unconditional offer deadline for 2027/28 (8 July 2027) comes from Business Today, not a Chevening page.",
+  "Percentage equivalent of a UK 2:1 or 2:2 for Indian degrees; set by each university and not read on official pages.",
+  "Whether a distance/open-university (a distance-learning university) degree is accepted; not addressed by Chevening, depends on each university.",
+  "Older Chevening guidance said work before or during the degree counts; the current eligibility page and GOV.UK 2027/28 notice say after the degree. Treat post-degree as the rule."
+ ]
+}

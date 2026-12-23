@@ -1,0 +1,133 @@
+{
+ "id": "digicrea",
+ "name": "Erasmus Mundus DigiCrea – Digital Creativity Arts & Science",
+ "country": "France, Portugal, Poland",
+ "region_label": "Europe",
+ "card_line": "Two-year joint Master's in digital creation across France, Portugal and Poland, no tuition, €1,400 a month.",
+ "level": "Master's (2 years, 120 ECTS, multiple diploma)",
+ "funding": "Fully funded",
+ "funding_note": "Erasmus Mundus scholarship holders get €1,400 a month for 24 months (max €33,600). No student, scholarship holder or not, pays tuition. The allowance is meant to cover travel, visa, installation and living costs, paid into the student's account. About 16 scholarships per cohort.",
+ "stipend": "€1,400 per month for 24 months",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "No tuition fees for any student (scholarship holders and self-funded)"
+  },
+  {
+   "item": "Monthly allowance",
+   "detail": "€1,400 per month for 24 months, up to €33,600 in total"
+  },
+  {
+   "item": "Travel, visa, installation",
+   "detail": "Expected to be paid from the monthly allowance; no separate travel grant stated"
+  },
+  {
+   "item": "Housing",
+   "detail": "Paid by the student from the allowance; no housing provided on the official pages read"
+  },
+  {
+   "item": "Insurance",
+   "detail": "Unconfirmed: not stated on the official financial aid page"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Bachelor's degree of at least 180 ECTS (150 ECTS with a sworn statement of reaching 180 before start). No minimum grade is set on the official pages; transcripts are assessed."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required"
+  },
+  {
+   "item": "Language",
+   "detail": "Certified English at B2 minimum, C1 recommended; all classes taught in English"
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit stated"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Required and weighted most (25%): 3 to 5 numbered works no older than 5 years, with title, description, public link and your role. Also a 2-minute video presentation, two recommendation letters and a science skills document."
+  }
+ ],
+ "academic_min": "No minimum grade set; bachelor's of 180 ECTS required",
+ "above_70": false,
+ "cycle": {
+  "intake": "September 2027 (2027–2029 cohort)",
+  "opens": "16 November 2026",
+  "deadline": "17 February 2027, 11:00 pm French time",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Choose one specialisation: Image (closest to games, 3D and creative code) or Sound-Music.",
+  "Build a portfolio of 3 to 5 recent works with links, roles and descriptions; game builds and interactive projects can be linked.",
+  "Prepare a Europass CV, a 2-minute video presentation, two recommendation letters, an English B2 certificate and a science skills document.",
+  "Apply on the eCandidat portal before 17 February 2027 (portal closes nightly 11 pm to 5:30 am French time).",
+  "Shortlisted candidates get a 15-minute online interview, forecast for 24–31 March 2027."
+ ],
+ "programs": [
+  {
+   "institute": "Université Jean Monnet",
+   "city": "Saint-Étienne, France",
+   "course": "Semester 1 – Master of Arts, Contemporary Creation and New Technologies",
+   "duration": "1 semester (Sep–Jan)",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Bachelor's 180 ECTS, English B2, portfolio",
+   "link": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master.html",
+   "note": "Joint courses: computer science, web technologies, gesture capture, real-time techniques"
+  },
+  {
+   "institute": "Catholic University of Portugal, School of Arts",
+   "city": "Porto, Portugal",
+   "course": "Semester 2 – Master in Sound and Image",
+   "duration": "1 semester (Feb–Jun)",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Part of the joint programme",
+   "link": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master/the-digicrea-consortium.html",
+   "note": "Image track includes 3D visual elements, creative code, VFX"
+  },
+  {
+   "institute": "University of Silesia",
+   "city": "Katowice and Cieszyn, Poland",
+   "course": "Semester 3 – Music in Multimedia",
+   "duration": "1 semester (Oct–Feb)",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Part of the joint programme",
+   "link": "https://us.edu.pl/wydzial/wsne/digital-creativity-art-science-digicrea/",
+   "note": "Semester 4 is an internship, artistic or research project with partners, location chosen by the student"
+  }
+ ],
+ "fit": "Suits creative technologists with a portfolio of real-time, 3D and interactive work: there is no grade floor and no fees, and the portfolio carries most weight. It is a digital art and media degree, not a games degree, and the bachelor's must count as 180 ECTS.",
+ "sources": [
+  {
+   "label": "DigiCrea – How to apply",
+   "url": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/how-to-apply.html"
+  },
+  {
+   "label": "DigiCrea – Financial aid",
+   "url": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/financial-aid.html"
+  },
+  {
+   "label": "DigiCrea – The master",
+   "url": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master.html"
+  },
+  {
+   "label": "University of Silesia – DigiCrea info session (PDF)",
+   "url": "https://us.edu.pl/wydzial/wsne/wp-content/uploads/sites/20/Bez-kategorii/DigiCrea-2026_Info-session.pdf"
+  },
+  {
+   "label": "European Commission – Erasmus Mundus Joint Masters",
+   "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters"
+  }
+ ],
+ "unconfirmed": [
+  "Whether health insurance is included in the scholarship",
+  "Whether a 3-year a distance-learning university bachelor's is accepted as 180 ECTS",
+  "Exact Semester 1–4 dates for the 2027–2029 cohort (dates read were for 2026–2028)"
+ ]
+}

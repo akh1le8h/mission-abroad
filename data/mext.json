@@ -1,0 +1,166 @@
+{
+ "id": "mext",
+ "name": "MEXT Research Student Scholarship (Embassy Recommendation)",
+ "country": "Japan",
+ "region_label": "Japan",
+ "card_line": "Japanese government pays tuition, flights and ¥144,000 a month for graduate study in Japan.",
+ "level": "Research student, then Master's (about 2–2.5 years)",
+ "funding": "Fully funded",
+ "funding_note": "Tuition, entrance and matriculation fees are waived, round-trip economy airfare is paid and a monthly allowance is given; domestic travel and insurance are on you.",
+ "stipend": "¥144,000/month (Master's); ¥143,000/month in preparatory or non-regular period",
+ "covers": [
+  {
+   "item": "Monthly allowance",
+   "detail": "¥143,000 during Japanese preparatory education and non-regular (research student) status; ¥144,000 as a regular Master's student; regional supplement of ¥2,000 or ¥3,000 in some areas."
+  },
+  {
+   "item": "Tuition",
+   "detail": "Entrance exam, matriculation and tuition fees waived (exam fee is yours if not admitted)."
+  },
+  {
+   "item": "Travel",
+   "detail": "Economy ticket to Japan from the nearest international airport; return ticket for graduates going home at the end of the scholarship. Domestic travel, airport taxes, travel insurance and baggage not covered."
+  },
+  {
+   "item": "Japanese preparation",
+   "detail": "First 6 months of non-regular status are Japanese language preparatory education, if the university judges it necessary."
+  },
+  {
+   "item": "Housing",
+   "detail": "Not separately covered; paid from the allowance."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Embassy of Japan in India: humanities and social sciences need a bachelor's in the relevant field with minimum 65%; all other fields (incl. Computer Science/IT) minimum 70%. No GPA conversion given; the MEXT guideline only says performance must reach 'a certain level'."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required for Master's."
+  },
+  {
+   "item": "Language",
+   "detail": "No test score needed; must be willing to learn Japanese. A written Japanese test (used for placement) and English test are part of screening; interview in Japanese or English."
+  },
+  {
+   "item": "Age",
+   "detail": "Born on or after 2 April 1992 (2027 cycle)."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required by MEXT; a field of study and research plan is required. Universities may ask for a portfolio."
+  },
+  {
+   "item": "Degree",
+   "detail": "16 years of schooling, or a 3+ year programme with a bachelor's-equivalent degree; degree and mark sheet by 30 September 2027 (2027 cycle)."
+  }
+ ],
+ "academic_min": "65% (humanities/social sciences) or 70% (other fields)",
+ "above_70": false,
+ "cycle": {
+  "intake": "April or October 2028 (next cycle)",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed (2027 cycle closed 15 May 2026)",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Watch the Embassy of Japan in India page for the 2028 cycle (the 2027 cycle's preliminary form was due 15 May 2026).",
+  "Email the Preliminary Application Form as a Word file under 1 MB to the embassy address given on the page; no supporting documents at this stage.",
+  "If shortlisted, sit the written exam (English and Japanese; 5 July in 2026) and an online interview (16–19 July in 2026).",
+  "Submit the full application: application form, field of study and research plan, recommendation, health certificate, transcripts.",
+  "After embassy selection, get a letter of provisional acceptance from a Japanese professor, then MEXT places you; you start as a research student and sit the Master's entrance exam."
+ ],
+ "programs": [
+  {
+   "institute": "Tokyo University of the Arts – Graduate School of Film and New Media",
+   "city": "Tokyo / Yokohama",
+   "course": "Department of Games and Interactive Arts (Master's)",
+   "duration": "2 years",
+   "language": "Japanese (exams in Japanese)",
+   "tuition": "¥642,960/year + ¥338,400 admission (waived for MEXT scholars)",
+   "entry": "Bachelor's or 16 years of schooling (age-22 screening route); JLPT N1/N2, but MEXT scholarship recipients are exempt; portfolio PDF and research/production plan in Japanese",
+   "link": "https://www.geidai.ac.jp/english/film/games",
+   "note": "Japan's top arts university; game department opened April 2026 with 20 places."
+  },
+  {
+   "institute": "Keio University – Graduate School of Media Design (KMD)",
+   "city": "Yokohama",
+   "course": "Master's Program in Media Design",
+   "duration": "Unconfirmed",
+   "language": "English (all classes)",
+   "tuition": "Unconfirmed",
+   "entry": "No minimum GPA or English score; TOEFL/IELTS/PTE accepted; ¥35,000 application fee",
+   "link": "https://www.kmd.keio.ac.jp/admissions",
+   "note": "From AY2027 KMD will not nominate for MEXT University Recommendation, but Embassy Recommendation applicants can still choose it. Period III for 2027 entry closed 10 Dec 2026."
+  },
+  {
+   "institute": "Ritsumeikan University – Graduate School of Image Arts",
+   "city": "Ibaraki, Osaka",
+   "course": "Master's program in Image Arts (Game Entertainment zone)",
+   "duration": "Unconfirmed",
+   "language": "Japanese",
+   "tuition": "Unconfirmed",
+   "entry": "Bachelor's or 16 years of schooling; JLPT N1 required for international special selection",
+   "link": "https://www.ritsumei.ac.jp/gsia/en/feature/",
+   "note": "Game production and game studies research; strong Japanese needed."
+  },
+  {
+   "institute": "Kyushu University – Graduate School of Design",
+   "city": "Fukuoka",
+   "course": "Master's in Design (Media Design or Strategic Design – Media Contents Design)",
+   "duration": "2 years",
+   "language": "Exam and interview can be in English",
+   "tuition": "¥535,800/year + ¥282,000 enrolment (2027 guidelines)",
+   "entry": "TOEFL iBT 44+ or IELTS 4+; 2027 exam held 28 Aug 2026",
+   "link": "https://www.design.kyushu-u.ac.jp/_cms_dir/wp-content/uploads/2026/03/01-Application-Guidelines-for-2027-Masters-Program-General-Entrance-ExaminationApril-or-October-2027-Admission.pdf",
+   "note": "National university; no dedicated game course, but media content and interaction design fit."
+  }
+ ],
+ "fit": "Suits graduates who meet the Embassy's 65% for humanities and social sciences or 70% for computing, with a game studies research plan. Japan's game scene is unmatched, and Tokyo Geidai waives its Japanese test for MEXT scholars. Expect to start as a research student before the Master's exam.",
+ "sources": [
+  {
+   "label": "Embassy of Japan in India – MEXT Research Student",
+   "url": "https://www.in.emb-japan.go.jp/education/Research_Student.html"
+  },
+  {
+   "label": "MEXT 2027 Research Student Application Guidelines",
+   "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/01-2027_Research_Guidelines_E.pdf"
+  },
+  {
+   "label": "Tokyo University of the Arts – Games and Interactive Arts",
+   "url": "https://www.geidai.ac.jp/english/film/games"
+  },
+  {
+   "label": "Tokyo University of the Arts – 2026 Master's (Games) admission guide",
+   "url": "https://admissions.geidai.ac.jp/en/wp-content/uploads/2025/10/2026修士（ゲーム）募集要項（英文）作業中Ann1002-和田先生追加.pdf"
+  },
+  {
+   "label": "Keio KMD – Admissions",
+   "url": "https://www.kmd.keio.ac.jp/admissions"
+  },
+  {
+   "label": "Keio KMD – Master's Program application periods",
+   "url": "https://www.kmd.keio.ac.jp/admissions/masters-program"
+  },
+  {
+   "label": "Ritsumeikan – Graduate School of Image Arts features",
+   "url": "https://www.ritsumei.ac.jp/gsia/en/feature/"
+  },
+  {
+   "label": "JPSS – Ritsumeikan Graduate School of Image Arts",
+   "url": "https://www.jpss.jp/en/grad/362/2118/"
+  },
+  {
+   "label": "Kyushu University – 2027 Master's Application Guidelines (Design)",
+   "url": "https://www.design.kyushu-u.ac.jp/_cms_dir/wp-content/uploads/2026/03/01-Application-Guidelines-for-2027-Masters-Program-General-Entrance-ExaminationApril-or-October-2027-Admission.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "2028-intake MEXT Embassy Recommendation dates not yet published (2027 cycle deadline was 15 May 2026).",
+  "Official GPA conversion: neither the embassy page nor the MEXT guideline gives one; the embassy uses percentages (65%/70%).",
+  "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+  "Which embassy field a game design plan should be filed under (Humanities vs Computer Science) is not stated.",
+  "Keio KMD duration and tuition; Ritsumeikan Image Arts duration and tuition not confirmed on pages read."
+ ]
+}
