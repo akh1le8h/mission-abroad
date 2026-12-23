@@ -1,4 +1,4 @@
-# To Go Abroad
+# Mission abroad
 
 A static site tracking fully funded or paid ways to go abroad, in five tracks: Game Design & Dev, Animation, MBA, Psychology (non-clinical) and General (jobs with visas, paid traineeships, fellowships and travel grants).
 

@@ -146,7 +146,7 @@
   }
 
   function renderHome() {
-    document.title = TR.title + " · To Go Abroad";
+    document.title = TR.title + " · Mission abroad";
     const pass = (FILTERS.find((f) => f[0] === filter) || FILTERS[0])[2];
     const now = today();
     const closeOf = (s) => { const c = windowFor(s, year).close; return c ? c.date : new Date(9e15); };
@@ -160,7 +160,7 @@
     app.innerHTML = `<div class="wrap">
       <section class="hero">
         <a class="back" href="#/">${icon.back}Tracks</a>
-        <div class="hero-top"><h1>${esc(TR.title)}</h1>${yearPicker()}</div>
+        <div class="hero-top"><h1><span class="h-icon">${ticon(TR.id, 34)}</span>${esc(TR.title)}</h1>${yearPicker()}</div>
         <dl class="stats">
           <div><dt>Options</dt><dd>${DATA.length}</dd></div>
           <div><dt>Fully funded</dt><dd>${DATA.filter((s) => /fully|paid/i.test(s.funding)).length}</dd></div>
@@ -232,7 +232,7 @@
   let CURRENT = null;
   function renderDetail(s) {
     CURRENT = s;
-    document.title = s.short + " · " + TR.title + " · To Go Abroad";
+    document.title = s.short + " · " + TR.title + " · Mission abroad";
     const st = statusOf(s);
     const w = windowFor(s, year);
     const left = w.close && w.close.exact ? daysLeft(w.close.iso) : null;
@@ -300,10 +300,33 @@
   }
 
   // ---------- track picker ----------
+  const TICON = {
+    games: '<path d="M7 9v4M5 11h4" /><circle cx="15.5" cy="10" r="1" fill="currentColor" stroke="none"/><circle cx="17.5" cy="12.5" r="1" fill="currentColor" stroke="none"/><rect x="2" y="6" width="20" height="12" rx="6"/>',
+    animation: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/>',
+    mba: '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/>',
+    psychology: '<path d="M9.5 4a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 5 14.5 3.5 3.5 0 0 0 9.5 20H12V4H9.5ZM14.5 4a3.5 3.5 0 0 1 3.4 4.3 3.5 3.5 0 0 1 1.1 6.2 3.5 3.5 0 0 1-4.5 5.5H12"/>',
+    general: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/>',
+  };
+  const ticon = (id, size) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TICON[id] || TICON.general}</svg>`;
+  function renderNav(current) {
+    const nav = document.getElementById("tracknav");
+    if (!nav) return;
+    nav.innerHTML = current ? TRACKS.map((t) =>
+      `<a href="#/${esc(t.id)}" aria-current="${t.id === current ? "page" : "false"}" title="${esc(t.title)}">${ticon(t.id, 16)}<span>${esc(t.title)}</span></a>`).join("") : "";
+  }
   function renderPicker() {
-    document.title = "To Go Abroad";
+    document.title = "Mission abroad";
     app.innerHTML = `<div class="wrap">
-      <section class="hero picker-hero"><div class="hero-top"><h1>To go abroad.</h1></div><h2 class="pick-h">Select your track</h2></section>
+      <section class="hero picker-hero">
+        <div class="hero-top"><h1>Mission<br>abroad.</h1></div>
+        <dl class="stats">
+          <div><dt>Tracks</dt><dd>${TRACKS.length}</dd></div>
+          <div><dt>Options</dt><dd>${new Set(TRACKS.flatMap((t) => t.groups.flatMap((g) => g.items.map((x) => x.id)))).size}</dd></div>
+          <div><dt>Programs</dt><dd>${TRACKS.reduce((n, t) => n + t.groups.reduce((m, g) => m + g.items.reduce((k, x) => k + (x.programs || []).length, 0), 0), 0)}</dd></div>
+          <div><dt>Data checked</dt><dd class="sm">${CHECKED}</dd></div>
+        </dl>
+        <h2 class="pick-h">Select your track</h2>
+      </section>
       <div class="tracks">${TRACKS.map((t, i) => {
         const items = t.groups.flatMap((g) => g.items);
         const lead = items.find((s) => (s.programs || []).some((p) => p.photo)) || items[0];
@@ -311,8 +334,12 @@
         const full = items.filter((s) => /fully|paid/i.test(s.funding)).length;
         return `<a class="track t-${esc(t.id)}" href="#/${esc(t.id)}" style="animation-delay:${i * 70}ms">
           ${lead ? photo(lead, p, "cover") : ""}
-          <div class="track-body"><h3>${esc(t.title)}</h3>
-          <div class="card-tags"><span class="pill mostly">${items.length} options</span><span class="pill full">${full} fully funded</span></div></div>
+          <div class="track-body">
+            <span class="track-icon">${ticon(t.id, 22)}</span>
+            <h3>${esc(t.title)}</h3>
+            <div class="track-meta"><span>${items.length} options</span><span>${full} fully funded</span></div>
+          </div>
+          <span class="track-go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>`;
       }).join("")}</div>
       <footer class="foot">Checked ${CHECKED} · ${esc(window.RATES_NOTE || "")}</footer>
@@ -323,6 +350,7 @@
   function route() {
     const parts = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/").filter(Boolean);
     const t = TRACKS.find((x) => x.id === parts[0]);
+    renderNav(t && t.id);
     if (!t) renderPicker();
     else {
       if (TR !== t || !DATA.length) { useTrack(t); filter = "all"; }
