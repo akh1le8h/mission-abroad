@@ -96,7 +96,8 @@ window.SCHOLARSHIPS = [
     "tuition": "Covered for scholarship holders; €15,000 total otherwise",
     "entry": "Single joint application to REPLAY",
     "link": "https://www.cup.ulusofona.pt/en/lisboa/erasmus-mundus/replay-erasmus-mundus-master-in-videogames",
-    "note": "Coordinating university; issues the joint degree with partners."
+    "note": "Coordinating university; issues the joint degree with partners.",
+    "photo": null
    },
    {
     "institute": "LUCA School of Arts (C-Mine campus)",
@@ -107,7 +108,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Included in the joint fee",
     "entry": "Single joint application to REPLAY",
     "link": "https://www.replaymasters.eu/",
-    "note": "Mandatory mobility semester."
+    "note": "Mandatory mobility semester.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Genk_-c-mine.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Genk_-c-mine.jpg",
+     "caption": "C-Mine, Genk"
+    }
    },
    {
     "institute": "Aalto University, School of Arts, Design and Architecture",
@@ -118,7 +124,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Included in the joint fee",
     "entry": "Single joint application to REPLAY",
     "link": "https://www.aalto.fi/en/study-options/replay-the-european-game-design-masters-erasmus-mundus-master-of-arts-art-and-design",
-    "note": "Semester 4 (thesis) is at one of the three schools or an official REPLAY partner."
+    "note": "Semester 4 (thesis) is at one of the three schools or an official REPLAY partner.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg",
+     "caption": "Undergraduate Centre, Otaniemi"
+    }
    }
   ],
   "fit": "Suits game makers from any field with real game-making experience: there is no grade cut-off, and selection rests on portfolio, showreel and post-mortems. The scholarship is competitive, the deadline is 8 January 2027, and a final bachelor's diploma and IELTS 6.0 in every band are needed.",
@@ -267,7 +278,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Free under Stipendium Hungaricum (self-funded non-EU: €12,000 per semester)",
     "entry": "Any bachelor's (BA or BSc) judged equivalent, B2 English, portfolio review then online interview in April.",
     "link": "https://apply.stipendiumhungaricum.hu/courses/course/4058",
-    "note": "Graduates go into video game design and game graphics; MOME accepts video games and interactive work in the portfolio. India is on the eligible list."
+    "note": "Graduates go into video game design and game graphics; MOME accepts video games and interactive work in the portfolio. India is on the eligible list.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/MOME_Base%2C_W%2C_2025_Vir%C3%A1nyos.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:MOME_Base%2C_W%2C_2025_Vir%C3%A1nyos.jpg",
+     "caption": "MOME Base building on the Budapest campus"
+    }
    },
    {
     "institute": "Moholy-Nagy University of Art and Design (MOME)",
@@ -278,7 +294,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Free under Stipendium Hungaricum",
     "entry": "Any bachelor's judged equivalent, B2 English, portfolio of 10-50 pages with digital product case studies; no work experience needed.",
     "link": "https://apply.stipendiumhungaricum.hu/courses/course/4056",
-    "note": "Strong match for a developer with app and UX work; India is on the eligible list."
+    "note": "Strong match for a developer with app and UX work; India is on the eligible list.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/MOME_Base%2C_W%2C_2025_Vir%C3%A1nyos.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:MOME_Base%2C_W%2C_2025_Vir%C3%A1nyos.jpg",
+     "caption": "MOME Base building on the Budapest campus"
+    }
    },
    {
     "institute": "Eötvös Loránd University (ELTE)",
@@ -289,7 +310,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Free under Stipendium Hungaricum",
     "entry": "BSc in Computer Science, or a bachelor's with at least 60 ECTS in informatics and maths; online programming exam; B2 English.",
     "link": "https://apply.stipendiumhungaricum.hu/courses/course/441",
-    "note": "No games or graphics specialisation (tracks: software architecture, cybersecurity, fintech, AI). A bachelor's is unlikely to meet the 60 ECTS informatics rule."
+    "note": "No games or graphics specialisation (tracks: software architecture, cybersecurity, fintech, AI). A bachelor's is unlikely to meet the 60 ECTS informatics rule.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/ELTE%2C_L%C3%A1gym%C3%A1nyosi_Campus.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:ELTE%2C_L%C3%A1gym%C3%A1nyosi_Campus.jpg",
+     "caption": "ELTE Lágymányos Campus, Budapest"
+    }
    }
   ],
   "fit": "Suits graduates with at least 60%, the UGC bar, and a strong portfolio: MOME's Animation and Interaction Design MAs take any bachelor's. The stipend is tiny, a Hungarian course is compulsory, and there is no game-specific Master's.",
@@ -460,7 +486,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£31,510 (international, 2027/28)",
     "entry": "Honours degree or equivalent in a design-related subject; related backgrounds or industry experience considered; portfolio and project proposal; basic coding; IELTS 6.5 (5.5 each)",
     "link": "https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc",
-    "note": "Accepts prior experiential learning (APEL) in exceptional cases."
+    "note": "Accepts prior experiential learning (APEL) in exceptional cases.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_the_Arts_at_the_Elephant_and_Castle_%28geograph_4476299%29.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:University_of_the_Arts_at_the_Elephant_and_Castle_%28geograph_4476299%29.jpg",
+     "caption": "Elephant and Castle"
+    }
    },
    {
     "institute": "Falmouth University – The Games Academy",
@@ -471,7 +502,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£19,950 (international, Sept 2027)",
     "entry": "Typically 2:2 or equivalent experience; digital portfolio of about three pieces; IELTS 6.5 (6.0 speaking, 5.5 others)",
     "link": "https://www.falmouth.ac.uk/game-design-ma",
-    "note": "Acceptance fee of £500–£2,500 deducted from tuition."
+    "note": "Acceptance fee of £500–£2,500 deducted from tuition.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Penryn_Campus.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Penryn_Campus.jpg",
+     "caption": "Penryn Campus"
+    }
    },
    {
     "institute": "Abertay University",
@@ -482,7 +518,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£19,950 (international, 2027/28)",
     "entry": "2:1 in art, code, design, production or audio; 2:2 considered with a strong Portfolio of Evidence; personal statement",
     "link": "https://www.abertay.ac.uk/studying/postgraduate/mprof-professional-masters-in-games-development",
-    "note": "Studio-style course with coding, art, design, audio and production roles."
+    "note": "Studio-style course with coding, art, design, audio and production roles.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Library%2C_University_of_Abertay%2C_Dundee_-_geograph.org.uk_-_1154390.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Library%2C_University_of_Abertay%2C_Dundee_-_geograph.org.uk_-_1154390.jpg",
+     "caption": "Abertay library, Dundee"
+    }
    },
    {
     "institute": "Goldsmiths, University of London",
@@ -493,7 +534,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£21,850 (international, 2027/28)",
     "entry": "Degree of at least second-class standard; two creative projects; IELTS 6.5 (6.0 each); strong practitioners considered in exceptional cases",
     "link": "https://www.gold.ac.uk/pg/ma-games-playful-design/",
-    "note": "Applications open from October for September entry."
+    "note": "Applications open from October for September entry.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldsmiths_Main_Building.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Goldsmiths_Main_Building.jpg",
+     "caption": "Main Building, New Cross"
+    }
    },
    {
     "institute": "University of Liverpool",
@@ -504,7 +550,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£29,000 (international, 2027/28)",
     "entry": "2:2 or equivalent in a related subject (e.g. Computer Science, Media Production); non-traditional applicants may interview or send work; IELTS 6.5 (5.5 each)",
     "link": "https://www.liverpool.ac.uk/courses/game-design-ma/2027",
-    "note": "International applications close 23 August 2027; content under review for 2027."
+    "note": "International applications close 23 August 2027; content under review for 2027.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Building%2C_University_of_Liverpool_-_geograph.org.uk_-_209212.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Victoria_Building%2C_University_of_Liverpool_-_geograph.org.uk_-_209212.jpg",
+     "caption": "Victoria Building"
+    }
    }
   ],
   "fit": "Suits graduates with real work history: current rules want the degree finished at least two years before the deadline and 2,800 hours of work after it, freelancing included. Universities like Falmouth and Liverpool accept a 2:2, so timing matters more than marks. Recent graduates should plan two or more rounds ahead.",
@@ -691,7 +742,12 @@ window.SCHOLARSHIPS = [
     "tuition": "First instalment €146; second instalment fixed by country group (max €3,204 or €4,101.12, 2026/27); DSU winners exempt from the second",
     "entry": "Degree in Computer Science (L-31), or at least 48 credits in computer science (INF/01 or ING-INF/05) and 12 in mathematics",
     "link": "https://www.unimi.it/en/education/master-programme/computer-science-master",
-    "note": "2026/27 admission window was 22 Jan to 30 Oct 2026; DSU via UniMi's regional call."
+    "note": "2026/27 admission window was 22 Jan to 30 Oct 2026; DSU via UniMi's regional call.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A0_degli_Studi_di_Milano_-_sede_via_festa_del_perdono_-_Ca%27_Granda_-_cortile_interno.JPG?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Universit%C3%A0_degli_Studi_di_Milano_-_sede_via_festa_del_perdono_-_Ca%27_Granda_-_cortile_interno.JPG",
+     "caption": "Inner courtyard of the Ca' Granda, University of Milan main building"
+    }
    },
    {
     "institute": "Politecnico di Milano",
@@ -702,7 +758,12 @@ window.SCHOLARSHIPS = [
     "tuition": "€157.04 to €3,943.04 per year (2026/27)",
     "entry": "Bachelor's with fundamental courses in computer science, basic sciences and engineering; minimum grade average required; extra courses often assigned",
     "link": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
-    "note": "DSU via PoliMi's own call (2026/27 first-year deadline 5 Aug 2026)."
+    "note": "DSU via PoliMi's own call (2026/27 first-year deadline 5 Aug 2026).",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Polimi_Leonardo_campus_main_building.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Polimi_Leonardo_campus_main_building.jpg",
+     "caption": "Main building of Politecnico di Milano's Leonardo campus"
+    }
    },
    {
     "institute": "Politecnico di Torino",
@@ -713,7 +774,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Unconfirmed",
     "link": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering",
-    "note": "Taught in Italian; DSU via EDISU Piemonte."
+    "note": "Taught in Italian; DSU via EDISU Piemonte.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Politecnico_di_Torino.JPG?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Politecnico_di_Torino.JPG",
+     "caption": "Politecnico di Torino campus buildings, Turin"
+    }
    }
   ],
   "fit": "Suits applicants from modest-income families, since the grant is need-based with no grade cut-off. Italy's public English-taught game options sit inside computer science Master's asking for about 48 computer science credits, which non-computing graduates usually lack. The family income paperwork through the Italian Consulate also takes months.",
@@ -887,7 +953,12 @@ window.SCHOLARSHIPS = [
     "tuition": "None; semester contribution about €353",
     "entry": "Degree of at least 210 ECTS in Digital Games or closely related field (180 ECTS with conditions), aptitude test, B2 English.",
     "link": "https://www.th-koeln.de/en/academics/digital-games-masters-program--how-to-apply_51469.php",
-    "note": "International applicants registered with Cologne Game Lab by 31 March and applied via uni-assist mid-February to 31 March in 2026. A bachelor's is not a games-related degree."
+    "note": "International applicants registered with Cologne Game Lab by 31 March and applied via uni-assist mid-February to 31 March in 2026. A bachelor's is not a games-related degree.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Altbau_Campus_Deutz_TH_K%C3%B6ln%2C_Bauingenieurwesen_und_Architektur_-_7341.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Altbau_Campus_Deutz_TH_K%C3%B6ln%2C_Bauingenieurwesen_und_Architektur_-_7341.jpg",
+     "caption": "Campus Deutz"
+    }
    },
    {
     "institute": "TH Köln - Cologne Game Lab",
@@ -898,7 +969,12 @@ window.SCHOLARSHIPS = [
     "tuition": "€2,500 per semester for non-EU students, plus about €353 semester contribution",
     "entry": "Bachelor's in any field, 12 months of relevant work after the first degree, portfolio (art, code, writing or game prototypes), B2 English.",
     "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4247/",
-    "note": "Open to any degree, but DAAD would not cover the €2,500 fee."
+    "note": "Open to any degree, but DAAD would not cover the €2,500 fee.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Altbau_Campus_Deutz_TH_K%C3%B6ln%2C_Bauingenieurwesen_und_Architektur_-_7341.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Altbau_Campus_Deutz_TH_K%C3%B6ln%2C_Bauingenieurwesen_und_Architektur_-_7341.jpg",
+     "caption": "Campus Deutz"
+    }
    },
    {
     "institute": "HTW Berlin",
@@ -909,7 +985,12 @@ window.SCHOLARSHIPS = [
     "tuition": "None",
     "entry": "Exposé of about three pages and portfolio, then a 15-minute interview; committee may accept other design degrees and, in special cases, computer science or humanities.",
     "link": "https://gamedesign.htw-berlin.de/en/master/application-procedure-for-the-master",
-    "note": "20 places; aptitude submissions until 15 December for the summer intake. Some teaching is in German."
+    "note": "20 places; aptitude submissions until 15 December for the summer intake. Some teaching is in German.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Campus_Wilhelminenhof.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Campus_Wilhelminenhof.jpg",
+     "caption": "Campus Wilhelminenhof"
+    }
    },
    {
     "institute": "HAW Hamburg",
@@ -920,7 +1001,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Bachelor's of 210 ECTS in computer science, design, animation, media production or related (180 ECTS possible with make-up), portfolio then oral exam.",
     "link": "https://www.haw-hamburg.de/en/master-games/",
-    "note": "Aptitude test registration 1-31 October; summer semester intake only. German C1 makes it hard for now."
+    "note": "Aptitude test registration 1-31 October; summer semester intake only. German C1 makes it hard for now.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/HAW_Hamburg_Berliner_Tor.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:HAW_Hamburg_Berliner_Tor.jpg",
+     "caption": "Berliner Tor campus"
+    }
    },
    {
     "institute": "ifs Internationale Filmschule Köln with Cologne Game Lab",
@@ -931,7 +1017,8 @@ window.SCHOLARSHIPS = [
     "tuition": "€2,500 per semester for non-EU students, plus about €340 semester contribution",
     "entry": "First degree in film, games, design, architecture or equivalent, 12 months of creative-industry work, interview.",
     "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5308/",
-    "note": "Fees not covered by DAAD."
+    "note": "Fees not covered by DAAD.",
+    "photo": null
    }
   ],
   "fit": "Suits arts and design graduates judged on artistic work samples; other degrees are a real obstacle. The money is good and the best German game Master's are tuition-free, but Cologne's Digital Games MA wants a games degree. HTW Berlin, which may accept other backgrounds, is the most realistic pairing if German can be managed.",
@@ -1098,7 +1185,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed (waived under GOI-IES)",
     "entry": "2.1 (60-69%) or higher, exceptions for strong professional or creative experience; portfolio; IELTS 6.5 (6.0 per band).",
     "link": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/",
-    "note": "Open to non-computing backgrounds; game design listed as a career area. Closing date 31 July 2027."
+    "note": "Open to non-computing backgrounds; game design listed as a career area. Closing date 31 July 2027.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Front_Square_of_Trinity_College_Dublin.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Front_Square_of_Trinity_College_Dublin.jpg",
+     "caption": "Front Square, Trinity College Dublin"
+    }
    },
    {
     "institute": "Technological University Dublin",
@@ -1109,7 +1201,12 @@ window.SCHOLARSHIPS = [
     "tuition": "€20,250 total (non-EU)",
     "entry": "Honours bachelor's at 2.2 or higher in a relevant field (design, humanities, computer science etc.), statement of purpose, possible interview, IELTS 6.0.",
     "link": "https://www.tudublin.ie/study/postgraduate/courses/creative-digital-media/",
-    "note": "Conversion course that includes building small mobile apps and games; GOI-IES fee waiver for the third semester is at TU Dublin's discretion."
+    "note": "Conversion course that includes building small mobile apps and games; GOI-IES fee waiver for the third semester is at TU Dublin's discretion.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/TUD_Campus_Grangegorman.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:TUD_Campus_Grangegorman.jpg",
+     "caption": "TU Dublin Grangegorman campus"
+    }
    },
    {
     "institute": "University College Cork",
@@ -1120,7 +1217,12 @@ window.SCHOLARSHIPS = [
     "tuition": "€29,614 (non-EU)",
     "entry": "Any discipline with at least a 2.2 honours degree (NFQ level 8) or equivalent.",
     "link": "https://www.ucc.ie/en/ckr05/",
-    "note": "Modules include 3D graphics and modelling, mobile multimedia and HCI; non-EU closing date 15 June."
+    "note": "Modules include 3D graphics and modelling, mobile multimedia and HCI; non-EU closing date 15 June.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Quad%2C_UCC%2C_Cork_-_panoramio.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Quad%2C_UCC%2C_Cork_-_panoramio.jpg",
+     "caption": "The Quad, University College Cork"
+    }
    },
    {
     "institute": "University of Limerick",
@@ -1131,7 +1233,12 @@ window.SCHOLARSHIPS = [
     "tuition": "€21,500 per year (non-EU)",
     "entry": "Unconfirmed",
     "link": "https://www.ul.ie/study/postgraduate/interaction-and-experience-design-ma-or-msc",
-    "note": "Interaction design, prototyping, VR and IoT; no games module listed."
+    "note": "Interaction design, prototyping, VR and IoT; no games module listed.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tierney_Building%2C_University_of_Limerick%2C_May_2018.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Tierney_Building%2C_University_of_Limerick%2C_May_2018.jpg",
+     "caption": "Tierney Building, University of Limerick"
+    }
    },
    {
     "institute": "Griffith College",
@@ -1142,7 +1249,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed (non-EU fee not listed)",
     "entry": "Level 8 honours degree 2.2 or above in any discipline and/or relevant work experience; English proof (Duolingo accepted).",
     "link": "https://www.griffith.ie/faculties/computing/courses/msc-applied-digital-media",
-    "note": "Private college on the GOI-IES list; has a game development elective."
+    "note": "Private college on the GOI-IES list; has a game development elective.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Griffith_College_Dublin_campus_green.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Griffith_College_Dublin_campus_green.jpg",
+     "caption": "Campus green, Griffith College Dublin"
+    }
    }
   ],
   "fit": "Suits graduates who want a quick, one-year route abroad: there is no fixed grade floor, and UCC and Griffith take a 2.2. No dedicated games Master's runs full-time in person, so options are interactive media. With about 60 awards a year, the statement and portfolio must stand out, and €10,000 (≈₹9.92 lakh) leaves a living-cost gap.",
@@ -1305,7 +1417,8 @@ window.SCHOLARSHIPS = [
     "tuition": "€3,950/year for non-EU students + €105 CVEC (2026/27)",
     "entry": "Bachelor's or equivalent at French Bac+3 level (ENIC-NARIC comparability statement if needed); French B2 proof; creative dossier; written test 27 Mar 2027; interviews 24–28 May 2027",
     "link": "https://enjmin-en.cnam.fr/applying-to-the-master-jmin-1036413.kjsp",
-    "note": "Applications for 2027 open 16 Dec 2026 to 19 Jan 2027, 3pm (UTC+1). No application fee."
+    "note": "Applications for 2027 open 16 Dec 2026 to 19 Jan 2027, 3pm (UTC+1). No application fee.",
+    "photo": null
    },
    {
     "institute": "CNAM-ENJMIN",
@@ -1316,7 +1429,8 @@ window.SCHOLARSHIPS = [
     "tuition": "€17,000/year (inter-institutional agreement rate)",
     "entry": "Bachelor's or current enrolment; TOEFL iBT 80 / IELTS 6.5 / TOEIC 785 or online B2 test; creative dossier; online interview",
     "link": "https://enjmin.cnam.fr/formations/international-master-s-degree-taught-in-english-/how-to-apply/",
-    "note": "Only open through inter-institutional agreements, not individual applications, so it is not a direct option."
+    "note": "Only open through inter-institutional agreements, not individual applications, so it is not a direct option.",
+    "photo": null
    },
    {
     "institute": "Université Grenoble Alpes",
@@ -1327,7 +1441,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Bachelor's in a compatible field; C1 French for non-French speakers; portfolio of projects and a 2-minute video; apply via MonMaster",
     "link": "https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/subprogram-parcours-direction-de-projets-videoludiques-dpv/Parcours%20Direction%20de%20projets%20vid%C3%A9oludiques%20%20(DPV).pdf",
-    "note": "Game production and project direction; includes a long internship in the final semester."
+    "note": "Game production and project direction; includes a long internship in the final semester.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Domaine_universitaire_Grenoble.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Domaine_universitaire_Grenoble.jpg",
+     "caption": "Saint-Martin-d'Hères campus"
+    }
    },
    {
     "institute": "Université Lumière Lyon 2 – Gamagora",
@@ -1338,7 +1457,12 @@ window.SCHOLARSHIPS = [
     "tuition": "National registration fees + CVEC (amount not stated on page)",
     "entry": "Bac+4 or Bac+5, aimed at computer science graduates; non-EU applicants in Campus France countries apply via Études en France",
     "link": "https://www.univ-lyon2.fr/master-2-informatique-gamagora?toPdf=true",
-    "note": "Game engineering; a bachelor's alone is unlikely to meet the Bac+4 computer science entry."
+    "note": "Game engineering; a bachelor's alone is unlikely to meet the Bac+4 computer science entry.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A9_Lumi%C3%A8re_Lyon_2_-_Vue_campus_Berges_du_Rh%C3%B4ne_%28mars_2022%29.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Universit%C3%A9_Lumi%C3%A8re_Lyon_2_-_Vue_campus_Berges_du_Rh%C3%B4ne_%28mars_2022%29.jpg",
+     "caption": "Berges du Rhône campus"
+    }
    }
   ],
   "fit": "Suits game makers up to age 30 who can learn French: Charpak sets no marks cut-off and shipped games help admission. France's main game Master's (ENJMIN, Grenoble) teach mostly in French at B2–C1, so plan about a year of French first. The stipend helps, but tuition and flights are self-funded.",
@@ -1485,7 +1609,8 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "University degree from an MOE-recognised university; language proof (details on department page)",
     "link": "https://mes.stust.edu.tw/en/node/Master",
-    "note": "Explicitly prepares for game design, interactive storytelling and creative media; 29 credits plus thesis."
+    "note": "Explicitly prepares for game design, interactive storytelling and creative media; 29 credits plus thesis.",
+    "photo": null
    },
    {
     "institute": "National Taipei University of Technology (Taipei Tech)",
@@ -1496,7 +1621,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Bachelor's; statement of purpose, CV, language proof",
     "link": "https://sites.google.com/mail.ntut.edu.tw/ixd",
-    "note": "Design plus programming; lists game designer among career roles."
+    "note": "Design plus programming; lists game designer among career roles.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E6%A0%A1%E9%96%80.JPG?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E6%A0%A1%E9%96%80.JPG",
+     "caption": "Main gate of National Taipei University of Technology"
+    }
    },
    {
     "institute": "Yuan Ze University – Dept. of Information Communication",
@@ -1507,7 +1637,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Undergraduate diploma; English; 2 references; statement of purpose; relevant portfolio required",
     "link": "https://yzu-apply.yzu.edu.tw/en_US/courses/course/52-",
-    "note": "Interactive media technology and digital media content design. Mixed language may need a 100% English-taught confirmation for the scholarship."
+    "note": "Interactive media technology and digital media content design. Mixed language may need a 100% English-taught confirmation for the scholarship.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Yzu_library_1.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Yzu_library_1.jpg",
+     "caption": "Yuan Ze University library, Taoyuan"
+    }
    },
    {
     "institute": "National Chengchi University (NCCU)",
@@ -1518,7 +1653,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Unconfirmed",
     "link": "https://dct.nccu.edu.tw/eng/PageDoc?fid=12465",
-    "note": "Top public university; check whether the master's is English-taught before choosing it."
+    "note": "Top public university; check whether the master's is English-taught before choosing it.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NCCU_Administration_Building_20220815.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:NCCU_Administration_Building_20220815.jpg",
+     "caption": "National Chengchi University Administration Building, Taipei"
+    }
    }
   ],
   "fit": "Suits applicants looking for a reachable award: no marks cut-off or age limit is stated and IELTS 6.0 is modest. Taiwan's English-taught game options are fewer and less famous, and the money covers tuition and living but not flights or housing, so some savings are needed.",
@@ -1671,7 +1811,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£40,200 (overseas, September 2027 entry)",
     "entry": "Selected on merit; IELTS Academic 6.5 (5.5 each); portfolio PDF of up to two projects, 300-word statement, 2-minute video",
     "link": "https://www.rca.ac.uk/study/schools/school-of-communication/ied",
-    "note": "Deadline 8 January 2027, 12 noon. Interactive and experiential design rather than pure games; programme under revalidation."
+    "note": "Deadline 8 January 2027, 12 noon. Interactive and experiential design rather than pure games; programme under revalidation.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Darwin_Building%2C_Royal_College_of_Art%2C_Kensington_Gore_looking_east.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Darwin_Building%2C_Royal_College_of_Art%2C_Kensington_Gore_looking_east.jpg",
+     "caption": "The RCA's Darwin Building on Kensington Gore, London"
+    }
    },
    {
     "institute": "National Film and Television School (NFTS)",
@@ -1682,7 +1827,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£27,600/year (international, January 2027 intake)",
     "entry": "Degree not strictly required if portfolio and track record are strong; online digital portfolio",
     "link": "https://nfts.co.uk/games-design-and-development",
-    "note": "Industry-facing games school. Check that Inlaks does not treat it as 'Film'."
+    "note": "Industry-facing games school. Check that Inlaks does not treat it as 'Film'.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NFTS_TV_Studio_in_2018.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:NFTS_TV_Studio_in_2018.jpg",
+     "caption": "NFTS television studio building at the Beaconsfield campus"
+    }
    },
    {
     "institute": "NYU Tisch – Game Center",
@@ -1693,7 +1843,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Accredited bachelor's; portfolio of work with design statements, resume, statement, critical analysis, 2 recommendations; competitive TOEFL 100+ or IELTS equivalent; no GRE",
     "link": "https://gamecenter.nyu.edu/academics/game-design-mfa/apply/",
-    "note": "Fall 2026 deadline was 1 December 2025; Fall 2027 date not shown. Two-year New York costs may exceed the USD 120,000 cap."
+    "note": "Fall 2026 deadline was 1 December 2025; Fall 2027 date not shown. Two-year New York costs may exceed the USD 120,000 cap.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tisch_School_of_the_Arts_NYU.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Tisch_School_of_the_Arts_NYU.jpg",
+     "caption": "NYU Tisch School of the Arts building on Broadway, New York"
+    }
    },
    {
     "institute": "USC School of Cinematic Arts – Interactive Media & Games",
@@ -1704,7 +1859,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Bachelor's; SlideRoom supplemental materials and 2 recommendations; TOEFL/IELTS/PTE (no Duolingo)",
     "link": "https://games.usc.edu/graduate-applications",
-    "note": "Cinematic Arts deadline is 15 November each year. The Viterbi MS Computer Science (Game Development) falls under Inlaks' excluded Computer Science."
+    "note": "Cinematic Arts deadline is 15 November each year. The Viterbi MS Computer Science (Game Development) falls under Inlaks' excluded Computer Science.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/USC_School_of_Cinematic_Arts_03.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:USC_School_of_Cinematic_Arts_03.jpg",
+     "caption": "USC School of Cinematic Arts complex, Los Angeles"
+    }
    },
    {
     "institute": "Aalto University",
@@ -1715,7 +1875,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Relevant bachelor's; any bachelor's can apply for the major (per older programme page)",
     "link": "https://www.aalto.fi/en/study-options/masters-programme-in-new-media-game-design-and-production",
-    "note": "Strong European game school. The page read showed old fees (€15,000/year) and dates; check the current page."
+    "note": "Strong European game school. The page read showed old fees (€15,000/year) and dates; check the current page.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg",
+     "caption": "Undergraduate Centre, Otaniemi"
+    }
    }
   ],
   "fit": "Suits design-led game makers with a strong portfolio and an offer from a top course. Inlaks excludes Computer Science and Film, so pitch a design or art MFA rather than a coding degree. Humanities and social-science graduates need 65%, sciences 70%, and applicants must be born on or after 1 January 1996.",
@@ -1859,7 +2024,12 @@ window.SCHOLARSHIPS = [
     "tuition": "¥642,960/year + ¥338,400 admission (waived for MEXT scholars)",
     "entry": "Bachelor's or 16 years of schooling (age-22 screening route); JLPT N1/N2, but MEXT scholarship recipients are exempt; portfolio PDF and research/production plan in Japanese",
     "link": "https://www.geidai.ac.jp/english/film/games",
-    "note": "Japan's top arts university; game department opened April 2026 with 20 places."
+    "note": "Japan's top arts university; game department opened April 2026 with 20 places.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_University_of_the_Arts.JPG?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Tokyo_University_of_the_Arts.JPG",
+     "caption": "Tokyo University of the Arts campus, Ueno"
+    }
    },
    {
     "institute": "Keio University – Graduate School of Media Design (KMD)",
@@ -1870,7 +2040,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "No minimum GPA or English score; TOEFL/IELTS/PTE accepted; ¥35,000 application fee",
     "link": "https://www.kmd.keio.ac.jp/admissions",
-    "note": "From AY2027 KMD will not nominate for MEXT University Recommendation, but Embassy Recommendation applicants can still choose it. Period III for 2027 entry closed 10 Dec 2026."
+    "note": "From AY2027 KMD will not nominate for MEXT University Recommendation, but Embassy Recommendation applicants can still choose it. Period III for 2027 entry closed 10 Dec 2026.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Keio_University_Hiyoshi_Campus_%282%29.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Keio_University_Hiyoshi_Campus_%282%29.jpg",
+     "caption": "Keio University Hiyoshi Campus, Yokohama"
+    }
    },
    {
     "institute": "Ritsumeikan University – Graduate School of Image Arts",
@@ -1881,7 +2056,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Bachelor's or 16 years of schooling; JLPT N1 required for international special selection",
     "link": "https://www.ritsumei.ac.jp/gsia/en/feature/",
-    "note": "Game production and game studies research; strong Japanese needed."
+    "note": "Game production and game studies research; strong Japanese needed.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ritsumeikan_University_Osaka_Ibaraki_Campus.JPG?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Ritsumeikan_University_Osaka_Ibaraki_Campus.JPG",
+     "caption": "Ritsumeikan University Osaka Ibaraki Campus"
+    }
    },
    {
     "institute": "Kyushu University – Graduate School of Design",
@@ -1892,7 +2072,12 @@ window.SCHOLARSHIPS = [
     "tuition": "¥535,800/year + ¥282,000 enrolment (2027 guidelines)",
     "entry": "TOEFL iBT 44+ or IELTS 4+; 2027 exam held 28 Aug 2026",
     "link": "https://www.design.kyushu-u.ac.jp/_cms_dir/wp-content/uploads/2026/03/01-Application-Guidelines-for-2027-Masters-Program-General-Entrance-ExaminationApril-or-October-2027-Admission.pdf",
-    "note": "National university; no dedicated game course, but media content and interaction design fit."
+    "note": "National university; no dedicated game course, but media content and interaction design fit.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyushu_University_ITO_Campus.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Kyushu_University_ITO_Campus.jpg",
+     "caption": "Kyushu University Ito Campus, Fukuoka"
+    }
    }
   ],
   "fit": "Suits graduates who meet the Embassy's 65% for humanities and social sciences or 70% for computing, with a game studies research plan. Japan's game scene is unmatched, and Tokyo Geidai waives its Japanese test for MEXT scholars. Expect to start as a research student before the Master's exam.",
@@ -2037,7 +2222,8 @@ window.SCHOLARSHIPS = [
     "tuition": "Covered for scholarship holders; €15,000 total otherwise",
     "entry": "Animation/film BA or animation experience, portfolio, showreel",
     "link": "https://www.reanima.eu/about/about-the-master",
-    "note": "Focus on animation creativity, storytelling and artistic research"
+    "note": "Focus on animation creativity, storytelling and artistic research",
+    "photo": null
    },
    {
     "institute": "LUCA School of Arts (Campus C-mine)",
@@ -2048,7 +2234,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Included in the joint programme",
     "entry": "As above",
     "link": "https://www.reanima.eu/about/mobility-scheme",
-    "note": "Experimental and expanded animation"
+    "note": "Experimental and expanded animation",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Genk_-c-mine.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Genk_-c-mine.jpg",
+     "caption": "C-Mine, Genk"
+    }
    },
    {
     "institute": "IADT – Institute of Art, Design and Technology",
@@ -2059,7 +2250,8 @@ window.SCHOLARSHIPS = [
     "tuition": "Included in the joint programme",
     "entry": "As above",
     "link": "https://www.reanima.eu/",
-    "note": "Joined the consortium from 2026–2027"
+    "note": "Joined the consortium from 2026–2027",
+    "photo": null
    }
   ],
   "fit": "Suits animation or film graduates, or others who can prove real animation experience through a showreel. It is close to games through animation, storytelling and 3D, with full tuition, a stipend and no grade cut-off. Without an animation-heavy portfolio, treat it as a stretch.",
@@ -2197,7 +2389,12 @@ window.SCHOLARSHIPS = [
     "tuition": "None",
     "entry": "Bachelor's 180 ECTS, English B2, portfolio",
     "link": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master.html",
-    "note": "Joint courses: computer science, web technologies, gesture capture, real-time techniques"
+    "note": "Joint courses: computer science, web technologies, gesture capture, real-time techniques",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Campus_Manufacture_UJM.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Campus_Manufacture_UJM.jpg",
+     "caption": "Manufacture campus of Universite Jean Monnet, Saint-Etienne"
+    }
    },
    {
     "institute": "Catholic University of Portugal, School of Arts",
@@ -2208,7 +2405,12 @@ window.SCHOLARSHIPS = [
     "tuition": "None",
     "entry": "Part of the joint programme",
     "link": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master/the-digicrea-consortium.html",
-    "note": "Image track includes 3D visual elements, creative code, VFX"
+    "note": "Image track includes 3D visual elements, creative code, VFX",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/UCP_Campus_Foz_%28Porto%29.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:UCP_Campus_Foz_%28Porto%29.jpg",
+     "caption": "Universidade Catolica Portuguesa Foz campus, Porto"
+    }
    },
    {
     "institute": "University of Silesia",
@@ -2219,7 +2421,12 @@ window.SCHOLARSHIPS = [
     "tuition": "None",
     "entry": "Part of the joint programme",
     "link": "https://us.edu.pl/wydzial/wsne/digital-creativity-art-science-digicrea/",
-    "note": "Semester 4 is an internship, artistic or research project with partners, location chosen by the student"
+    "note": "Semester 4 is an internship, artistic or research project with partners, location chosen by the student",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Budynek_rektoratu_Uniwersytetu_%C5%9Al%C4%85skiego_w_Katowicach.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Budynek_rektoratu_Uniwersytetu_%C5%9Al%C4%85skiego_w_Katowicach.jpg",
+     "caption": "Rectorate building of the University of Silesia, Katowice"
+    }
    }
   ],
   "fit": "Suits creative technologists with a portfolio of real-time, 3D and interactive work: there is no grade floor and no fees, and the portfolio carries most weight. It is a digital art and media degree, not a games degree, and the bachelor's must count as 180 ECTS.",
@@ -2354,7 +2561,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Waived under MEXT",
     "entry": "MEXT placement after the preparatory year",
     "link": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_gamecreator_2years.pdf",
-    "note": "Game programming, game graphics, game maths, game design, game engines, graduation project. MEXT assigns the college, so placement here is not guaranteed."
+    "note": "Game programming, game graphics, game maths, game design, game engines, graduation project. MEXT assigns the college, so placement here is not guaranteed.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamata_Campus_of_Nihon_Kogakuin_College_and_Tokyo_University_of_Technology_2023-12-10.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Kamata_Campus_of_Nihon_Kogakuin_College_and_Tokyo_University_of_Technology_2023-12-10.jpg",
+     "caption": "Kamata campus of Nihon Kogakuin College, Tokyo"
+    }
    },
    {
     "institute": "Japan Electronics College (日本電子専門学校)",
@@ -2365,7 +2577,8 @@ window.SCHOLARSHIPS = [
     "tuition": "Waived under MEXT",
     "entry": "MEXT placement after the preparatory year",
     "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004671/index.html",
-    "note": "The school also has a 2-year Game Planning course; only 2-year courses qualify for this scholarship"
+    "note": "The school also has a 2-year Game Planning course; only 2-year courses qualify for this scholarship",
+    "photo": null
    },
    {
     "institute": "Japan Electronics College (日本電子専門学校)",
@@ -2376,7 +2589,8 @@ window.SCHOLARSHIPS = [
     "tuition": "Waived under MEXT",
     "entry": "MEXT placement after the preparatory year",
     "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004673/index.html",
-    "note": "Game design and planning track"
+    "note": "Game design and planning track",
+    "photo": null
    }
   ],
   "fit": "Suits school leavers who want fully funded training for Japan's game industry: only 60% in Grade 12 is needed and no portfolio. It is a vocational certificate, not a Master's, everything is taught in Japanese, MEXT picks the college, and four-year game courses such as HAL's are not eligible.",
@@ -2507,7 +2721,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Waived under full CSC",
     "entry": "Bachelor's, IELTS 6.5 / TOEFL iBT 85",
     "link": "https://en.cuc.edu.cn/2157/list.htm",
-    "note": "Combines new media technology with communication theory; CUC takes CSC Type A and Type B scholars"
+    "note": "Combines new media technology with communication theory; CUC takes CSC Type A and Type B scholars",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Communication_university_of_china.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Communication_university_of_china.jpg",
+     "caption": "Communication University of China campus, Beijing"
+    }
    },
    {
     "institute": "Communication University of China (CUC)",
@@ -2518,7 +2737,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Waived under full CSC",
     "entry": "Bachelor's, IELTS 6.5 / TOEFL iBT 85",
     "link": "https://en.cuc.edu.cn/2157/list.htm",
-    "note": "Fiction and documentary production; closer to film than games"
+    "note": "Fiction and documentary production; closer to film than games",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Communication_university_of_china.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Communication_university_of_china.jpg",
+     "caption": "Communication University of China campus, Beijing"
+    }
    },
    {
     "institute": "Tongji University, College of Design and Innovation",
@@ -2529,7 +2753,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Waived under full CSC",
     "entry": "Bachelor's in design or related area, lower second class or above, portfolio up to 20 pages, IELTS 6.0 / TOEFL iBT 80",
     "link": "https://tjdi.tongji.edu.cn/uploadfile/file/202512/2917669847198643568.pdf",
-    "note": "CSC offered in Round 1; a non-design bachelor's may weaken the application"
+    "note": "CSC offered in Round 1; a non-design bachelor's may weaken the application",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tongjidaxue_Tushuguan.JPG?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Tongjidaxue_Tushuguan.JPG",
+     "caption": "Tongji University library, Siping campus, Shanghai"
+    }
    }
   ],
   "fit": "Suits applicants open to new media and design rather than pure game development, since China has very few English-taught games Master's. It is fully funded and flexible on grades, though most strong programmes ask for 80%+ (Tsinghua SIGS asks 82/100) and airfare is not covered.",
@@ -2665,7 +2894,8 @@ window.SCHOLARSHIPS = [
     "tuition": "Covered by BDGS",
     "entry": "Maths and English O Level credit 6 (or IELTS 6.0), plus A-Level/IB 24+/Level 5 computing diploma; mature candidates assessed case by case",
     "link": "https://www.utb.edu.bn/academics/school-of-computing-and-informatics/undergraduate-programmes/creative-computing-cc/courses/bachelor-of-science-honours-digital-media-major-in-digital-content-design-or-major-in-game-development",
-    "note": "Covers serious games, virtual environments and game programming"
+    "note": "Covers serious games, virtual environments and game programming",
+    "photo": null
    },
    {
     "institute": "Universiti Brunei Darussalam (UBD)",
@@ -2676,7 +2906,12 @@ window.SCHOLARSHIPS = [
     "tuition": "Covered by BDGS",
     "entry": "Unconfirmed",
     "link": "https://fass.ubd.edu.bn/majors/dci-gb.html",
-    "note": "Option modules include Game Design, Introduction to Animation, CGI and transmedia production"
+    "note": "Option modules include Game Design, Introduction to Animation, CGI and transmedia production",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/UBD_Library_in_2024.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:UBD_Library_in_2024.jpg",
+     "caption": "Universiti Brunei Darussalam library, 2024"
+    }
    }
   ],
   "fit": "Suits applicants under 25 who want a fully funded game development degree with no stated grade floor. It is a second bachelor's, not a Master's, Brunei's game industry is small, and the 2027/2028 dates must be checked on the MFA portal.",
@@ -2810,7 +3045,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£19,950 per year (2026/27 and 2027/28); would be covered by the scholarship",
     "entry": "2:1 honours in art, code, design, game production or audio (2:2 considered with a strong Portfolio of Evidence), personal statement, portfolio",
     "link": "https://www.abertay.ac.uk/studying/postgraduate/mprof-professional-masters-in-games-development",
-    "note": "Portfolio must show a core games role such as programming or design"
+    "note": "Portfolio must show a core games role such as programming or design",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Library%2C_University_of_Abertay%2C_Dundee_-_geograph.org.uk_-_1154390.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Library%2C_University_of_Abertay%2C_Dundee_-_geograph.org.uk_-_1154390.jpg",
+     "caption": "Abertay library, Dundee"
+    }
    },
    {
     "institute": "Teesside University",
@@ -2821,7 +3061,12 @@ window.SCHOLARSHIPS = [
     "tuition": "£17,000 per year (2026-27, international); would be covered by the scholarship",
     "entry": "2:2 minimum, normally in games design, development, programming or computer science; IELTS 6.0",
     "link": "https://tees.ac.uk/postgraduate_courses/Computer_Games/MA_Games_Design.cfm",
-    "note": "A non-computing bachelor's may need a strong portfolio to be considered relevant"
+    "note": "A non-computing bachelor's may need a strong portfolio to be considered relevant",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_main_entrance_to_Teesside_University.JPG?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:The_main_entrance_to_Teesside_University.JPG",
+     "caption": "Main entrance of Teesside University, Middlesbrough"
+    }
    }
   ],
   "fit": "Suits game makers who can frame a Master's around development impact at home, such as serious or educational games. It is fully funded with a stipend and flights, and India is eligible, but India's nominator shortlists only a few dozen candidates, the 2:1 percentage equivalent is unconfirmed, and the 2027/28 round is closed.",

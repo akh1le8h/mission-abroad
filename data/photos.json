@@ -1,0 +1,290 @@
+{
+ "cnam-enjmin": {
+  "file": null,
+  "author": null,
+  "license": null,
+  "caption": "ENJMIN, Angoulême"
+ },
+ "uga": {
+  "file": "Domaine universitaire Grenoble.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Saint-Martin-d'Hères campus"
+ },
+ "lyon2": {
+  "file": "Université Lumière Lyon 2 - Vue campus Berges du Rhône (mars 2022).jpg",
+  "author": null,
+  "license": null,
+  "caption": "Berges du Rhône campus"
+ },
+ "ual-lcc": {
+  "file": "University of the Arts at the Elephant and Castle (geograph 4476299).jpg",
+  "author": null,
+  "license": null,
+  "caption": "Elephant and Castle"
+ },
+ "falmouth": {
+  "file": "Penryn Campus.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Penryn Campus"
+ },
+ "abertay": {
+  "file": "Library, University of Abertay, Dundee - geograph.org.uk - 1154390.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Abertay library, Dundee"
+ },
+ "goldsmiths": {
+  "file": "Goldsmiths Main Building.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Main Building, New Cross"
+ },
+ "liverpool": {
+  "file": "Victoria Building, University of Liverpool - geograph.org.uk - 209212.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Victoria Building"
+ },
+ "th-koeln": {
+  "file": "Altbau Campus Deutz TH Köln, Bauingenieurwesen und Architektur - 7341.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Campus Deutz"
+ },
+ "htw-berlin": {
+  "file": "Campus Wilhelminenhof.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Campus Wilhelminenhof"
+ },
+ "haw-hamburg": {
+  "file": "HAW Hamburg Berliner Tor.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Berliner Tor campus"
+ },
+ "ifs-koeln": {
+  "file": null,
+  "author": null,
+  "license": null,
+  "caption": "ifs, Cologne"
+ },
+ "lusofona": {
+  "file": null,
+  "author": null,
+  "license": null,
+  "caption": "Lusófona, Lisbon"
+ },
+ "luca-genk": {
+  "file": "Genk -c-mine.jpg",
+  "author": null,
+  "license": null,
+  "caption": "C-Mine, Genk"
+ },
+ "aalto": {
+  "file": "Aalto University Undergraduate Centre, Otaniemi, Espoo (January 2020).jpg",
+  "author": null,
+  "license": null,
+  "caption": "Undergraduate Centre, Otaniemi"
+ },
+ "utb": {
+  "file": null,
+  "author": null,
+  "license": null,
+  "caption": "Universiti Teknologi Brunei campus"
+ },
+ "ubd": {
+  "file": "UBD Library in 2024.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Universiti Brunei Darussalam library, 2024"
+ },
+ "teesside": {
+  "file": "The main entrance to Teesside University.JPG",
+  "author": null,
+  "license": null,
+  "caption": "Main entrance of Teesside University, Middlesbrough"
+ },
+ "cuc": {
+  "file": "Communication university of china.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Communication University of China campus, Beijing"
+ },
+ "tongji": {
+  "file": "Tongjidaxue Tushuguan.JPG",
+  "author": null,
+  "license": null,
+  "caption": "Tongji University library, Siping campus, Shanghai"
+ },
+ "ujm": {
+  "file": "Campus Manufacture UJM.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Manufacture campus of Universite Jean Monnet, Saint-Etienne"
+ },
+ "catolica-porto": {
+  "file": "UCP Campus Foz (Porto).jpg",
+  "author": null,
+  "license": null,
+  "caption": "Universidade Catolica Portuguesa Foz campus, Porto"
+ },
+ "silesia": {
+  "file": "Budynek rektoratu Uniwersytetu Śląskiego w Katowicach.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Rectorate building of the University of Silesia, Katowice"
+ },
+ "nippon-eng": {
+  "file": "Kamata Campus of Nihon Kogakuin College and Tokyo University of Technology 2023-12-10.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Kamata campus of Nihon Kogakuin College, Tokyo"
+ },
+ "jec": {
+  "file": null,
+  "author": null,
+  "license": null,
+  "caption": "Japan Electronics College, Shinjuku"
+ },
+ "iadt": {
+  "file": null,
+  "author": null,
+  "license": null,
+  "caption": "IADT campus, Dun Laoghaire"
+ },
+ "tcd": {
+  "file": "Front Square of Trinity College Dublin.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Front Square, Trinity College Dublin"
+ },
+ "tud": {
+  "file": "TUD Campus Grangegorman.jpg",
+  "author": null,
+  "license": null,
+  "caption": "TU Dublin Grangegorman campus"
+ },
+ "ucc": {
+  "file": "The Quad, UCC, Cork - panoramio.jpg",
+  "author": null,
+  "license": null,
+  "caption": "The Quad, University College Cork"
+ },
+ "ul": {
+  "file": "Tierney Building, University of Limerick, May 2018.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Tierney Building, University of Limerick"
+ },
+ "griffith": {
+  "file": "Griffith College Dublin campus green.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Campus green, Griffith College Dublin"
+ },
+ "rca": {
+  "file": "Darwin Building, Royal College of Art, Kensington Gore looking east.jpg",
+  "author": null,
+  "license": null,
+  "caption": "The RCA's Darwin Building on Kensington Gore, London"
+ },
+ "nfts": {
+  "file": "NFTS TV Studio in 2018.jpg",
+  "author": null,
+  "license": null,
+  "caption": "NFTS television studio building at the Beaconsfield campus"
+ },
+ "nyu-tisch": {
+  "file": "Tisch School of the Arts NYU.jpg",
+  "author": "atp_tyreseus (Flickr)",
+  "license": "CC BY 2.0",
+  "caption": "NYU Tisch School of the Arts building on Broadway, New York"
+ },
+ "usc-sca": {
+  "file": "USC School of Cinematic Arts 03.jpg",
+  "author": null,
+  "license": null,
+  "caption": "USC School of Cinematic Arts complex, Los Angeles"
+ },
+ "unimi": {
+  "file": "Università degli Studi di Milano - sede via festa del perdono - Ca' Granda - cortile interno.JPG",
+  "author": null,
+  "license": null,
+  "caption": "Inner courtyard of the Ca' Granda, University of Milan main building"
+ },
+ "polimi": {
+  "file": "Polimi Leonardo campus main building.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Main building of Politecnico di Milano's Leonardo campus"
+ },
+ "polito": {
+  "file": "Politecnico di Torino.JPG",
+  "author": null,
+  "license": null,
+  "caption": "Politecnico di Torino campus buildings, Turin"
+ },
+ "geidai": {
+  "file": "Tokyo University of the Arts.JPG",
+  "author": null,
+  "license": null,
+  "caption": "Tokyo University of the Arts campus, Ueno"
+ },
+ "keio-kmd": {
+  "file": "Keio University Hiyoshi Campus (2).jpg",
+  "author": null,
+  "license": null,
+  "caption": "Keio University Hiyoshi Campus, Yokohama"
+ },
+ "ritsumeikan": {
+  "file": "Ritsumeikan University Osaka Ibaraki Campus.JPG",
+  "author": null,
+  "license": null,
+  "caption": "Ritsumeikan University Osaka Ibaraki Campus"
+ },
+ "kyushu": {
+  "file": "Kyushu University ITO Campus.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Kyushu University Ito Campus, Fukuoka"
+ },
+ "stust": {
+  "file": null,
+  "author": null,
+  "license": null,
+  "caption": "Southern Taiwan University of Science and Technology, Tainan"
+ },
+ "taipei-tech": {
+  "file": "國立臺北科技大學校門.JPG",
+  "author": null,
+  "license": null,
+  "caption": "Main gate of National Taipei University of Technology"
+ },
+ "yzu": {
+  "file": "Yzu library 1.jpg",
+  "author": null,
+  "license": null,
+  "caption": "Yuan Ze University library, Taoyuan"
+ },
+ "nccu": {
+  "file": "NCCU Administration Building 20220815.jpg",
+  "author": null,
+  "license": null,
+  "caption": "National Chengchi University Administration Building, Taipei"
+ },
+ "mome": {
+  "file": "MOME Base, W, 2025 Virányos.jpg",
+  "author": null,
+  "license": null,
+  "caption": "MOME Base building on the Budapest campus"
+ },
+ "elte": {
+  "file": "ELTE, Lágymányosi Campus.jpg",
+  "author": null,
+  "license": null,
+  "caption": "ELTE Lágymányos Campus, Budapest"
+ }
+}

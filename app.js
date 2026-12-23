@@ -72,6 +72,17 @@
   };
   const strip = (s) => `<span class="strip" aria-hidden="true">${(s.colors || []).filter((c) => /^#[0-9a-f]{6}$/i.test(c))
     .map((c) => `<i style="background:${c}"></i>`).join("")}</span>`;
+  const initials = (t) => String(t || "").replace(/\(.*?\)/g, "").split(/[\s,–-]+/).filter((w) => /^[A-ZÀ-Ý]/.test(w)).slice(0, 3).map((w) => w[0]).join("");
+  const firstPhoto = (s) => (s.programs || []).find((p) => p.photo);
+  const photo = (s, p, cls) => {
+    const c = (s.colors || []).filter((x) => /^#[0-9a-f]{6}$/i.test(x));
+    const bg = `--c1:${c[0] || "#3a35e0"};--c2:${c[c.length - 1] || "#111318"}`;
+    const ph = p && p.photo;
+    if (!ph || !safeUrl(ph.src)) return `<figure class="ph noimg ${cls}" style="${bg}"><span>${esc(initials(p ? p.institute : s.short))}</span></figure>`;
+    return `<figure class="ph ${cls}" style="${bg}"><span>${esc(initials(p.institute))}</span>
+      <img src="${safeUrl(ph.src)}" alt="${esc(p.institute)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()">
+      ${cls === "cover" ? "" : `<a class="credit" href="${safeUrl(ph.page)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>`}</figure>`;
+  };
   const fundCls = (f) => (/fully/i.test(f) ? "full" : /mostly/i.test(f) ? "mostly" : "partly");
 
   const pctFlag = (s) =>
@@ -111,6 +122,7 @@
     const t = track[s.id];
     const tLabel = t ? (TRACK.find((x) => x[0] === t) || [])[1] : "";
     return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(s.id)}" style="animation-delay:${i * 70}ms">
+      ${photo(s, firstPhoto(s), "cover")}
       ${strip(s)}
       <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
       <h3>${esc(s.short)}</h3>
@@ -191,15 +203,20 @@
     const title = link ? `<a href="${link}" target="_blank" rel="noopener noreferrer">${esc(p.course)}</a>` : esc(p.course);
     const meta = [p.duration, p.language, p.tuition].filter(Boolean).map((m) => `<span>${val(m)}</span>`).join("");
     return `<article class="prog">
+      ${photo(CURRENT, p, "campus")}
+      <div class="prog-body">
       <h3>${title}</h3>
       <div class="inst">${esc(p.institute)}${p.city ? " · " + esc(p.city) : ""}</div>
       ${meta ? `<div class="meta">${meta}</div>` : ""}
       ${p.entry ? `<p>${val(p.entry)}</p>` : ""}
       ${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}
+      </div>
     </article>`;
   }
 
+  let CURRENT = null;
   function renderDetail(s) {
+    CURRENT = s;
     document.title = s.short + " · Game Design Scholarships";
     const st = statusOf(s);
     const w = windowFor(s, year);
@@ -209,6 +226,7 @@
 
     app.innerHTML = `<div class="wrap">
       <div class="d-top"><a class="back" href="#/">${icon.back}All scholarships</a>${yearPicker()}</div>
+      ${photo(s, firstPhoto(s), "banner")}
       <header class="d-head">
         ${strip(s)}
         <span class="region">${esc(s.region_label || s.country)} · ${esc(s.level)}</span>
@@ -237,7 +255,7 @@
           ${s.how_to_apply && s.how_to_apply.length ? `<section class="section"><h2>How to apply</h2><ol class="steps">${s.how_to_apply.map((x) => `<li><span>${val(x)}</span></li>`).join("")}</ol></section>` : ""}
         </div>
         <aside class="side">
-          ${s.fit ? `<div class="panel fit"><h2>For you</h2><p>${esc(s.fit)}</p></div>` : ""}
+          ${s.fit ? `<div class="panel fit"><h2>Why it fits?</h2><p>${esc(s.fit)}</p></div>` : ""}
           <div class="panel"><h2>For a ${year} start</h2><div class="cyc">
             <div><span class="k">Opens</span><span class="v ${w.open && !w.open.exact ? "approx" : ""}">${w.open ? esc(w.open.label) : val("Unconfirmed")}</span></div>
             <div><span class="k">Closes</span><span class="v ${w.close && !w.close.exact ? "approx" : ""}">${w.close ? esc(w.close.label) : val("Unconfirmed")}</span></div>
@@ -248,7 +266,6 @@
             <div><span class="k">Opens</span><span class="v">${val(c.opens)}</span></div>
             <div><span class="k">Closes</span><span class="v">${val(c.deadline)}</span></div>
           </div></div>
-          <div class="panel"><h2>Degree notes</h2><p>${val(s.ignou_note)}</p></div>
           ${s.unconfirmed && s.unconfirmed.filter(Boolean).length ? `<div class="panel"><h2>Unconfirmed</h2><ul>${s.unconfirmed.filter(Boolean).map((u) => `<li>${esc(u)}</li>`).join("")}</ul></div>` : ""}
           <div class="panel"><h2>Sources</h2><ul class="sources">${(s.sources || []).map((r) => {
             const u = safeUrl(r.url);

@@ -68,6 +68,39 @@ COLORS = {
     "extra-brunei-bdgs": ["#F7E017", "#FFFFFF", "#000000"],
 }
 
+# Institute name fragment -> key in data/photos.json (Wikimedia Commons file names). First match wins.
+PHOTO_KEYS = [
+    ("ENJMIN", "cnam-enjmin"), ("Grenoble", "uga"), ("Lyon 2", "lyon2"), ("London College of Communication", "ual-lcc"),
+    ("Falmouth", "falmouth"), ("Abertay", "abertay"), ("Goldsmiths", "goldsmiths"), ("Liverpool", "liverpool"),
+    ("ifs Internationale", "ifs-koeln"), ("TH Köln", "th-koeln"), ("HTW", "htw-berlin"), ("HAW", "haw-hamburg"),
+    ("Lusófona", "lusofona"), ("LUCA", "luca-genk"), ("Aalto", "aalto"), ("Teknologi Brunei", "utb"),
+    ("Brunei Darussalam", "ubd"), ("Teesside", "teesside"), ("Communication University of China", "cuc"),
+    ("Tongji", "tongji"), ("Jean Monnet", "ujm"), ("Catholic University of Portugal", "catolica-porto"),
+    ("Silesia", "silesia"), ("Nippon Engineering", "nippon-eng"), ("Japan Electronics", "jec"), ("IADT", "iadt"),
+    ("Trinity", "tcd"), ("Technological University Dublin", "tud"), ("University College Cork", "ucc"),
+    ("Limerick", "ul"), ("Griffith", "griffith"), ("Royal College of Art", "rca"), ("NFTS", "nfts"),
+    ("NYU", "nyu-tisch"), ("USC", "usc-sca"), ("University of Milan", "unimi"), ("Politecnico di Milano", "polimi"),
+    ("Politecnico di Torino", "polito"), ("Tokyo University of the Arts", "geidai"), ("Keio", "keio-kmd"),
+    ("Ritsumeikan", "ritsumeikan"), ("Kyushu", "kyushu"), ("STUST", "stust"), ("Taipei Tech", "taipei-tech"),
+    ("Yuan Ze", "yzu"), ("NCCU", "nccu"), ("MOME", "mome"), ("ELTE", "elte"),
+]
+PHOTOS = json.load(open(os.path.join(ROOT, "data", "photos.json"), encoding="utf-8"))
+
+def photo_for(institute):
+    from urllib.parse import quote
+    for frag, key in PHOTO_KEYS:
+        if frag.lower() in institute.lower():
+            f = (PHOTOS.get(key) or {}).get("file")
+            if not f:
+                return None
+            name = f.replace(" ", "_")
+            return {
+                "src": "https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(name) + "?width=960",
+                "page": "https://commons.wikimedia.org/wiki/File:" + quote(name),
+                "caption": PHOTOS[key].get("caption") or "",
+            }
+    return None
+
 # Corrections made after review.
 PATCH = {
     "italy-dsu": {"cycle": {"status": "Unconfirmed"}},
@@ -87,6 +120,8 @@ def load(stem, short, iso, group):
     pl["known"] = {str(k): v for k, v in pl.get("known", {}).items()}
     d["plan"] = pl
     d["colors"] = COLORS[stem]
+    for pr in d["programs"]:
+        pr["photo"] = photo_for(pr["institute"])
     return d
 
 items = [load(s, n, i, "pick") for s, n, i in PICKS] + [load(s, n, i, "extra") for s, n, i in EXTRAS]

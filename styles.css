@@ -22,27 +22,7 @@
   --wrap: 1180px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #0e1014;
-    --surface: #16191f;
-    --ink: #eef0f4;
-    --ink-2: #c3c8d2;
-    --ink-3: #9aa1ae;
-    --line: #262a32;
-    --line-2: #353a44;
-    --accent: #8f8cff;
-    --accent-ink: #0e1014;
-    --accent-soft: #23224a;
-    --good: #5fd394;
-    --good-soft: #12301f;
-    --warn: #f0bf5a;
-    --warn-soft: #34290f;
-    --muted-soft: #1e2128;
-    --shadow: none;
-    --shadow-up: 0 0 0 1px var(--line-2);
-  }
-}
+
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -292,7 +272,26 @@ h1, h2, .card h3, .dl .days, .stats dd, .kpi .v.big { font-family: var(--display
 .prog:hover { border-color: var(--line-2); transform: translateY(-1px); }
 .prog h3 { font-size: 1.1rem; }
 
-@media (prefers-color-scheme: dark) {
-  .strip i { box-shadow: none; }
-  .hero::before { opacity: .5; }
+
+
+/* ---------- Photos ---------- */
+.ph { position: relative; margin: 0; overflow: hidden; background: linear-gradient(135deg, var(--c1), var(--c2)); }
+.ph > span { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-family: var(--display); font-weight: 800; font-size: 2.2rem; letter-spacing: -.03em; text-shadow: 0 1px 2px rgba(0,0,0,.25); }
+.ph > img { position: relative; display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.credit { position: absolute; right: 8px; bottom: 8px; z-index: 1; font-size: .7rem; font-weight: 600; color: #fff; background: rgba(17, 19, 24, .6); padding: 2px 8px; border-radius: 999px; text-decoration: none; }
+.credit:hover { background: rgba(17, 19, 24, .85); }
+
+.card .ph.cover { margin: -24px -22px 4px; aspect-ratio: 16 / 9; }
+.card:hover .ph.cover > img { transform: scale(1.03); }
+.card > .strip { z-index: 2; }
+
+.ph.banner { aspect-ratio: 21 / 8; max-height: 380px; width: 100%; border-radius: 16px; margin-top: 20px; }
+.ph.banner > span { font-size: 4rem; }
+
+.prog { grid-template-columns: 240px minmax(0, 1fr); gap: 20px; padding: 14px; align-items: start; }
+.prog .ph.campus { aspect-ratio: 4 / 3; border-radius: var(--radius-2); }
+.prog-body { display: grid; gap: 8px; padding: 4px 6px 4px 0; }
+@media (max-width: 640px) {
+  .prog { grid-template-columns: 1fr; }
+  .prog-body { padding: 0 4px 4px; }
 }
