@@ -1,0 +1,191 @@
+{
+  "id": "goi-ies",
+  "name": "Government of Ireland International Education Scholarships (GOI-IES)",
+  "country": "Ireland",
+  "region_label": "Ireland",
+  "card_line": "Full one-year fee waiver plus a €10,000 stipend for a master's at an Irish university.",
+  "level": "Master's (1 year)",
+  "funding": "Mostly funded",
+  "funding_note": "Tuition and registration are waived for one year and €10,000 helps with living costs; travel, visa and insurance are not covered, and €10,000 will not cover a full year in Dublin.",
+  "stipend": "€10,000 for the year (two €5,000 instalments, or monthly)",
+  "covers": [
+    {
+      "item": "Tuition",
+      "detail": "Full tuition fee and registration charge waived by the host institution for the scholarship year. For 3-semester courses the institution may extend the waiver; the stipend stays €10,000."
+    },
+    {
+      "item": "Stipend",
+      "detail": "€10,000 for one year, paid via the host institution in two €5,000 instalments (or smaller monthly amounts); first payment expected end of October."
+    },
+    {
+      "item": "Travel",
+      "detail": "Not covered."
+    },
+    {
+      "item": "Housing",
+      "detail": "Not covered separately; comes out of the stipend."
+    },
+    {
+      "item": "Insurance",
+      "detail": "Not covered."
+    },
+    {
+      "item": "Application fees",
+      "detail": "Not covered; a deposit that counts towards tuition must be refunded."
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Academic minimum",
+      "detail": "No fixed minimum; the call asks for an outstanding academic record, which carries 40 of 100 marks. Courses set their own bar (Trinity IDM asks 2.1, 60-69%; TU Dublin, UCC and Griffith ask 2.2)."
+    },
+    {
+      "item": "Offer of a place",
+      "detail": "Conditional or final offer for a full-time, in-person, fee-paying international place on a 1-year+ taught master's, level 9 postgraduate diploma or research degree at an eligible Irish institution."
+    },
+    {
+      "item": "Work experience",
+      "detail": "Not required."
+    },
+    {
+      "item": "Language",
+      "detail": "No scholarship test; the university sets it (Trinity: IELTS 6.5 with 6.0 per band; TU Dublin: IELTS 6.0). References must be in English."
+    },
+    {
+      "item": "Age",
+      "detail": "No age limit stated."
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Not for the scholarship; some courses require one (Trinity MSc Interactive Digital Media)."
+    },
+    {
+      "item": "Domicile",
+      "detail": "Domicile outside the EU/EEA, Switzerland and UK; not Russian or Belarusian; never held GOI-IES before. India is not excluded."
+    }
+  ],
+  "academic_min": "No fixed minimum (course entry 2.2 to 2.1, i.e. 60%+ for Trinity)",
+  "above_70": false,
+  "ignou_note": "Not stated on official pages. Online or distance courses in Ireland are not eligible for the award; nothing is said about a distance first degree.",
+  "cycle": {
+    "intake": "September 2027",
+    "opens": "Unconfirmed (HEA: 2027 call information will be published in due course)",
+    "deadline": "Unconfirmed for 2027 (2026 call closed 12 March 2026, 5 p.m. Irish time)",
+    "status": "Opens soon"
+  },
+  "how_to_apply": [
+    "Apply for admission to an eligible Irish course first and get a conditional or final offer (offer letter, admissions email or portal screenshot).",
+    "When the HEA opens the 2027 call, create an account on its online system and pass the eligibility questions.",
+    "Write the application yourself (academic record 40 marks, personal statement 45 marks, two references 15 marks); AI-written content is banned.",
+    "Submit once only; multiple applications are disqualified.",
+    "Institutions shortlist; results came in early June in the 2026 round, with studies starting in September or October."
+  ],
+  "programs": [
+    {
+      "institute": "Trinity College Dublin",
+      "city": "Dublin",
+      "course": "MSc Interactive Digital Media",
+      "duration": "1 year full-time (90 ECTS)",
+      "language": "English",
+      "tuition": "Unconfirmed (waived under GOI-IES)",
+      "entry": "2.1 (60-69%) or higher, exceptions for strong professional or creative experience; portfolio; IELTS 6.5 (6.0 per band).",
+      "link": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/",
+      "note": "Open to non-computing backgrounds; game design listed as a career area. Closing date 31 July 2027."
+    },
+    {
+      "institute": "Technological University Dublin",
+      "city": "Dublin (Grangegorman)",
+      "course": "MSc Creative Digital Media and UX",
+      "duration": "1.5 years (3 semesters, 90 ECTS)",
+      "language": "English",
+      "tuition": "€20,250 total (non-EU)",
+      "entry": "Honours bachelor's at 2.2 or higher in a relevant field (design, humanities, computer science etc.), statement of purpose, possible interview, IELTS 6.0.",
+      "link": "https://www.tudublin.ie/study/postgraduate/courses/creative-digital-media/",
+      "note": "Conversion course that includes building small mobile apps and games; GOI-IES fee waiver for the third semester is at TU Dublin's discretion."
+    },
+    {
+      "institute": "University College Cork",
+      "city": "Cork",
+      "course": "MSc Interactive Media",
+      "duration": "1 year full-time",
+      "language": "English",
+      "tuition": "€29,614 (non-EU)",
+      "entry": "Any discipline with at least a 2.2 honours degree (NFQ level 8) or equivalent.",
+      "link": "https://www.ucc.ie/en/ckr05/",
+      "note": "Modules include 3D graphics and modelling, mobile multimedia and HCI; non-EU closing date 15 June."
+    },
+    {
+      "institute": "University of Limerick",
+      "city": "Limerick",
+      "course": "Interaction and Experience Design MA/MSc",
+      "duration": "1 year full-time, in person",
+      "language": "English",
+      "tuition": "€21,500 per year (non-EU)",
+      "entry": "Unconfirmed",
+      "link": "https://www.ul.ie/study/postgraduate/interaction-and-experience-design-ma-or-msc",
+      "note": "Interaction design, prototyping, VR and IoT; no games module listed."
+    },
+    {
+      "institute": "Griffith College",
+      "city": "Dublin",
+      "course": "MSc Interactive Digital Media",
+      "duration": "1 year full-time",
+      "language": "English",
+      "tuition": "Unconfirmed (non-EU fee not listed)",
+      "entry": "Level 8 honours degree 2.2 or above in any discipline and/or relevant work experience; English proof (Duolingo accepted).",
+      "link": "https://www.griffith.ie/faculties/computing/courses/msc-applied-digital-media",
+      "note": "Private college on the GOI-IES list; has a game development elective."
+    }
+  ],
+  "fit": "Ireland is the quickest route abroad: one year, no fixed grade floor, and UCC and Griffith take any 2.2 degree. No dedicated games master's runs full-time in person, so options are interactive media. With about 60 awards a year, the statement and portfolio must carry the bid, and €10,000 leaves a living-cost gap.",
+  "sources": [
+    {
+      "label": "HEA GOI-IES page",
+      "url": "https://hea.ie/goi-ies/"
+    },
+    {
+      "label": "2026 GOI-IES Call Document",
+      "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf"
+    },
+    {
+      "label": "2026 GOI-IES FAQs",
+      "url": "https://hea.ie/assets/uploads/2025/12/2026-GOI-IES-FAQs.pdf"
+    },
+    {
+      "label": "2026 GOI-IES Appendix 1 (eligible institutions)",
+      "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Appendix-1_Updated_28-January-2026.pdf"
+    },
+    {
+      "label": "Trinity MSc Interactive Digital Media",
+      "url": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/"
+    },
+    {
+      "label": "Trinity IDM application requirements",
+      "url": "https://tcd.ie/scss/courses/postgraduate/interactive-digital-media/application-requirements"
+    },
+    {
+      "label": "TU Dublin MSc Creative Digital Media and UX",
+      "url": "https://www.tudublin.ie/study/postgraduate/courses/creative-digital-media/"
+    },
+    {
+      "label": "UCC MSc Interactive Media",
+      "url": "https://www.ucc.ie/en/ckr05/"
+    },
+    {
+      "label": "UL Interaction and Experience Design",
+      "url": "https://www.ul.ie/study/postgraduate/interaction-and-experience-design-ma-or-msc"
+    },
+    {
+      "label": "Griffith College MSc Interactive Digital Media",
+      "url": "https://www.griffith.ie/faculties/computing/courses/msc-applied-digital-media"
+    }
+  ],
+  "unconfirmed": [
+    "2027 call opening date and deadline (HEA has not published them; 2026 deadline was 12 March 2026).",
+    "Number of awards for 2027 (about 60 in 2026/27).",
+    "Trinity MSc Interactive Digital Media non-EU fee.",
+    "University of Limerick Interaction and Experience Design entry requirements.",
+    "Griffith College non-EU fee.",
+    "Whether the 2027 list of eligible institutions matches the 2026 Appendix 1."
+  ]
+}

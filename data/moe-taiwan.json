@@ -1,0 +1,164 @@
+{
+ "id": "moe-taiwan",
+ "name": "MOE Taiwan Scholarship",
+ "country": "Taiwan",
+ "region_label": "Taiwan",
+ "card_line": "Taiwan government stipend plus tuition support for a Master's at a Taiwanese university.",
+ "level": "Master's (up to 2 years)",
+ "funding": "Mostly funded",
+ "funding_note": "Pays a monthly allowance and up to NT$40,000 per semester of tuition; housing, insurance, admin fees and airfare are not covered.",
+ "stipend": "NT$20,000/month",
+ "covers": [
+  {
+   "item": "Monthly allowance",
+   "detail": "NT$20,000 per month for Master's and doctoral students (about 1 NTD = 2.93 INR per the guide)."
+  },
+  {
+   "item": "Tuition",
+   "detail": "MOE pays up to NT$40,000 per semester for tuition and miscellaneous fees; any excess is paid by the student. Some universities may give extra discounts."
+  },
+  {
+   "item": "Not covered",
+   "detail": "Administration fees, thesis supervision fees, insurance, accommodation and internet."
+  },
+  {
+   "item": "Airfare",
+   "detail": "Not mentioned in the 2026 India guide."
+  },
+  {
+   "item": "Duration",
+   "detail": "Master's up to 2 years; award years run 1 September to 31 August; no deferral."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "No minimum stated; requires post-secondary degree(s) with an 'excellent academic record'. GPA conversion given: GPA (4.0) = (CGPA ÷ 10) × 4."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required."
+  },
+  {
+   "item": "Language",
+   "detail": "100% English-taught programme: IELTS 6.0+, TOEFL iBT 60+, TOEFL pBT 550+, or a transcript with at least 90/100 from an English-taught programme. Otherwise TOCFL Level 3+. Preference for TOCFL B1 or IELTS 6.5+."
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit stated."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required by the scholarship; some programmes (e.g. Yuan Ze) require one."
+  },
+  {
+   "item": "Other",
+   "detail": "Indian citizen of good moral character; not already studying in Taiwan at the same level; no other Taiwan government scholarship; must apply to a Taiwan university separately."
+  }
+ ],
+ "academic_min": "No minimum stated ('excellent record')",
+ "above_70": null,
+ "ignou_note": "Not stated on official pages. The guide only requires in-person registration at a Taiwan university after arrival.",
+ "cycle": {
+  "intake": "September 2027",
+  "opens": "Unconfirmed (2026 cycle opened 1 Feb 2026)",
+  "deadline": "Unconfirmed (2026 cycle closed 31 Mar 2026)",
+  "status": "Opens soon"
+ },
+ "how_to_apply": [
+  "Pick an English-taught Master's and apply to the university directly before its own deadline.",
+  "Fill the online Taiwan Scholarship application at taiwanscholarship.moe.gov.tw/Apply during the window (1 Feb–31 Mar in 2026).",
+  "Upload passport copy, highest degree and transcripts, proof of university application, IELTS/TOEFL or TOCFL, signed Terms of Agreement, and two signed recommendation letters.",
+  "Attend the document review and personal interview with TECC India.",
+  "Check results on the TECC India website (15 May in 2026), then send your university admission letter to TECC (by 30 June in 2026)."
+ ],
+ "programs": [
+  {
+   "institute": "Southern Taiwan University of Science and Technology (STUST) – Dept. of Multimedia and Entertainment Science",
+   "city": "Tainan",
+   "course": "International Master's Program, Multimedia and Entertainment Science",
+   "duration": "2 years",
+   "language": "Fully English-taught or fully Chinese-taught tracks",
+   "tuition": "Unconfirmed",
+   "entry": "University degree from an MOE-recognised university; language proof (details on department page)",
+   "link": "https://mes.stust.edu.tw/en/node/Master",
+   "note": "Explicitly prepares for game design, interactive storytelling and creative media; 29 credits plus thesis."
+  },
+  {
+   "institute": "National Taipei University of Technology (Taipei Tech)",
+   "city": "Taipei",
+   "course": "International Master Program of Interaction Design and Innovation",
+   "duration": "2 years",
+   "language": "English (international programme; confirm with department)",
+   "tuition": "Unconfirmed",
+   "entry": "Bachelor's; statement of purpose, CV, language proof",
+   "link": "https://sites.google.com/mail.ntut.edu.tw/ixd",
+   "note": "Design plus programming; lists game designer among career roles."
+  },
+  {
+   "institute": "Yuan Ze University – Dept. of Information Communication",
+   "city": "Taoyuan",
+   "course": "Master of Information Communication",
+   "duration": "Unconfirmed",
+   "language": "Combined English/Chinese",
+   "tuition": "Unconfirmed",
+   "entry": "Undergraduate diploma; English; 2 references; statement of purpose; relevant portfolio required",
+   "link": "https://yzu-apply.yzu.edu.tw/en_US/courses/course/52-",
+   "note": "Interactive media technology and digital media content design. Mixed language may need a 100% English-taught confirmation for the scholarship."
+  },
+  {
+   "institute": "National Chengchi University (NCCU)",
+   "city": "Taipei",
+   "course": "Graduate Program in Digital Content and Technologies (Creative Communication / Information Technology tracks)",
+   "duration": "Unconfirmed",
+   "language": "Unconfirmed",
+   "tuition": "Unconfirmed",
+   "entry": "Unconfirmed",
+   "link": "https://dct.nccu.edu.tw/eng/PageDoc?fid=12465",
+   "note": "Top public university; check whether the master's is English-taught before choosing it."
+  }
+ ],
+ "fit": "No stated marks cut-off or age limit makes this one of your more reachable options, and IELTS 6.0 is modest. Taiwan's English-taught game options are fewer and less famous, and the money covers tuition and living but not flights or housing, so plan some savings.",
+ "sources": [
+  {
+   "label": "TECC India – 2026 India Taiwan Scholarship Guide (24 Feb 2026)",
+   "url": "https://www.roc-taiwan.org/uploads/sites/16/2026/02/2026_India_Taiwan_Scholarship_Guide_24_Feb_2026.pdf"
+  },
+  {
+   "label": "TECC India – 2026 MOE Taiwan Scholarship Selection Guide",
+   "url": "https://roc-taiwan.org/uploads/sites/16/2026/01/2026_Ministry_of_Education_Taiwan_Scholarship_Selection_Guide_India.pdf"
+  },
+  {
+   "label": "Taiwan Scholarship online application",
+   "url": "https://taiwanscholarship.moe.gov.tw/Apply/"
+  },
+  {
+   "label": "STUST – Multimedia and Entertainment Science Master's",
+   "url": "https://mes.stust.edu.tw/en/node/Master"
+  },
+  {
+   "label": "STUST – Eligibility",
+   "url": "https://mes.stust.edu.tw/en/node/el"
+  },
+  {
+   "label": "Taipei Tech – Interaction Design and Innovation",
+   "url": "https://sites.google.com/mail.ntut.edu.tw/ixd"
+  },
+  {
+   "label": "Yuan Ze University – Master of Information Communication",
+   "url": "https://yzu-apply.yzu.edu.tw/en_US/courses/course/52-"
+  },
+  {
+   "label": "NCCU – Digital Content and Technologies",
+   "url": "https://dct.nccu.edu.tw/eng/PageDoc?fid=12465"
+  }
+ ],
+ "unconfirmed": [
+  "2027 Taiwan Scholarship (India) dates not yet published; 2026 ran 1 Feb–31 Mar 2026.",
+  "Whether airfare is covered is not stated in the 2026 India guide.",
+  "Whether IGNOU/distance degrees are accepted is not addressed.",
+  "Tuition for STUST, Taipei Tech, Yuan Ze and NCCU programmes not confirmed on official pages.",
+  "Taipei Tech programme's English-only status and entry scores not confirmed on its official page (Mastersportal lists English, IELTS 5.5).",
+  "NCCU Digital Content master's language and duration not confirmed."
+ ]
+}

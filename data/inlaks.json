@@ -1,0 +1,175 @@
+{
+ "id": "inlaks",
+ "name": "Inlaks Shivdasani Foundation Scholarship",
+ "country": "UK, Europe or USA",
+ "region_label": "UK · Europe · USA",
+ "card_line": "Up to USD 120,000 for young Indians admitted to top Master's courses in the UK, Europe or USA.",
+ "level": "Master's or degree course (9 months – 4 years)",
+ "funding": "Fully funded",
+ "funding_note": "Covers tuition, living, one-way travel, visa and health allowance up to a USD 120,000 cap; courses costing more need proof of extra funds.",
+ "stipend": "Unconfirmed (living costs included within USD 120,000 total)",
+ "covers": [
+  {
+   "item": "Total value",
+   "detail": "Up to USD 120,000 (2026 cycle)."
+  },
+  {
+   "item": "Tuition",
+   "detail": "Included within the award."
+  },
+  {
+   "item": "Living expenses",
+   "detail": "Included within the award; monthly figure not published."
+  },
+  {
+   "item": "Travel",
+   "detail": "One-way travel."
+  },
+  {
+   "item": "Visa and health",
+   "detail": "Visa costs and a health allowance."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Social Sciences, Humanities, Law, Fine Arts, Architecture and related: 65%, CGPA 6.8/10 or GPA 2.6/4. Mathematics, Sciences, Environment and related: 70%, CGPA 7.2/10 or GPA 3/4."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required; past and present achievements and future potential are weighed."
+  },
+  {
+   "item": "Language",
+   "detail": "Any English certificate the university requires must be obtained before applying."
+  },
+  {
+   "item": "Age",
+   "detail": "Born on or after 1 January 1996 (2026 cycle)."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Fine and performing arts applicants are assessed mainly on portfolio."
+  },
+  {
+   "item": "Admission",
+   "detail": "A conditional or unconditional offer is required before applying; Indian passport holder resident in India; degree from a recognised Indian university (final-year students may apply)."
+  },
+  {
+   "item": "Excluded subjects",
+   "detail": "Business and Finance, Computer Science, Engineering, Fashion Design, Film and Film Animation, Hospitality, MBA, Medicine, Music, among others. Game or interactive design is not listed as excluded, but CS-based game development likely falls under Computer Science."
+  }
+ ],
+ "academic_min": "65% (arts/humanities) or 70% (sciences)",
+ "above_70": false,
+ "ignou_note": "Not stated on official pages. Requires a degree from a recognised Indian university.",
+ "cycle": {
+  "intake": "Autumn 2027 (2027–28)",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed (2026 cycle closed 31 Mar 2026)",
+  "status": "Opens soon"
+ },
+ "how_to_apply": [
+  "Get an offer (conditional is fine) from an eligible Master's programme in the UK, Europe or USA, and pass the required English test.",
+  "When the 2027 cycle opens, use 'Apply Now' on inlaksfoundation.org/scholarships and follow that year's instruction PDF.",
+  "Applications are reviewed in April; if not contacted by 30 April, assume you were not moved forward (2026 timeline).",
+  "Shortlisted candidates take an online preliminary interview (around May).",
+  "Finalists attend an in-person interview in Mumbai (late May in 2026); conditional offer conditions must be met before it."
+ ],
+ "programs": [
+  {
+   "institute": "Royal College of Art",
+   "city": "London",
+   "course": "MA Information Experience Design",
+   "duration": "1 year (45 weeks)",
+   "language": "English",
+   "tuition": "£40,200 (overseas, September 2027 entry)",
+   "entry": "Selected on merit; IELTS Academic 6.5 (5.5 each); portfolio PDF of up to two projects, 300-word statement, 2-minute video",
+   "link": "https://www.rca.ac.uk/study/schools/school-of-communication/ied",
+   "note": "Deadline 8 January 2027, 12 noon. Interactive and experiential design rather than pure games; programme under revalidation."
+  },
+  {
+   "institute": "National Film and Television School (NFTS)",
+   "city": "Beaconsfield",
+   "course": "MFA Games Design and Development",
+   "duration": "2 years",
+   "language": "English",
+   "tuition": "£27,600/year (international, January 2027 intake)",
+   "entry": "Degree not strictly required if portfolio and track record are strong; online digital portfolio",
+   "link": "https://nfts.co.uk/games-design-and-development",
+   "note": "Industry-facing games school. Check that Inlaks does not treat it as 'Film'."
+  },
+  {
+   "institute": "NYU Tisch – Game Center",
+   "city": "New York",
+   "course": "MFA Game Design",
+   "duration": "2 years, full-time",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "Accredited bachelor's; portfolio of work with design statements, resume, statement, critical analysis, 2 recommendations; competitive TOEFL 100+ or IELTS equivalent; no GRE",
+   "link": "https://gamecenter.nyu.edu/academics/game-design-mfa/apply/",
+   "note": "Fall 2026 deadline was 1 December 2025; Fall 2027 date not shown. Two-year New York costs may exceed the USD 120,000 cap."
+  },
+  {
+   "institute": "USC School of Cinematic Arts – Interactive Media & Games",
+   "city": "Los Angeles",
+   "course": "MFA Interactive Media / MS Game Design and Development",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "Bachelor's; SlideRoom supplemental materials and 2 recommendations; TOEFL/IELTS/PTE (no Duolingo)",
+   "link": "https://games.usc.edu/graduate-applications",
+   "note": "Cinematic Arts deadline is 15 November each year. The Viterbi MS Computer Science (Game Development) falls under Inlaks' excluded Computer Science."
+  },
+  {
+   "institute": "Aalto University",
+   "city": "Espoo",
+   "course": "Game Design and Development, Master of Arts (Art and Design)",
+   "duration": "2 years, full-time",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "Relevant bachelor's; any bachelor's can apply for the major (per older programme page)",
+   "link": "https://www.aalto.fi/en/study-options/masters-programme-in-new-media-game-design-and-production",
+   "note": "Strong European game school. The page read showed old fees (€15,000/year) and dates; check the current page."
+  }
+ ],
+ "fit": "Your BBA likely sits in the 65% humanities/social-science band, so check your exact marks. Inlaks funds design-led game Master's well, but excludes Computer Science and Film, so pitch a design or art MFA, not a coding degree. You need an offer first and a strong portfolio; your shipped games are the main asset.",
+ "sources": [
+  {
+   "label": "Inlaks Foundation – Scholarships",
+   "url": "https://inlaksfoundation.org/scholarships"
+  },
+  {
+   "label": "Imperial College – Inlaks Scholarship 2026/27 (closing date)",
+   "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/the-inlaks-scholarship-20262027.php"
+  },
+  {
+   "label": "Royal College of Art – Information Experience Design MA",
+   "url": "https://www.rca.ac.uk/study/schools/school-of-communication/ied"
+  },
+  {
+   "label": "NFTS – Games Design and Development",
+   "url": "https://nfts.co.uk/games-design-and-development"
+  },
+  {
+   "label": "NYU Game Center – MFA Apply",
+   "url": "https://gamecenter.nyu.edu/academics/game-design-mfa/apply/"
+  },
+  {
+   "label": "USC Games – Graduate Applications",
+   "url": "https://games.usc.edu/graduate-applications"
+  },
+  {
+   "label": "Aalto University – Game Design and Development MA",
+   "url": "https://www.aalto.fi/en/study-options/masters-programme-in-new-media-game-design-and-production"
+  }
+ ],
+ "unconfirmed": [
+  "2027 Inlaks cycle opening and deadline not yet published (2026 cycle closed 31 Mar 2026, per Imperial College).",
+  "Monthly living amount within the award is not published.",
+  "Whether IGNOU/distance degrees are accepted is not addressed.",
+  "Whether Inlaks treats game design courses at film schools (NFTS, USC Cinematic Arts) as excluded 'Film' is not stated.",
+  "NYU and USC tuition, USC duration, and Aalto's current tuition and 2027 dates not confirmed on pages read.",
+  "Age rule for the 2027 cycle (2026 rule: born on or after 1 Jan 1996)."
+ ]
+}

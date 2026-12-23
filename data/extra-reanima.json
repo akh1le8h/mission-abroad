@@ -1,0 +1,56 @@
+{
+ "id": "reanima",
+ "name": "Erasmus Mundus RE:ANIMA – European Master in Animation",
+ "country": "Portugal, Belgium, Ireland",
+ "region_label": "Europe",
+ "card_line": "Two-year joint animation Master's in Lisbon, Genk and Dublin, full tuition plus €1,400 a month.",
+ "level": "Master's (2 years, 120 ECTS)",
+ "funding": "Fully funded",
+ "funding_note": "15 to 18 Erasmus Mundus scholarships per intake cover the full tuition fee plus a €1,400 monthly allowance for installation, travel and living, for up to 24 months. Without a scholarship the programme fee is €15,000 for four semesters.",
+ "stipend": "€1,400 per month, up to 24 months",
+ "covers": [
+  {"item": "Tuition", "detail": "Full tuition fee covered for scholarship holders (programme fee is €15,000 for the whole course otherwise)"},
+  {"item": "Monthly allowance", "detail": "€1,400 per month during academic activities, max 24 months"},
+  {"item": "Travel and installation", "detail": "Expected to be paid from the monthly allowance"},
+  {"item": "Housing", "detail": "Paid from the allowance; not provided"},
+  {"item": "Insurance", "detail": "Unconfirmed: not stated on the official scholarship page"}
+ ],
+ "eligibility": [
+  {"item": "Academic minimum", "detail": "BA related to animation or film production, at EQF level 6 or above; other degrees accepted with relevant professional animation experience. No minimum grade stated."},
+  {"item": "Work experience", "detail": "Not required for animation or film graduates; needed (animation experience) for applicants from other degrees"},
+  {"item": "Language", "detail": "English CEFR B2: IELTS 6.0, TOEFL iBT 79, Duolingo 110 or TOEIC as listed"},
+  {"item": "Age", "detail": "No age limit stated"},
+  {"item": "Portfolio", "detail": "PDF portfolio up to 12 pages, showreel up to 2 minutes, a 400-word project concept for a first film or expanded-animation idea with up to two images, and a motivation letter up to 1,500 characters"}
+ ],
+ "academic_min": "No minimum grade stated; animation/film BA or professional animation experience",
+ "above_70": false,
+ "ignou_note": "No statement on distance or open degrees found. A BBA is not an animation degree, so entry would depend on proving professional animation experience through the showreel and portfolio. Confirm with the consortium before applying.",
+ "cycle": {"intake": "September 2027", "opens": "Unconfirmed", "deadline": "27 January 2027, 23:59 (WET)", "status": "Unconfirmed"},
+ "how_to_apply": [
+  "Check the application requirements page and gather proof of animation experience (credits, client work, published projects).",
+  "Prepare a 12-page PDF portfolio, a 2-minute showreel with subtitles marking your credited work, a 400-word project concept and a short motivation letter.",
+  "Take an English test (IELTS 6.0 or equivalent) unless exempt.",
+  "Submit through the RE:ANIMA application page before 27 January 2027, 23:59 WET."
+ ],
+ "programs": [
+  {"institute": "Universidade Lusófona (coordinator), Film and Media Arts Department", "city": "Lisbon, Portugal", "course": "RE:ANIMA – European Master in Animation", "duration": "Part of 2-year joint programme", "language": "Unconfirmed (application requires English B2)", "tuition": "Covered for scholarship holders; €15,000 total otherwise", "entry": "Animation/film BA or animation experience, portfolio, showreel", "link": "https://www.reanima.eu/about/about-the-master", "note": "Focus on animation creativity, storytelling and artistic research"},
+  {"institute": "LUCA School of Arts (Campus C-mine)", "city": "Genk, Belgium", "course": "RE:ANIMA mobility semester", "duration": "Unconfirmed", "language": "Unconfirmed", "tuition": "Included in the joint programme", "entry": "As above", "link": "https://www.reanima.eu/about/mobility-scheme", "note": "Experimental and expanded animation"},
+  {"institute": "IADT – Institute of Art, Design and Technology", "city": "Dún Laoghaire (Dublin), Ireland", "course": "RE:ANIMA mobility semester", "duration": "Unconfirmed", "language": "English", "tuition": "Included in the joint programme", "entry": "As above", "link": "https://www.reanima.eu/", "note": "Joined the consortium from 2026–2027"}
+ ],
+ "fit": "Close to games through animation, storytelling and 3D, with full tuition and a stipend and no grade cut-off. The weak point is entry: it expects an animation or film degree, so a BBA holder must prove real animation experience through the showreel. Best treated as a stretch unless the portfolio is animation-heavy.",
+ "sources": [
+  {"label": "RE:ANIMA home", "url": "https://www.reanima.eu/"},
+  {"label": "RE:ANIMA – Application requirements", "url": "https://www.reanima.eu/application/application-requirements"},
+  {"label": "RE:ANIMA – Scholarships", "url": "https://www.reanima.eu/application/scholarships"},
+  {"label": "RE:ANIMA – Tuition fees", "url": "https://www.reanima.eu/application/tuition-fees"},
+  {"label": "RE:ANIMA – About the master", "url": "https://www.reanima.eu/about/about-the-master"},
+  {"label": "EACEA – Erasmus Mundus catalogue", "url": "https://www.eacea.ec.europa.eu/scholarships/emjmd-catalogue"}
+ ],
+ "unconfirmed": [
+  "Application opening date for the 2027 intake",
+  "Language of instruction (only English B2 entry requirement read)",
+  "Which semester is spent in which city",
+  "Whether insurance is included",
+  "Whether non-animation degree holders with game/3D experience are accepted"
+ ]
+}

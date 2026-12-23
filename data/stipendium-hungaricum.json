@@ -1,0 +1,68 @@
+{
+  "id": "stipendium-hungaricum",
+  "name": "Stipendium Hungaricum",
+  "country": "Hungary",
+  "region_label": "Hungary",
+  "card_line": "Hungarian government award: free tuition, dorm place, insurance and a small monthly stipend.",
+  "level": "Master's (2 years, 4 semesters)",
+  "funding": "Mostly funded",
+  "funding_note": "Tuition, a dorm place or housing contribution and health insurance are covered; the stipend is small and international travel is not paid by Hungary.",
+  "stipend": "HUF 43,700/month (about €120), paid 12 months a year",
+  "covers": [
+    {"item": "Tuition", "detail": "Fully exempt from tuition fees for the whole programme."},
+    {"item": "Monthly stipend", "detail": "HUF 43,700 (about €120) per month, 12 months a year, for bachelor's and master's students (2027/28 call; rate as of 9 Oct 2026)."},
+    {"item": "Housing", "detail": "Free dormitory place subject to capacity, or HUF 40,000/month (about €110) towards rent. May not cover full rent in Budapest."},
+    {"item": "Insurance", "detail": "Hungarian public healthcare plus supplementary insurance up to HUF 65,000 (about €178) per year."},
+    {"item": "Travel", "detail": "Not covered by Hungary. An older UGC notice (2018 cycle) said UGC pays international travel for selected Indian students; current UGC practice is unconfirmed."},
+    {"item": "Hungarian language course", "detail": "Compulsory Hungarian-as-a-foreign-language course in year one; failing its exam cuts the stipend to HUF 30,000/month."}
+  ],
+  "eligibility": [
+    {"item": "Academic minimum", "detail": "Hungary sets no grade floor; the host university's entrance exam needs at least 56/100. India's nominating body (UGC) has asked for at least 60% in the last qualifying exam, with CGPA converted to a percentage (per 2026-27 UGC call as reported, and the 2018 UGC notice)."},
+    {"item": "Prior degree", "detail": "Bachelor's degree certificate needed for a master's, held by 1 August 2027 (final-semester students can submit a declaration first). MOME checks foreign degrees for equivalence to a Hungarian bachelor's."},
+    {"item": "Work experience", "detail": "Not required by the scholarship. MOME says no professional experience is needed for Interaction Design MA."},
+    {"item": "Language", "detail": "Set by each university. MOME English-taught MAs need at least B2 English (C1 preferred), assessed at interview; no certificate required. ELTE Communication and Media MA asks IELTS 6.0 or TOEFL iBT 72-94."},
+    {"item": "Age", "detail": "Applicants born after 31 August 2009 are not eligible (no upper age limit stated)."},
+    {"item": "Portfolio", "detail": "Required for art and design programmes such as MOME Animation MA and Interaction Design MA, uploaded with the application."},
+    {"item": "Nomination", "detail": "Must be nominated by India's Sending Partner. In India the University Grants Commission (UGC) handles nomination under the India-Hungary education exchange agreement with the Ministry of Education; UGC has also asked for a hard copy of the application."}
+  ],
+  "academic_min": "60% in last qualifying exam (UGC, India)",
+  "above_70": false,
+  "ignou_note": "Not stated on official pages. UGC asks for a degree from a recognised institution; MOME runs its own equivalency check on foreign bachelor's degrees.",
+  "cycle": {
+    "intake": "September 2027 (2027/28)",
+    "opens": "Online application system opened December 2026 (call posted 14 Dec 2026)",
+    "deadline": "15 January 2027, 2 p.m. CET (online, to Tempus Public Foundation); UGC hard-copy date for 2027-28 Unconfirmed",
+    "status": "Open now"
+  },
+  "how_to_apply": [
+    "Pick up to two programmes in the Study Finder (order cannot be changed later) and check each university's entry rules.",
+    "Watch the UGC website for its 2027-28 notice and any India-specific form or hard-copy deadline.",
+    "Apply online at apply.stipendiumhungaricum.hu by 15 January 2027, 2 p.m. CET with motivation letter, transcripts, degree or declaration, passport and portfolio.",
+    "UGC sends India's nomination list to Tempus Public Foundation by 28 February 2027.",
+    "Take the university entrance exam or online interview (mid-March to end of May 2027).",
+    "Results arrive from end of June 2027; accept online and upload missing documents by 1 August 2027, then apply for the visa."
+  ],
+  "programs": [
+    {"institute": "Moholy-Nagy University of Art and Design (MOME)", "city": "Budapest", "course": "Animation MA (in English)", "duration": "2 years (4 semesters)", "language": "English", "tuition": "Free under Stipendium Hungaricum (self-funded non-EU: €12,000 per semester)", "entry": "Any bachelor's (BA or BSc) judged equivalent, B2 English, portfolio review then online interview in April.", "link": "https://apply.stipendiumhungaricum.hu/courses/course/4058", "note": "Graduates go into video game design and game graphics; MOME accepts video games and interactive work in the portfolio. India is on the eligible list."},
+    {"institute": "Moholy-Nagy University of Art and Design (MOME)", "city": "Budapest", "course": "Interaction Design MA", "duration": "2 years (4 semesters)", "language": "English", "tuition": "Free under Stipendium Hungaricum", "entry": "Any bachelor's judged equivalent, B2 English, portfolio of 10-50 pages with digital product case studies; no work experience needed.", "link": "https://apply.stipendiumhungaricum.hu/courses/course/4056", "note": "Strong match for a developer with app and UX work; India is on the eligible list."},
+    {"institute": "Eötvös Loránd University (ELTE)", "city": "Budapest", "course": "MSc Computer Science", "duration": "2 years (4 semesters, 120 ECTS)", "language": "English", "tuition": "Free under Stipendium Hungaricum", "entry": "BSc in Computer Science, or a bachelor's with at least 60 ECTS in informatics and maths; online programming exam; B2 English.", "link": "https://apply.stipendiumhungaricum.hu/courses/course/441", "note": "No games or graphics specialisation (tracks: software architecture, cybersecurity, fintech, AI). A BBA is unlikely to meet the 60 ECTS informatics rule."}
+  ],
+  "fit": "Hungary is the easiest of the government awards to qualify for: UGC's 60% bar is below 70%, and MOME's Animation and Interaction Design MAs take any bachelor's with a strong portfolio. The weak points are the tiny stipend, a compulsory Hungarian course, no game-specific master's, and marks that must clear 60%.",
+  "sources": [
+    {"label": "Stipendium Hungaricum Call for Applications 2027/28 (BA, MA, one-tier)", "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"},
+    {"label": "Stipendium Hungaricum news: Apply for 2027/2028", "url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"},
+    {"label": "Application portal", "url": "https://apply.stipendiumhungaricum.hu/"},
+    {"label": "MOME Animation MA on Stipendium Hungaricum portal", "url": "https://apply.stipendiumhungaricum.hu/courses/course/4058"},
+    {"label": "MOME Interaction Design MA on Stipendium Hungaricum portal", "url": "https://apply.stipendiumhungaricum.hu/courses/course/4056"},
+    {"label": "ELTE MSc Computer Science on Stipendium Hungaricum portal", "url": "https://apply.stipendiumhungaricum.hu/courses/course/441"},
+    {"label": "MOME Animation MA application (fees, portfolio)", "url": "https://mome.hu/en/animation-ma-in-english-application"},
+    {"label": "UGC notice on Stipendium Hungaricum (2018, via Kakatiya University)", "url": "https://kakatiya.ac.in/web/notifications/1482_notice.pdf"},
+    {"label": "Kashmir Life: UGC invites applications 2026-27", "url": "https://kashmirlife.net/ugc-invites-applications-for-stipendium-hungaricum-scholarship-2026-27-420377/"}
+  ],
+  "unconfirmed": [
+    "UGC's own 2027-28 notice (India hard-copy deadline, form, 60% rule for this cycle) was not found; the 60% figure comes from the 2018 UGC notice and a news report of the 2026-27 notice.",
+    "Whether UGC still pays international travel for Indian awardees (stated only in the 2018 notice).",
+    "Number of awards for India in 2027-28 (200 offered in 2026-27 per news report).",
+    "MOME's 2027 admission round dates beyond the 15 January 2027 Stipendium Hungaricum deadline."
+  ]
+}

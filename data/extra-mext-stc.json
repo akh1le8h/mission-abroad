@@ -1,0 +1,134 @@
+{
+ "id": "mext-stc",
+ "name": "MEXT Scholarship – Specialized Training College Students",
+ "country": "Japan",
+ "region_label": "East Asia",
+ "card_line": "A Japanese language year, then a 2-year senmon gakko course; tuition waived plus ¥117,000 a month.",
+ "level": "Vocational (specialized training college, 2-year course after 1 preparatory year)",
+ "funding": "Fully funded",
+ "funding_note": "Japanese government scholarship. Entrance, matriculation and tuition fees are waived at the preparatory school and the college, with a monthly allowance of ¥117,000 and a flight to Japan. Dormitory housing is generally available in the preparatory year, but rent is paid from the allowance.",
+ "stipend": "¥117,000 per month (about Rs.68,800 per the Embassy), plus ¥2,000–3,000 in designated regions",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Entrance exam, matriculation and tuition fees waived at the preparatory institution and the specialized training college"
+  },
+  {
+   "item": "Monthly allowance",
+   "detail": "¥117,000 per month, plus a ¥2,000 or ¥3,000 regional supplement in designated areas; amounts may change by fiscal year"
+  },
+  {
+   "item": "Travel",
+   "detail": "Economy ticket to Japan; return ticket only if you graduate and go home at the end of the scholarship"
+  },
+  {
+   "item": "Housing",
+   "detail": "Dormitory generally available during the preparatory year; no separate housing allowance stated"
+  },
+  {
+   "item": "Language training",
+   "detail": "One-year intensive Japanese and preparatory course at a MEXT-designated institution"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "India Embassy: at least 60% in Grade 12 (or 60% in Grade 10 plus expected 60%+ in Grade 12). Completion of 12 years of schooling."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required"
+  },
+  {
+   "item": "Language",
+   "detail": "No Japanese certificate required, but you must be willing to study in Japanese; all college classes are in Japanese. The written test covers Japanese, English and Mathematics."
+  },
+  {
+   "item": "Age",
+   "detail": "2027 cycle: born on or after 2 April 2002. The 2028 cycle limit is not published yet."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required"
+  }
+ ],
+ "academic_min": "60% in Grade 12",
+ "above_70": false,
+ "ignou_note": "Entry is based on 12 years of schooling, so the IGNOU degree is not what qualifies you. The guidelines do not exclude bachelor's holders; applicants who attended a university must submit those transcripts too. Confirm with the Embassy of Japan in New Delhi.",
+ "cycle": {
+  "intake": "April 2028 (2028 programme)",
+  "opens": "Around April 2027 (Study in Japan says recruitment runs April to May of the year before arrival)",
+  "deadline": "Unconfirmed (2027 cycle closed 25 May 2026)",
+  "status": "Opens soon"
+ },
+ "how_to_apply": [
+  "Watch the Embassy of Japan in India's Specialized Training College page from about April 2027 for the 2028 forms.",
+  "Choose field A (Technology) or F (Culture and General Education) and up to two subjects such as Computer, Information Processing, Animation or Design.",
+  "Send the application form, documents, health certificate and recommendation by post, courier or in person to the office for your state (email not accepted).",
+  "Shortlisted candidates sit a written test (Japanese, English, Mathematics, no calculators) and an online interview.",
+  "Passing candidates are recommended to MEXT, which picks grantees and assigns the college; you cannot choose or object to the placement."
+ ],
+ "programs": [
+  {
+   "institute": "Nippon Engineering College (Nihon Kogakuin)",
+   "city": "Tokyo (Kamata)",
+   "course": "Game Creator Department (ゲームクリエイター科)",
+   "duration": "2 years",
+   "language": "Japanese",
+   "tuition": "Waived under MEXT",
+   "entry": "MEXT placement after the preparatory year",
+   "link": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_gamecreator_2years.pdf",
+   "note": "Game programming, game graphics, game maths, game design, game engines, graduation project. MEXT assigns the college, so placement here is not guaranteed."
+  },
+  {
+   "institute": "Japan Electronics College (日本電子専門学校)",
+   "city": "Tokyo",
+   "course": "Game Production (ゲーム制作科)",
+   "duration": "2 years",
+   "language": "Japanese",
+   "tuition": "Waived under MEXT",
+   "entry": "MEXT placement after the preparatory year",
+   "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004671/index.html",
+   "note": "The school also has a 2-year Game Planning course; only 2-year courses qualify for this scholarship"
+  },
+  {
+   "institute": "Japan Electronics College (日本電子専門学校)",
+   "city": "Tokyo",
+   "course": "Game Planning (ゲーム企画科)",
+   "duration": "2 years",
+   "language": "Japanese",
+   "tuition": "Waived under MEXT",
+   "entry": "MEXT placement after the preparatory year",
+   "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004673/index.html",
+   "note": "Game design and planning track"
+  }
+ ],
+ "fit": "The most reachable fully funded route straight into Japanese game-industry training: only 60% in Grade 12, age fits, no portfolio. Weak points: it is a vocational certificate, not a Master's, everything is taught in Japanese, MEXT picks the college, and 4-year game courses such as HAL's are not eligible.",
+ "sources": [
+  {
+   "label": "Embassy of Japan in India – Specialized Training College (2027)",
+   "url": "https://www.in.emb-japan.go.jp/Education/Specialised_Student.html"
+  },
+  {
+   "label": "Study in Japan – Specialized Training College applications",
+   "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-specialized.html"
+  },
+  {
+   "label": "MEXT 2027 Guidelines – Specialized Training College (PDF)",
+   "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_SpecializedTraining_E.pdf"
+  },
+  {
+   "label": "MEXT 2027 Majors list – Specialized Training College (PDF)",
+   "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Majors_SpecializedTraining.pdf"
+  },
+  {
+   "label": "Nippon Engineering College – Game Creator (PDF)",
+   "url": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_gamecreator_2years.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "2028 cycle dates and birth-date limit (2027 limit: born on or after 2 April 2002)",
+  "Whether MEXT would place a scholar in a game course (games are not named in the majors list; closest are Computer, Information Processing, Animation, Design)",
+  "Whether holders of a bachelor's degree are treated differently in India's screening"
+ ]
+}
