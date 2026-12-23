@@ -1,96 +1,96 @@
 {
- "id": "gen-nl-hsm",
- "name": "Netherlands Highly Skilled Migrant permit",
- "country": "Netherlands",
- "region_label": "Europe",
- "kind": "Job + visa",
- "card_line": "Dutch employer sponsors you; salary sets the bar, not a degree. Under 30: €4,523/month (2027).",
- "level": "Work permit up to 5 years",
- "funding": "Paid",
- "funding_note": "A job route: a recognised-sponsor employer pays at least the IND salary threshold.",
- "stipend": "Gross €4,523/month under 30, €6,168 at 30+ (2027, excl. holiday pay)",
- "covers": [
-  {
-   "item": "Work",
-   "detail": "The job with your sponsoring employer"
+  "id": "gen-nl-hsm",
+  "name": "Netherlands Highly Skilled Migrant permit",
+  "country": "Netherlands",
+  "region_label": "Europe",
+  "kind": "Job + visa",
+  "card_line": "Dutch employer sponsors you; salary sets the bar, not a degree. Under 30: €4,523/month (2027).",
+  "level": "Work permit up to 5 years",
+  "funding": "Paid",
+  "funding_note": "A job route: a recognised-sponsor employer pays at least the IND salary threshold.",
+  "stipend": "Gross €4,523/month under 30, €6,168 at 30+ (2027, excl. holiday pay)",
+  "covers": [
+    {
+      "item": "Work",
+      "detail": "The job with your sponsoring employer"
+    },
+    {
+      "item": "Stay",
+      "detail": "As long as the contract, up to 5 years"
+    },
+    {
+      "item": "Salary",
+      "detail": "At least €4,523 gross a month if under 30 (2027)"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Not in the main requirements"
+    },
+    {
+      "item": "Experience",
+      "detail": "Not stated; the salary bar means you need a well-paid offer"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Age",
+      "detail": "Threshold depends on age (under 30 / 30+)"
+    },
+    {
+      "item": "Other",
+      "detail": "Employer must be an IND recognised sponsor and applies for you; salary in line with the market rate"
+    }
+  ],
+  "academic_min": "None stated",
+  "above_70": false,
+  "cycle": {
+    "intake": "When hired",
+    "opens": "Year-round",
+    "deadline": "None",
+    "status": "Year-round"
   },
-  {
-   "item": "Stay",
-   "detail": "As long as the contract, up to 5 years"
-  },
-  {
-   "item": "Salary",
-   "detail": "At least €4,523 gross a month if under 30 (2027)"
+  "how_to_apply": [
+    "Get a job offer from an IND recognised sponsor",
+    "The employer applies to the IND online",
+    "Collect the permit after approval"
+  ],
+  "programs": [
+    {
+      "institute": "Any IND recognised sponsor",
+      "city": "Netherlands",
+      "course": "Highly skilled migrant residence permit",
+      "duration": "Up to 5 years",
+      "language": "Set by employer",
+      "tuition": "None",
+      "entry": "Job offer meeting the salary threshold",
+      "link": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "note": "Thresholds change every 1 January",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits strong developers or artists who can land a well-paid Dutch offer; the employer handles the permit and no degree is asked. The salary bar is high for juniors.",
+  "sources": [
+    {
+      "label": "IND: Highly skilled migrant",
+      "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+    },
+    {
+      "label": "IND: fees and required amounts for 2027",
+      "url": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
+    }
+  ],
+  "unconfirmed": [
+    "Application fee",
+    "Whether any employer or sector asks for a diploma in practice"
+  ],
+  "plan": {
+    "start": "Flexible",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Not in the main requirements"
-  },
-  {
-   "item": "Experience",
-   "detail": "Not stated; the salary bar means you need a well-paid offer"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Age",
-   "detail": "Threshold depends on age (under 30 / 30+)"
-  },
-  {
-   "item": "Other",
-   "detail": "Employer must be an IND recognised sponsor and applies for you; salary in line with the market rate"
-  }
- ],
- "academic_min": "None stated",
- "above_70": false,
- "cycle": {
-  "intake": "When hired",
-  "opens": "Year-round",
-  "deadline": "None",
-  "status": "Year-round"
- },
- "how_to_apply": [
-  "Get a job offer from an IND recognised sponsor",
-  "The employer applies to the IND online",
-  "Collect the permit after approval"
- ],
- "programs": [
-  {
-   "institute": "Any IND recognised sponsor",
-   "city": "Netherlands",
-   "course": "Highly skilled migrant residence permit",
-   "duration": "Up to 5 years",
-   "language": "Set by employer",
-   "tuition": "None",
-   "entry": "Job offer meeting the salary threshold",
-   "link": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
-   "note": "Thresholds change every 1 January",
-   "photo_file": null
-  }
- ],
- "fit": "Suits strong developers or artists who can land a well-paid Dutch offer; the employer handles the permit and no degree is asked. The salary bar is high for juniors.",
- "sources": [
-  {
-   "label": "IND: Highly skilled migrant",
-   "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
-  },
-  {
-   "label": "IND: fees and required amounts for 2027",
-   "url": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
-  }
- ],
- "unconfirmed": [
-  "Application fee",
-  "Whether any employer or sector asks for a diploma in practice"
- ],
- "plan": {
-  "start": "Flexible",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }

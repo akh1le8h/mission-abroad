@@ -1,102 +1,102 @@
 {
- "id": "route-gdoc-gdc-scholarship",
- "tracks": [
-  "games"
- ],
- "name": "Game Devs of Color Expo GDC Scholarship",
- "country": "United States",
- "region_label": "Worldwide",
- "kind": "Travel grant",
- "card_line": "GDC Festival Pass and travel arrangements to San Francisco each March; hotel coverage not stated.",
- "level": "Event trip",
- "funding": "Mostly funded",
- "funding_note": "The page says it provides GDC passes and travel arrangements and runs on-site activities. Hotel isn't mentioned.",
- "stipend": "Unconfirmed",
- "covers": [
-  {
-   "item": "Pass",
-   "detail": "GDC Festival Pass"
-  },
-  {
-   "item": "Travel",
-   "detail": "Travel arrangements (extent not stated)"
-  },
-  {
-   "item": "Hotel",
-   "detail": "Not stated"
-  }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "None listed"
-  },
-  {
-   "item": "Experience",
-   "detail": "Anyone advancing a games career"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Age",
-   "detail": "None stated"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Not stated"
-  }
- ],
- "academic_min": "No degree needed",
- "above_70": false,
- "cycle": {
-  "intake": "GDC, March",
-  "opens": "Usually December",
-  "deadline": "Usually December",
-  "status": "Unconfirmed"
- },
- "how_to_apply": [
-  "Check the scholarship page in December",
-  "Applications typically open and close within December"
- ],
- "programs": [
-  {
-   "institute": "Game Devs of Color Expo",
-   "city": "San Francisco",
-   "course": "GDC Scholarship",
-   "duration": "GDC week",
-   "language": "English",
-   "tuition": "Free",
-   "entry": "Open application",
-   "link": "https://gamedevsofcolor.org/scholarship",
-   "note": "Trip in March each year",
-   "photo_file": null
-  }
- ],
- "fit": "Suits game developers who want a funded GDC trip; it covers the pass and travel. Check in December, since the page doesn't say whether hotel is included or whether applicants outside the US can apply.",
- "sources": [
-  {
-   "label": "Game Devs of Color Expo: Scholarship",
-   "url": "https://gamedevsofcolor.org/scholarship"
-  }
- ],
- "unconfirmed": [
-  "Whether flights from abroad are covered",
-  "Hotel",
-  "Eligible countries",
-  "2027 deadline"
- ],
- "plan": {
-  "start": "Mar",
-  "open": [
-   "Dec",
-   -1
+  "id": "route-gdoc-gdc-scholarship",
+  "tracks": [
+    "games"
   ],
-  "close": [
-   "Dec",
-   -1
+  "name": "Game Devs of Color Expo GDC Scholarship",
+  "country": "United States",
+  "region_label": "Worldwide",
+  "kind": "Travel grant",
+  "card_line": "GDC Festival Pass and travel arrangements to San Francisco each March; hotel coverage not stated.",
+  "level": "Event trip",
+  "funding": "Mostly funded",
+  "funding_note": "The page says it provides GDC passes and travel arrangements and runs on-site activities. Hotel isn't mentioned.",
+  "stipend": "Unconfirmed",
+  "covers": [
+    {
+      "item": "Pass",
+      "detail": "GDC Festival Pass"
+    },
+    {
+      "item": "Travel",
+      "detail": "Travel arrangements (extent not stated)"
+    },
+    {
+      "item": "Hotel",
+      "detail": "Not stated"
+    }
   ],
-  "rolling": false
- }
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "None listed"
+    },
+    {
+      "item": "Experience",
+      "detail": "Anyone advancing a games career"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Age",
+      "detail": "None stated"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Not stated"
+    }
+  ],
+  "academic_min": "No degree needed",
+  "above_70": false,
+  "cycle": {
+    "intake": "GDC, March",
+    "opens": "Usually December",
+    "deadline": "Usually December",
+    "status": "Unconfirmed"
+  },
+  "how_to_apply": [
+    "Check the scholarship page in December",
+    "Applications typically open and close within December"
+  ],
+  "programs": [
+    {
+      "institute": "Game Devs of Color Expo",
+      "city": "San Francisco",
+      "course": "GDC Scholarship",
+      "duration": "GDC week",
+      "language": "English",
+      "tuition": "Free",
+      "entry": "Open application",
+      "link": "https://gamedevsofcolor.org/scholarship",
+      "note": "Trip in March each year",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits game developers who want a funded GDC trip; it covers the pass and travel. Check in December, since the page doesn't say whether hotel is included or whether applicants outside the US can apply.",
+  "sources": [
+    {
+      "label": "Game Devs of Color Expo: Scholarship",
+      "url": "https://gamedevsofcolor.org/scholarship"
+    }
+  ],
+  "unconfirmed": [
+    "Whether flights from abroad are covered",
+    "Hotel",
+    "Eligible countries",
+    "2027 deadline"
+  ],
+  "plan": {
+    "start": "Mar",
+    "open": [
+      "Dec",
+      -1
+    ],
+    "close": [
+      "Dec",
+      -1
+    ],
+    "rolling": false
+  }
 }

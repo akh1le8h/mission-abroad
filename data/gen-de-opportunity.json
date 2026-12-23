@@ -1,93 +1,93 @@
 {
- "id": "gen-de-opportunity",
- "name": "Germany Opportunity Card (Chancenkarte)",
- "country": "Germany",
- "region_label": "Europe",
- "kind": "Job + visa",
- "card_line": "Up to 1 year in Germany to find a job, working 20 h/week meanwhile. Self-funded until hired.",
- "level": "1-year job-search residence",
- "funding": "Paid",
- "funding_note": "Self-funded until hired: you must show €1,091 net a month (2026) in a blocked account. Part-time work up to 20 hours a week is allowed while you search.",
- "stipend": "None; part-time earnings while searching, then your salary",
- "covers": [
-  {
-   "item": "Work",
-   "detail": "Part-time or side jobs up to 20 hours a week, and trial work up to 2 weeks per employer"
+  "id": "gen-de-opportunity",
+  "name": "Germany Opportunity Card (Chancenkarte)",
+  "country": "Germany",
+  "region_label": "Europe",
+  "kind": "Job + visa",
+  "card_line": "Up to 1 year in Germany to find a job, working 20 h/week meanwhile. Self-funded until hired.",
+  "level": "1-year job-search residence",
+  "funding": "Paid",
+  "funding_note": "Self-funded until hired: you must show €1,091 net a month (2026) in a blocked account. Part-time work up to 20 hours a week is allowed while you search.",
+  "stipend": "None; part-time earnings while searching, then your salary",
+  "covers": [
+    {
+      "item": "Work",
+      "detail": "Part-time or side jobs up to 20 hours a week, and trial work up to 2 weeks per employer"
+    },
+    {
+      "item": "Stay",
+      "detail": "Up to 1 year; up to 2 more years if you get a skilled job offer but can't yet get a regular permit"
+    },
+    {
+      "item": "Costs",
+      "detail": "Blocked account with at least €1,091 net per month (2026), visa fee and travel are yours"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "A degree or a vocational qualification of at least 2 years, recognised where obtained"
+    },
+    {
+      "item": "Experience",
+      "detail": "Points for 2+ years in the last 5 (2 pts) or 5+ in the last 7 (3 pts)"
+    },
+    {
+      "item": "Language",
+      "detail": "German A1 or English B2 minimum"
+    },
+    {
+      "item": "Age",
+      "detail": "Up to 35 gives 2 points, 35-40 gives 1"
+    },
+    {
+      "item": "Other",
+      "detail": "Need 6 points unless your qualification is fully recognised in Germany"
+    }
+  ],
+  "academic_min": "Degree or 2-year vocational qualification",
+  "above_70": false,
+  "cycle": {
+    "intake": "Any time",
+    "opens": "Year-round",
+    "deadline": "None",
+    "status": "Year-round"
   },
-  {
-   "item": "Stay",
-   "detail": "Up to 1 year; up to 2 more years if you get a skilled job offer but can't yet get a regular permit"
-  },
-  {
-   "item": "Costs",
-   "detail": "Blocked account with at least €1,091 net per month (2026), visa fee and travel are yours"
+  "how_to_apply": [
+    "Get your degree or vocational qualification checked (anabin / Statement of Comparability)",
+    "Count your points (need 6)",
+    "Open a blocked account",
+    "Apply online through the Federal Foreign Office portal, then search for a job in Germany"
+  ],
+  "programs": [
+    {
+      "institute": "German Federal Foreign Office / missions in India",
+      "city": "Anywhere in Germany",
+      "course": "Opportunity Card for job search",
+      "duration": "Up to 1 year",
+      "language": "German A1 or English B2",
+      "tuition": "Visa fee: Unconfirmed",
+      "entry": "Qualification + 6 points + blocked account",
+      "link": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
+      "note": "Paid only once you land a job",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits skilled people who want to job-hunt on the ground in Germany, including at game and tech studios. You need savings up front and a finished degree or two-year vocational qualification.",
+  "sources": [
+    {
+      "label": "Make it in Germany: Opportunity Card",
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search"
+    }
+  ],
+  "unconfirmed": [
+    "Visa application fee",
+    "Blocked-account amount for 2027"
+  ],
+  "plan": {
+    "start": "Flexible",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "A degree or a vocational qualification of at least 2 years, recognised where obtained"
-  },
-  {
-   "item": "Experience",
-   "detail": "Points for 2+ years in the last 5 (2 pts) or 5+ in the last 7 (3 pts)"
-  },
-  {
-   "item": "Language",
-   "detail": "German A1 or English B2 minimum"
-  },
-  {
-   "item": "Age",
-   "detail": "Up to 35 gives 2 points, 35-40 gives 1"
-  },
-  {
-   "item": "Other",
-   "detail": "Need 6 points unless your qualification is fully recognised in Germany"
-  }
- ],
- "academic_min": "Degree or 2-year vocational qualification",
- "above_70": false,
- "cycle": {
-  "intake": "Any time",
-  "opens": "Year-round",
-  "deadline": "None",
-  "status": "Year-round"
- },
- "how_to_apply": [
-  "Get your degree or vocational qualification checked (anabin / Statement of Comparability)",
-  "Count your points (need 6)",
-  "Open a blocked account",
-  "Apply online through the Federal Foreign Office portal, then search for a job in Germany"
- ],
- "programs": [
-  {
-   "institute": "German Federal Foreign Office / missions in India",
-   "city": "Anywhere in Germany",
-   "course": "Opportunity Card for job search",
-   "duration": "Up to 1 year",
-   "language": "German A1 or English B2",
-   "tuition": "Visa fee: Unconfirmed",
-   "entry": "Qualification + 6 points + blocked account",
-   "link": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
-   "note": "Paid only once you land a job",
-   "photo_file": null
-  }
- ],
- "fit": "Suits skilled people who want to job-hunt on the ground in Germany, including at game and tech studios. You need savings up front and a finished degree or two-year vocational qualification.",
- "sources": [
-  {
-   "label": "Make it in Germany: Opportunity Card",
-   "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search"
-  }
- ],
- "unconfirmed": [
-  "Visa application fee",
-  "Blocked-account amount for 2027"
- ],
- "plan": {
-  "start": "Flexible",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }

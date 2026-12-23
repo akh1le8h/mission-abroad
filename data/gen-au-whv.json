@@ -1,113 +1,113 @@
 {
- "id": "gen-au-whv",
- "name": "Australia Work and Holiday visa (subclass 462) for Indians",
- "country": "Australia",
- "region_label": "Oceania",
- "kind": "Job + visa",
- "card_line": "1-year working holiday by ballot: 1,000 places a year for Indians aged 18-30. No full degree needed.",
- "level": "1-year working holiday",
- "funding": "Paid",
- "funding_note": "Not a grant: you pay the visa and travel, then earn from any jobs you take. Up to 6 months with one employer, generally.",
- "stipend": "Your own wages; no allowance",
- "covers": [
-  {
-   "item": "Work",
-   "detail": "Work for the whole stay, generally up to 6 months with any one employer"
-  },
-  {
-   "item": "Stay",
-   "detail": "Up to 12 months from first entry"
-  },
-  {
-   "item": "Costs",
-   "detail": "Visa, flights and living costs are yours; you need funds to support yourself and an onward ticket or money for one"
-  }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "No degree: at least 2 years of completed post-secondary study"
-  },
-  {
-   "item": "Experience",
-   "detail": "Not required"
-  },
-  {
-   "item": "Language",
-   "detail": "Functional English"
-  },
-  {
-   "item": "Age",
-   "detail": "18 to 30 (must not have turned 31 when applying)"
-  },
-  {
-   "item": "Other",
-   "detail": "Indian passport, no dependent children, outside Australia when applying, health and character checks; selected in the ballot first"
-  }
- ],
- "academic_min": "2 years of post-secondary study completed",
- "above_70": false,
- "cycle": {
-  "intake": "Australian program year (from July)",
-  "opens": "Ballot registration each year (2025-26: 24 Jun to 15 Jul 2025)",
-  "deadline": "2026-27 ballot reportedly closed 25 Jun 2026",
-  "status": "Closed for this cycle"
- },
- "how_to_apply": [
-  "Register for the India ballot during its window on the Home Affairs site",
-  "If selected, lodge the 462 visa application within the time given",
-  "Show funds, an onward ticket or money for one, health and character checks",
-  "Travel and find work (farms, hospitality, offices, any job)"
- ],
- "programs": [
-  {
-   "institute": "Department of Home Affairs (Australia)",
-   "city": "Anywhere in Australia",
-   "course": "Work and Holiday visa (subclass 462)",
-   "duration": "12 months",
-   "language": "English",
-   "tuition": "Visa charge: Unconfirmed",
-   "entry": "Ballot selection, 2 years post-secondary study, functional English",
-   "link": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps",
-   "note": "Cap of 1,000 first visas a year for India",
-   "photo_file": null
-  }
- ],
- "fit": "Suits people who want a year abroad soon, earning as they go, with no full degree needed. Jobs are often casual rather than career roles, and the ballot draws far more applicants than places.",
- "sources": [
-  {
-   "label": "DFAT: Australia-India ECTA side letters on Work and Holiday visas",
-   "url": "https://www.dfat.gov.au/trade/agreements/in-force/australia-india-ecta/australia-india-ecta-official-text/side-letters-work-and-holiday-visas-australia-india"
-  },
-  {
-   "label": "Home Affairs: WHM country caps and ballot status",
-   "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps"
-  },
-  {
-   "label": "Australian High Commission India: 2025-26 ballot registration",
-   "url": "https://india.highcommission.gov.au/ndli/vm_Registrations_open_for_Work_%20and_Holiday_sc462_visa_ballot_Program_Year_2025-26.html"
-  },
-  {
-   "label": "The Indian Sun (news): 2026-27 ballot dates",
-   "url": "https://www.theindiansun.com.au/2026/06/18/young-indians-get-a-fresh-shot-at-australias-work-and-holiday-visa-as-2026-27-ballot-opens/"
-  }
- ],
- "unconfirmed": [
-  "2026-27 ballot dates (4 to 25 Jun 2026) and AUD 25 ballot fee come from a news report, not the official page",
-  "Visa application charge",
-  "Exact funds amount required",
-  "2027-28 ballot dates"
- ],
- "plan": {
-  "start": "Flexible",
-  "open": [
-   "Jun",
-   0
+  "id": "gen-au-whv",
+  "name": "Australia Work and Holiday visa (subclass 462) for Indians",
+  "country": "Australia",
+  "region_label": "Oceania",
+  "kind": "Job + visa",
+  "card_line": "1-year working holiday by ballot: 1,000 places a year for Indians aged 18-30. No full degree needed.",
+  "level": "1-year working holiday",
+  "funding": "Paid",
+  "funding_note": "Not a grant: you pay the visa and travel, then earn from any jobs you take. Up to 6 months with one employer, generally.",
+  "stipend": "Your own wages; no allowance",
+  "covers": [
+    {
+      "item": "Work",
+      "detail": "Work for the whole stay, generally up to 6 months with any one employer"
+    },
+    {
+      "item": "Stay",
+      "detail": "Up to 12 months from first entry"
+    },
+    {
+      "item": "Costs",
+      "detail": "Visa, flights and living costs are yours; you need funds to support yourself and an onward ticket or money for one"
+    }
   ],
-  "close": [
-   "Jul",
-   0
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "No degree: at least 2 years of completed post-secondary study"
+    },
+    {
+      "item": "Experience",
+      "detail": "Not required"
+    },
+    {
+      "item": "Language",
+      "detail": "Functional English"
+    },
+    {
+      "item": "Age",
+      "detail": "18 to 30 (must not have turned 31 when applying)"
+    },
+    {
+      "item": "Other",
+      "detail": "Indian passport, no dependent children, outside Australia when applying, health and character checks; selected in the ballot first"
+    }
   ],
-  "rolling": false
- }
+  "academic_min": "2 years of post-secondary study completed",
+  "above_70": false,
+  "cycle": {
+    "intake": "Australian program year (from July)",
+    "opens": "Ballot registration each year (2025-26: 24 Jun to 15 Jul 2025)",
+    "deadline": "2026-27 ballot reportedly closed 25 Jun 2026",
+    "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+    "Register for the India ballot during its window on the Home Affairs site",
+    "If selected, lodge the 462 visa application within the time given",
+    "Show funds, an onward ticket or money for one, health and character checks",
+    "Travel and find work (farms, hospitality, offices, any job)"
+  ],
+  "programs": [
+    {
+      "institute": "Department of Home Affairs (Australia)",
+      "city": "Anywhere in Australia",
+      "course": "Work and Holiday visa (subclass 462)",
+      "duration": "12 months",
+      "language": "English",
+      "tuition": "Visa charge: Unconfirmed",
+      "entry": "Ballot selection, 2 years post-secondary study, functional English",
+      "link": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps",
+      "note": "Cap of 1,000 first visas a year for India",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits people who want a year abroad soon, earning as they go, with no full degree needed. Jobs are often casual rather than career roles, and the ballot draws far more applicants than places.",
+  "sources": [
+    {
+      "label": "DFAT: Australia-India ECTA side letters on Work and Holiday visas",
+      "url": "https://www.dfat.gov.au/trade/agreements/in-force/australia-india-ecta/australia-india-ecta-official-text/side-letters-work-and-holiday-visas-australia-india"
+    },
+    {
+      "label": "Home Affairs: WHM country caps and ballot status",
+      "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps"
+    },
+    {
+      "label": "Australian High Commission India: 2025-26 ballot registration",
+      "url": "https://india.highcommission.gov.au/ndli/vm_Registrations_open_for_Work_%20and_Holiday_sc462_visa_ballot_Program_Year_2025-26.html"
+    },
+    {
+      "label": "The Indian Sun (news): 2026-27 ballot dates",
+      "url": "https://www.theindiansun.com.au/2026/06/18/young-indians-get-a-fresh-shot-at-australias-work-and-holiday-visa-as-2026-27-ballot-opens/"
+    }
+  ],
+  "unconfirmed": [
+    "2026-27 ballot dates (4 to 25 Jun 2026) and AUD 25 ballot fee come from a news report, not the official page",
+    "Visa application charge",
+    "Exact funds amount required",
+    "2027-28 ballot dates"
+  ],
+  "plan": {
+    "start": "Flexible",
+    "open": [
+      "Jun",
+      0
+    ],
+    "close": [
+      "Jul",
+      0
+    ],
+    "rolling": false
+  }
 }

@@ -1,107 +1,107 @@
 {
- "id": "route-wigi-get-in-the-game",
- "tracks": [
-  "games"
- ],
- "name": "WIGI Get in the Game",
- "country": "United States and other event hosts",
- "region_label": "Worldwide",
- "kind": "Travel grant",
- "card_line": "Round-trip flight, own hotel room, daily cash and a ticket to a major games event, plus daily mentoring.",
- "level": "Event trip with mentorship",
- "funding": "Fully funded",
- "funding_note": "WIGI books the flight and hotel, gives a daily cash per diem and a full-access conference ticket.",
- "stipend": "Daily cash per diem (amount not stated)",
- "covers": [
-  {
-   "item": "Flight",
-   "detail": "Round trip, booked by WIGI"
+  "id": "route-wigi-get-in-the-game",
+  "tracks": [
+    "games"
+  ],
+  "name": "WIGI Get in the Game",
+  "country": "United States and other event hosts",
+  "region_label": "Worldwide",
+  "kind": "Travel grant",
+  "card_line": "Round-trip flight, own hotel room, daily cash and a ticket to a major games event, plus daily mentoring.",
+  "level": "Event trip with mentorship",
+  "funding": "Fully funded",
+  "funding_note": "WIGI books the flight and hotel, gives a daily cash per diem and a full-access conference ticket.",
+  "stipend": "Daily cash per diem (amount not stated)",
+  "covers": [
+    {
+      "item": "Flight",
+      "detail": "Round trip, booked by WIGI"
+    },
+    {
+      "item": "Hotel",
+      "detail": "Own room, booked by WIGI"
+    },
+    {
+      "item": "Per diem",
+      "detail": "Daily cash on arrival"
+    },
+    {
+      "item": "Ticket",
+      "detail": "Full-access conference ticket"
+    },
+    {
+      "item": "Mentoring",
+      "detail": "Daily mentorship, career coaching, networking"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "None listed"
+    },
+    {
+      "item": "Experience",
+      "detail": "Selection weighs games industry experience and goals"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Age",
+      "detail": "None stated"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Not stated"
+    }
+  ],
+  "academic_min": "No degree needed",
+  "above_70": false,
+  "cycle": {
+    "intake": "Unconfirmed",
+    "opens": "Unconfirmed",
+    "deadline": "Unconfirmed",
+    "status": "Unconfirmed"
   },
-  {
-   "item": "Hotel",
-   "detail": "Own room, booked by WIGI"
-  },
-  {
-   "item": "Per diem",
-   "detail": "Daily cash on arrival"
-  },
-  {
-   "item": "Ticket",
-   "detail": "Full-access conference ticket"
-  },
-  {
-   "item": "Mentoring",
-   "detail": "Daily mentorship, career coaching, networking"
+  "how_to_apply": [
+    "Subscribe to WIGI's newsletter to hear when applications open",
+    "Open application; preference for women, LGBTQ+ and BIPOC applicants who couldn't otherwise afford to attend"
+  ],
+  "programs": [
+    {
+      "institute": "Women in Games International",
+      "city": "Varies (past: GDC, D.I.C.E., gamescom, Paris Games Week)",
+      "course": "Get in the Game mentee",
+      "duration": "One event",
+      "language": "English",
+      "tuition": "Free",
+      "entry": "Open application",
+      "link": "https://www.getwigi.com/get-in-the-game",
+      "note": "Aimed at marginalized genders",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits game developers of marginalized genders, who get preference on the only games trip found that pays flights, hotel and spending money. Check the next call's wording before applying.",
+  "sources": [
+    {
+      "label": "WIGI: Get in the Game",
+      "url": "https://www.getwigi.com/get-in-the-game"
+    },
+    {
+      "label": "GamesBeat on the program at GDC",
+      "url": "https://gamesbeat.com/women-in-games-international-brings-underrepresented-communities-to-gdc/"
+    }
+  ],
+  "unconfirmed": [
+    "2027 application dates",
+    "Eligible countries",
+    "Per diem amount"
+  ],
+  "plan": {
+    "start": "Mar",
+    "open": null,
+    "close": null,
+    "rolling": false
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "None listed"
-  },
-  {
-   "item": "Experience",
-   "detail": "Selection weighs games industry experience and goals"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Age",
-   "detail": "None stated"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Not stated"
-  }
- ],
- "academic_min": "No degree needed",
- "above_70": false,
- "cycle": {
-  "intake": "Unconfirmed",
-  "opens": "Unconfirmed",
-  "deadline": "Unconfirmed",
-  "status": "Unconfirmed"
- },
- "how_to_apply": [
-  "Subscribe to WIGI's newsletter to hear when applications open",
-  "Open application; preference for women, LGBTQ+ and BIPOC applicants who couldn't otherwise afford to attend"
- ],
- "programs": [
-  {
-   "institute": "Women in Games International",
-   "city": "Varies (past: GDC, D.I.C.E., gamescom, Paris Games Week)",
-   "course": "Get in the Game mentee",
-   "duration": "One event",
-   "language": "English",
-   "tuition": "Free",
-   "entry": "Open application",
-   "link": "https://www.getwigi.com/get-in-the-game",
-   "note": "Aimed at marginalized genders",
-   "photo_file": null
-  }
- ],
- "fit": "Suits game developers of marginalized genders, who get preference on the only games trip found that pays flights, hotel and spending money. Check the next call's wording before applying.",
- "sources": [
-  {
-   "label": "WIGI: Get in the Game",
-   "url": "https://www.getwigi.com/get-in-the-game"
-  },
-  {
-   "label": "GamesBeat on the program at GDC",
-   "url": "https://gamesbeat.com/women-in-games-international-brings-underrepresented-communities-to-gdc/"
-  }
- ],
- "unconfirmed": [
-  "2027 application dates",
-  "Eligible countries",
-  "Per diem amount"
- ],
- "plan": {
-  "start": "Mar",
-  "open": null,
-  "close": null,
-  "rolling": false
- }
 }

@@ -319,7 +319,7 @@ window.TRACKS = [
         "tuition": "Free under Stipendium Hungaricum",
         "entry": "BSc in Computer Science, or a bachelor's with at least 60 ECTS in informatics and maths; online programming exam; B2 English.",
         "link": "https://apply.stipendiumhungaricum.hu/courses/course/441",
-        "note": "No games or graphics specialisation (tracks: software architecture, cybersecurity, fintech, AI). A bachelor's is unlikely to meet the 60 ECTS informatics rule.",
+        "note": "No games or graphics specialisation (tracks: software architecture, cybersecurity, fintech, AI). Non-computing degrees are unlikely to meet the 60 ECTS informatics rule.",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/ELTE%2C_L%C3%A1gym%C3%A1nyosi_Campus.jpg?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:ELTE%2C_L%C3%A1gym%C3%A1nyosi_Campus.jpg",
@@ -626,7 +626,7 @@ window.TRACKS = [
        "Opening and closing dates for the 2028/29 and later cycles.",
        "Unconditional offer deadline for 2027/28 (8 July 2027) comes from Business Today, not a Chevening page.",
        "Percentage equivalent of a UK 2:1 or 2:2 for Indian degrees; set by each university and not read on official pages.",
-       "Whether a distance/open-university (a distance-learning university) degree is accepted; not addressed by Chevening, depends on each university.",
+       "Whether a distance or open-university degree is accepted; not addressed by Chevening, depends on each university.",
        "Older Chevening guidance said work before or during the degree counts; the current eligibility page and GOV.UK 2027/28 notice say after the degree. Treat post-degree as the rule."
       ],
       "short": "Chevening",
@@ -968,7 +968,7 @@ window.TRACKS = [
         "tuition": "None; semester contribution about €353 (≈₹35,000)",
         "entry": "Degree of at least 210 ECTS in Digital Games or closely related field (180 ECTS with conditions), aptitude test, B2 English.",
         "link": "https://www.th-koeln.de/en/academics/digital-games-masters-program--how-to-apply_51469.php",
-        "note": "International applicants registered with Cologne Game Lab by 31 March and applied via uni-assist mid-February to 31 March in 2026. A bachelor's is not a games-related degree.",
+        "note": "International applicants registered with Cologne Game Lab by 31 March and applied via uni-assist mid-February to 31 March in 2026.",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Altbau_Campus_Deutz_TH_K%C3%B6ln%2C_Bauingenieurwesen_und_Architektur_-_7341.jpg?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:Altbau_Campus_Deutz_TH_K%C3%B6ln%2C_Bauingenieurwesen_und_Architektur_-_7341.jpg",
@@ -1083,7 +1083,7 @@ window.TRACKS = [
        "India's application deadline for the current DAAD cycle (DAAD India listed 30 November in Nov 2024; the 2026 date was not found on an official page).",
        "Whether the October 2027 round is already closed for India.",
        "Amounts of the travel allowance, study allowance and rent subsidy.",
-       "Whether DAAD would accept a bachelor's holder with a games portfolio for the design track.",
+       "Whether DAAD would accept a non-arts graduate with a self-built games portfolio for the design track.",
        "HAW Hamburg Games MA tuition and teaching language.",
        "Cologne Game Lab and HTW Berlin dates for the 2027/28 intake."
       ],
@@ -1476,7 +1476,7 @@ window.TRACKS = [
         "tuition": "National registration fees + CVEC (amount not stated on page)",
         "entry": "Bac+4 or Bac+5, aimed at computer science graduates; non-EU applicants in Campus France countries apply via Études en France",
         "link": "https://www.univ-lyon2.fr/master-2-informatique-gamagora?toPdf=true",
-        "note": "Game engineering; a bachelor's alone is unlikely to meet the Bac+4 computer science entry.",
+        "note": "Game engineering; a non-computing bachelor's is unlikely to meet the Bac+4 computer science entry.",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Universit%C3%A9_Lumi%C3%A8re_Lyon_2_-_Vue_campus_Berges_du_Rh%C3%B4ne_%28mars_2022%29.jpg?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:Universit%C3%A9_Lumi%C3%A8re_Lyon_2_-_Vue_campus_Berges_du_Rh%C3%B4ne_%28mars_2022%29.jpg",
@@ -1522,7 +1522,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027–28 Charpak Master opening and deadline dates are not yet published on official pages (official page still shows the 2025 cycle).",
        "2026 deadline of 30 March 2026 comes from Buddy4Study, not an official page.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Tuition at Université Grenoble Alpes and Lyon 2 Gamagora not stated on the pages read.",
        "Duration of the ENJMIN English-taught International Master not stated."
       ],
@@ -1720,7 +1720,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027 Taiwan Scholarship (India) dates not yet published; 2026 ran 1 Feb–31 Mar 2026.",
        "Whether airfare is covered is not stated in the 2026 India guide.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Tuition for STUST, Taipei Tech, Yuan Ze and NCCU programmes not confirmed on official pages.",
        "Taipei Tech programme's English-only status and entry scores not confirmed on its official page (Mastersportal lists English, IELTS 5.5).",
        "NCCU Digital Content master's language and duration not confirmed."
@@ -1940,7 +1940,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027 Inlaks cycle opening and deadline not yet published (2026 cycle closed 31 Mar 2026, per Imperial College).",
        "Monthly living amount within the award is not published.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Whether Inlaks treats game design courses at film schools (NFTS, USC Cinematic Arts) as excluded 'Film' is not stated.",
        "NYU and USC tuition, USC duration, and Aalto's current tuition and 2027 dates not confirmed on pages read.",
        "Age rule for the 2027 cycle (2026 rule: born on or after 1 Jan 1996)."
@@ -2147,7 +2147,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2028-intake MEXT Embassy Recommendation dates not yet published (2027 cycle deadline was 15 May 2026).",
        "Official GPA conversion: neither the embassy page nor the MEXT guideline gives one; the embassy uses percentages (65%/70%).",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Which embassy field a game design plan should be filed under (Humanities vs Computer Science) is not stated.",
        "Keio KMD duration and tuition; Ritsumeikan Image Arts duration and tuition not confirmed on pages read."
       ],
@@ -5249,7 +5249,7 @@ window.TRACKS = [
       ],
       "unconfirmed": [
        "Whether health insurance is included in the scholarship",
-       "Whether a 3-year a distance-learning university bachelor's is accepted as 180 ECTS",
+       "Whether a 3-year bachelor's is accepted as 180 ECTS",
        "Exact Semester 1–4 dates for the 2027–2029 cohort (dates read were for 2026–2028)"
       ],
       "short": "Erasmus Mundus DigiCrea",
@@ -5390,7 +5390,7 @@ window.TRACKS = [
         "tuition": "Waived under full CSC",
         "entry": "Bachelor's in design or related area, lower second class or above, portfolio up to 20 pages, IELTS 6.0 / TOEFL iBT 80",
         "link": "https://tjdi.tongji.edu.cn/uploadfile/file/202512/2917669847198643568.pdf",
-        "note": "CSC offered in Round 1; a non-design bachelor's may weaken the application",
+        "note": "CSC offered in Round 1; a non-design degree may weaken the application",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tongjidaxue_Tushuguan.JPG?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:Tongjidaxue_Tushuguan.JPG",
@@ -5426,7 +5426,7 @@ window.TRACKS = [
        "Whether India currently has an active Type A bilateral channel",
        "Whether airfare is covered",
        "CUC tuition fees and minimum grades for its English-taught Master's",
-       "Whether a non-design bachelor's meets Tongji's 'design or related area' requirement"
+       "Whether a non-design degree meets Tongji's 'design or related area' requirement"
       ],
       "short": "Chinese Government Scholarship",
       "deadline_iso": null,
@@ -5702,7 +5702,7 @@ window.TRACKS = [
         "tuition": "£17,000 (≈₹20.2 lakh) per year (2026-27, international); would be covered by the scholarship",
         "entry": "2:2 minimum, normally in games design, development, programming or computer science; IELTS 6.0",
         "link": "https://tees.ac.uk/postgraduate_courses/Computer_Games/MA_Games_Design.cfm",
-        "note": "A non-computing bachelor's may need a strong portfolio to be considered relevant",
+        "note": "A non-computing degree may need a strong portfolio to be considered relevant",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_main_entrance_to_Teesside_University.JPG?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:The_main_entrance_to_Teesside_University.JPG",
@@ -5731,7 +5731,7 @@ window.TRACKS = [
        "Opening date of the 2028/29 cycle",
        "Study travel grant amount",
        "Whether a game design course would be accepted under the development themes",
-       "Whether Abertay or Teesside would accept a bachelor's graduate without a games-related first degree"
+       "Whether Abertay or Teesside would accept a graduate without a games-related first degree"
       ],
       "short": "Commonwealth Master's",
       "deadline_iso": null,
@@ -6443,7 +6443,7 @@ window.TRACKS = [
        "Opening and closing dates for the 2028/29 and later cycles.",
        "Unconditional offer deadline for 2027/28 (8 July 2027) comes from Business Today, not a Chevening page.",
        "Percentage equivalent of a UK 2:1 or 2:2 for Indian degrees; set by each university and not read on official pages.",
-       "Whether a distance/open-university (a distance-learning university) degree is accepted; not addressed by Chevening, depends on each university.",
+       "Whether a distance or open-university degree is accepted; not addressed by Chevening, depends on each university.",
        "Older Chevening guidance said work before or during the degree counts; the current eligibility page and GOV.UK 2027/28 notice say after the degree. Treat post-degree as the rule.",
        "Whether Escape Studios MA 3D Animation is listed in Chevening's eligible course search",
        "Escape Studios fee may rise if a levy applies (page note)",
@@ -6591,7 +6591,7 @@ window.TRACKS = [
         "tuition": "Tuition-free (about €375 (≈₹37,200) per semester in fees and ticket)",
         "entry": "Relevant degree (art, film, design) or at least 2 years of artistic/design work experience; work samples; German B2; applications end of October to mid-January",
         "link": "https://en.khm.de/studium",
-        "note": "State university of North Rhine-Westphalia; the experience route fits creators without a degree, but German is a hard requirement.",
+        "note": "State university of North Rhine-Westphalia; the experience route opens it to creators without a related degree, but German is a hard requirement.",
         "photo": null
        },
        {
@@ -6698,8 +6698,8 @@ window.TRACKS = [
        "India's application deadline for the current DAAD cycle (DAAD India listed 30 November in Nov 2024; the 2026 date was not found on an official page).",
        "Whether the October 2027 round is already closed for India.",
        "Amounts of the travel allowance, study allowance and rent subsidy.",
-       "Whether DAAD would accept a bachelor's holder with a games portfolio for the design track.",
-       "Whether DAAD accepts a bachelor's holder for this arts scheme (page asks for a first degree in fine art, design, visual communication or film)",
+       "Whether DAAD would accept a non-arts graduate with a self-built games portfolio for the design track.",
+       "Whether DAAD accepts holders of non-arts degrees for this arts scheme (page asks for a first degree in fine art, design, visual communication or film)",
        "Whether ifs Köln counts as a state-recognised host for DAAD (degree runs with TH Köln)",
        "Whether KHM's Animation/3D field is open to Diploma 2 students",
        "Exact entry rules for Filmakademie lateral entry into Animation project studies",
@@ -7034,7 +7034,7 @@ window.TRACKS = [
         "tuition": "Unconfirmed",
         "entry": "Unconfirmed",
         "link": "https://www.univ-paris8.fr/IMG/pdf/fiche_comp_m_cre_ation_nume_rique_ati_2024.pdf",
-        "note": "Public university course in 3D for animation and real-time, VFX and game creation; a close fit for 3D artists who code.",
+        "note": "Public university course in 3D for animation and real-time, VFX and game creation; a close fit for 3D artists who also code.",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%A2timent_D%2C_Universit%C3%A9_Paris_8_Vincennes-Saint-Denis_2024.jpg?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:B%C3%A2timent_D%2C_Universit%C3%A9_Paris_8_Vincennes-Saint-Denis_2024.jpg",
@@ -7116,7 +7116,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027–28 Charpak Master opening and deadline dates are not yet published on official pages (official page still shows the 2025 cycle).",
        "2026 deadline of 30 March 2026 comes from Buddy4Study, not an official page.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Duration of the ENJMIN English-taught International Master not stated.",
        "Gobelins current-intake fee (page lists the 2024-26 intake)",
        "Whether Campus France treats the Gobelins MA (school diploma) as an eligible Master's",
@@ -7315,7 +7315,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2028-intake MEXT Embassy Recommendation dates not yet published (2027 cycle deadline was 15 May 2026).",
        "Official GPA conversion: neither the embassy page nor the MEXT guideline gives one; the embassy uses percentages (65%/70%).",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Which embassy field a game design plan should be filed under (Humanities vs Computer Science) is not stated.",
        "Keio KMD duration and tuition; Ritsumeikan Image Arts duration and tuition not confirmed on pages read.",
        "Geidai Animation Master's duration and teaching language",
@@ -7518,7 +7518,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027 Taiwan Scholarship (India) dates not yet published; 2026 ran 1 Feb–31 Mar 2026.",
        "Whether airfare is covered is not stated in the 2026 India guide.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Taipei Tech programme's English-only status and entry scores not confirmed on its official page (Mastersportal lists English, IELTS 5.5).",
        "NCCU Digital Content master's language and duration not confirmed.",
        "NTUA animation Master's language, duration and entry requirements",
@@ -10654,7 +10654,7 @@ window.TRACKS = [
        "Whether India currently has an active Type A bilateral channel",
        "Whether airfare is covered",
        "CUC tuition fees and minimum grades for its English-taught Master's",
-       "Whether a non-design bachelor's meets Tongji's 'design or related area' requirement",
+       "Whether a non-design degree meets Tongji's 'design or related area' requirement",
        "Teaching language and duration of CUC's Animation Art and Digital Media Art Master's",
        "Whether CUC's CSC Type B places include the animation Master's",
        "Whether Beijing Film Academy's Animation School hosts CSC scholars (only third-party sites say so)",
@@ -10764,7 +10764,7 @@ window.TRACKS = [
         "tuition": "£19,750 (≈₹23.4 lakh) per year (Sept 2027 entry); covered by the scholarship",
         "entry": "Honours degree at 2:2 or above in any subject; portfolio; IELTS Academic 6.5 (6.0 in each part).",
         "link": "https://bmth.ac.uk/study/courses/ma-3d-computer-animation",
-        "note": "Accepts any first degree, which suits a graduate with a 3D portfolio.",
+        "note": "Accepts any first degree, so graduates from other fields can apply with a strong animation portfolio.",
         "photo": null
        },
        {
@@ -10792,7 +10792,7 @@ window.TRACKS = [
         "tuition": "£17,000 (≈₹20.2 lakh) per year (2026-27, international); covered by the scholarship",
         "entry": "UK 2:2 honours in visual effects or equivalent; other subjects with a creative portfolio; IELTS 6 plus a university English test.",
         "link": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_visual_effects.cfm",
-        "note": "For a technical VFX path that mixes 3D and coding skills.",
+        "note": "For a technical VFX path that combines 3D and coding skills.",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_main_entrance_to_Teesside_University.JPG?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:The_main_entrance_to_Teesside_University.JPG",
@@ -10917,7 +10917,7 @@ window.TRACKS = [
        "Opening date of the 2028/29 cycle",
        "Study travel grant amount",
        "Whether a game design course would be accepted under the development themes",
-       "Whether Abertay or Teesside would accept a bachelor's graduate without a games-related first degree",
+       "Whether Abertay or Teesside would accept a graduate without a games-related first degree",
        "Whether the CSC would accept an animation or VFX Master's under its development themes",
        "Teesside MA Animation fee year and IELTS score",
        "Indian percentage equivalent of a UK 2:1 or 2:2",
@@ -11168,7 +11168,7 @@ window.TRACKS = [
        "Opening and closing dates for the 2028/29 and later cycles.",
        "Unconditional offer deadline for 2027/28 (8 July 2027) comes from Business Today, not a Chevening page.",
        "Percentage equivalent of a UK 2:1 or 2:2 for Indian degrees; set by each university and not read on official pages.",
-       "Whether a distance/open-university (a distance-learning university) degree is accepted; not addressed by Chevening, depends on each university.",
+       "Whether a distance or open-university degree is accepted; not addressed by Chevening, depends on each university.",
        "Older Chevening guidance said work before or during the degree counts; the current eligibility page and GOV.UK 2027/28 notice say after the degree. Treat post-degree as the rule.",
        "Whether each course appears in Chevening's course finder for 2028",
        "Indian percentage equivalents for Lancaster (2:2) and Leeds (2:1)",
@@ -11474,7 +11474,7 @@ window.TRACKS = [
         "tuition": "Unconfirmed (scholarship covers tuition)",
         "entry": "Bachelor's in economics, business or management; motivation letter; English B2; online oral exam with a professor",
         "link": "https://apply.stipendiumhungaricum.hu/courses/course/957",
-        "note": "Requires a business-type bachelor's, which a bachelor's meets.",
+        "note": "Requires a business-type bachelor's.",
         "photo": null
        }
       ],
@@ -11527,7 +11527,7 @@ window.TRACKS = [
        "Number of awards for India in 2027-28 (200 offered in 2026-27 per news report).",
        "MOME's 2027 admission round dates beyond the 15 January 2027 Stipendium Hungaricum deadline.",
        "Whether these courses are offered to Indian citizens in the 2028 call (course pages filter by citizenship)",
-       "Corvinus credit-equivalence check for an a distance-learning university bachelor's",
+       "Corvinus credit-equivalence check for foreign business bachelor's degrees",
        "Debrecen named only via contact email on the course page"
       ],
       "short": "Stipendium Hungaricum",
@@ -11666,7 +11666,7 @@ window.TRACKS = [
         "tuition": "Unconfirmed (see TCD fees list)",
         "entry": "Minimum 2.1 honours in business, commerce, economics or a related field; English Band C (higher)",
         "link": "https://www.tcd.ie/courses/postgraduate/courses/international-management-msc/",
-        "note": "Built for business graduates, so a bachelor's fits.",
+        "note": "Built for business graduates.",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trinity_College_Dublin_Campanile.jpg?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:Trinity_College_Dublin_Campanile.jpg",
@@ -11932,7 +11932,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027–28 Charpak Master opening and deadline dates are not yet published on official pages (official page still shows the 2025 cycle).",
        "2026 deadline of 30 March 2026 comes from Buddy4Study, not an official page.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Duration of the ENJMIN English-taught International Master not stated.",
        "Whether Charpak holders are exempt from the €3,941 (≈₹3.91 lakh) differentiated fee at Nancy",
        "iaelyon tuition and minimum TOEIC/TOEFL score",
@@ -12109,7 +12109,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027 Taiwan Scholarship (India) dates not yet published; 2026 ran 1 Feb–31 Mar 2026.",
        "Whether airfare is covered is not stated in the 2026 India guide.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Taipei Tech programme's English-only status and entry scores not confirmed on its official page (Mastersportal lists English, IELTS 5.5).",
        "NCCU Digital Content master's language and duration not confirmed.",
        "Whether NTHU IMBA accepts MOE Taiwan Scholarship holders (page names only TaiwanICDF)",
@@ -12299,7 +12299,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2028-intake MEXT Embassy Recommendation dates not yet published (2027 cycle deadline was 15 May 2026).",
        "Official GPA conversion: neither the embassy page nor the MEXT guideline gives one; the embassy uses percentages (65%/70%).",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Which embassy field a game design plan should be filed under (Humanities vs Computer Science) is not stated.",
        "Keio KMD duration and tuition; Ritsumeikan Image Arts duration and tuition not confirmed on pages read.",
        "Kyoto i-MBA work-experience rule and fees",
@@ -12434,7 +12434,7 @@ window.TRACKS = [
         "tuition": "€2,950 (≈₹2.93 lakh) per year (+ €208 (≈₹20,600) deposit)",
         "entry": "3-year bachelor's in economics, management or business administration (or coursework in management, economics, maths/statistics); English B2; GMAT/GRE encouraged",
         "link": "https://apply.unipd.it/courses/course/17-entrepreneurship-and-innovation",
-        "note": "Lists Business Administration as an eligible bachelor's, so a bachelor's fits.",
+        "note": "Lists Business Administration as an eligible bachelor's.",
         "photo": {
          "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Palazzo_Bo_%28Padua%29.jpg?width=960",
          "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Bo_%28Padua%29.jpg",
@@ -12693,7 +12693,7 @@ window.TRACKS = [
        "SEPT tuition and whether EPOS covers it",
        "Göttingen entry rules",
        "Whether freelance work counts as relevant experience",
-       "Whether a 3-year a distance-learning university bachelor's is accepted where DAAD prefers 4 years"
+       "Whether a 3-year bachelor's is accepted where DAAD prefers 4 years"
       ],
       "plan": {
        "start": "Oct",
@@ -13139,7 +13139,7 @@ window.TRACKS = [
        "Whether India currently has an active Type A bilateral channel",
        "Whether airfare is covered",
        "CUC tuition fees and minimum grades for its English-taught Master's",
-       "Whether a non-design bachelor's meets Tongji's 'design or related area' requirement",
+       "Whether a non-design degree meets Tongji's 'design or related area' requirement",
        "Guanghua Global MBA length and work-experience rule",
        "Tsinghua MiM teaching language",
        "Whether CSC fully covers the RMB 198,000 (≈₹27.4 lakh) Tsinghua MBA fee (page doesn't say)"
@@ -13318,7 +13318,7 @@ window.TRACKS = [
        "Opening date of the 2028/29 cycle",
        "Study travel grant amount",
        "Whether a game design course would be accepted under the development themes",
-       "Whether Abertay or Teesside would accept a bachelor's graduate without a games-related first degree",
+       "Whether Abertay or Teesside would accept a graduate without a games-related first degree",
        "Whether India's nominator accepts business courses",
        "Edinburgh 2027 fee",
        "Indian percentage equal to a 2:1 under CSC rules"
@@ -13740,7 +13740,7 @@ window.TRACKS = [
        "Opening and closing dates for the 2028/29 and later cycles.",
        "Unconditional offer deadline for 2027/28 (8 July 2027) comes from Business Today, not a Chevening page.",
        "Percentage equivalent of a UK 2:1 or 2:2 for Indian degrees; set by each university and not read on official pages.",
-       "Whether a distance/open-university (a distance-learning university) degree is accepted; not addressed by Chevening, depends on each university.",
+       "Whether a distance or open-university degree is accepted; not addressed by Chevening, depends on each university.",
        "Older Chevening guidance said work before or during the degree counts; the current eligibility page and GOV.UK 2027/28 notice say after the degree. Treat post-degree as the rule.",
        "LSE overseas tuition fee for 2027/28",
        "LSE and Loughborough English test scores",
@@ -14348,7 +14348,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027–28 Charpak Master opening and deadline dates are not yet published on official pages (official page still shows the 2025 cycle).",
        "2026 deadline of 30 March 2026 comes from Buddy4Study, not an official page.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Duration of the ENJMIN English-taught International Master not stated.",
        "Tuition for non-EU students at all three",
        "Exact 2027 application deadlines",
@@ -14805,7 +14805,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2028-intake MEXT Embassy Recommendation dates not yet published (2027 cycle deadline was 15 May 2026).",
        "Official GPA conversion: neither the embassy page nor the MEXT guideline gives one; the embassy uses percentages (65%/70%).",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Which embassy field a game design plan should be filed under (Humanities vs Computer Science) is not stated.",
        "Keio KMD duration and tuition; Ritsumeikan Image Arts duration and tuition not confirmed on pages read.",
        "Programme durations at Nagoya, Kyoto and Tsukuba",
@@ -14982,7 +14982,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027 Taiwan Scholarship (India) dates not yet published; 2026 ran 1 Feb–31 Mar 2026.",
        "Whether airfare is covered is not stated in the 2026 India guide.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Taipei Tech programme's English-only status and entry scores not confirmed on its official page (Mastersportal lists English, IELTS 5.5).",
        "NCCU Digital Content master's language and duration not confirmed.",
        "Durations and entry requirements for all three",
@@ -15169,7 +15169,7 @@ window.TRACKS = [
       "unconfirmed": [
        "2027 Inlaks cycle opening and deadline not yet published (2026 cycle closed 31 Mar 2026, per Imperial College).",
        "Monthly living amount within the award is not published.",
-       "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+       "Whether distance-learning degrees are accepted is not addressed.",
        "Whether Inlaks treats game design courses at film schools (NFTS, USC Cinematic Arts) as excluded 'Film' is not stated.",
        "NYU and USC tuition, USC duration, and Aalto's current tuition and 2027 dates not confirmed on pages read.",
        "Age rule for the 2027 cycle (2026 rule: born on or after 1 Jan 1996).",
@@ -15509,7 +15509,7 @@ window.TRACKS = [
        "Whether India currently has an active Type A bilateral channel",
        "Whether airfare is covered",
        "CUC tuition fees and minimum grades for its English-taught Master's",
-       "Whether a non-design bachelor's meets Tongji's 'design or related area' requirement",
+       "Whether a non-design degree meets Tongji's 'design or related area' requirement",
        "Whether each programme accepts CSC scholars for 2027",
        "Current tuition, deadlines and entry rules at all three",
        "NENU and CCNU English-language requirements",
@@ -15701,7 +15701,7 @@ window.TRACKS = [
        "Opening date of the 2028/29 cycle",
        "Study travel grant amount",
        "Whether a game design course would be accepted under the development themes",
-       "Whether Abertay or Teesside would accept a bachelor's graduate without a games-related first degree",
+       "Whether Abertay or Teesside would accept a graduate without a games-related first degree",
        "Whether these specific courses are offered under the CSC MOU",
        "Whether India's nominating agency accepts psychology applications",
        "Subjects funded for Indian candidates in recent cycles (the 2023 India notice lists no psychology awards)"

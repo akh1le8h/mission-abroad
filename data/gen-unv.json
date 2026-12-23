@@ -1,108 +1,108 @@
 {
- "id": "gen-unv",
- "name": "UN Volunteers (international assignments)",
- "country": "Worldwide",
- "region_label": "Worldwide",
- "kind": "Traineeship",
- "card_line": "Serve abroad with UN agencies for 3-48 months with a living allowance, travel and insurance.",
- "level": "3 to 48-month volunteer assignment",
- "funding": "Fully funded",
- "funding_note": "International UN Youth Volunteers get a monthly living allowance (US$1,447 base x duty-station multiplier), a US$4,000 entry lump sum, insurance and an exit allowance.",
- "stipend": "US$1,447 base a month x UN post adjustment multiplier (Youth)",
- "covers": [
-  {
-   "item": "Living allowance",
-   "detail": "Monthly, based on US$1,447 x the duty station's multiplier (Youth)"
+  "id": "gen-unv",
+  "name": "UN Volunteers (international assignments)",
+  "country": "Worldwide",
+  "region_label": "Worldwide",
+  "kind": "Traineeship",
+  "card_line": "Serve abroad with UN agencies for 3-48 months with a living allowance, travel and insurance.",
+  "level": "3 to 48-month volunteer assignment",
+  "funding": "Fully funded",
+  "funding_note": "International UN Youth Volunteers get a monthly living allowance (US$1,447 base x duty-station multiplier), a US$4,000 entry lump sum, insurance and an exit allowance.",
+  "stipend": "US$1,447 base a month x UN post adjustment multiplier (Youth)",
+  "covers": [
+    {
+      "item": "Living allowance",
+      "detail": "Monthly, based on US$1,447 x the duty station's multiplier (Youth)"
+    },
+    {
+      "item": "Entry lump sum",
+      "detail": "US$4,000 for passport, visa, medical, vaccinations, shipping"
+    },
+    {
+      "item": "Insurance",
+      "detail": "Medical, life and disability cover"
+    },
+    {
+      "item": "Leave",
+      "detail": "30 days a year, plus 10 learning days"
+    },
+    {
+      "item": "Exit",
+      "detail": "US$225 per month of satisfactory service"
+    },
+    {
+      "item": "Travel",
+      "detail": "Repatriation entitlements at the end"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Most assignments need a higher technical diploma, bachelor's or master's; each assignment states its own"
+    },
+    {
+      "item": "Experience",
+      "detail": "Youth: 0-3 years; Specialist: 3-15 years"
+    },
+    {
+      "item": "Language",
+      "detail": "Good working knowledge of English, French or Spanish"
+    },
+    {
+      "item": "Age",
+      "detail": "Youth 18-26; Specialist 27-80; Expert 35-80"
+    },
+    {
+      "item": "Other",
+      "detail": "Requirements set per assignment description"
+    }
+  ],
+  "academic_min": "Usually a diploma or degree (varies by assignment)",
+  "above_70": false,
+  "cycle": {
+    "intake": "Assignments posted through the year",
+    "opens": "Year-round",
+    "deadline": "Per assignment",
+    "status": "Year-round"
   },
-  {
-   "item": "Entry lump sum",
-   "detail": "US$4,000 for passport, visa, medical, vaccinations, shipping"
-  },
-  {
-   "item": "Insurance",
-   "detail": "Medical, life and disability cover"
-  },
-  {
-   "item": "Leave",
-   "detail": "30 days a year, plus 10 learning days"
-  },
-  {
-   "item": "Exit",
-   "detail": "US$225 per month of satisfactory service"
-  },
-  {
-   "item": "Travel",
-   "detail": "Repatriation entitlements at the end"
+  "how_to_apply": [
+    "Create a profile on the UNV talent pool",
+    "Apply to posted international assignments that fit your field",
+    "Interview with the host UN agency"
+  ],
+  "programs": [
+    {
+      "institute": "UN agencies via UNV",
+      "city": "Duty stations worldwide",
+      "course": "International UN Youth Volunteer",
+      "duration": "3 to 48 months",
+      "language": "English / French / Spanish",
+      "tuition": "None",
+      "entry": "Age 18-26, 0-3 years' experience, usually a diploma or degree",
+      "link": "https://www.unv.org/become-volunteer/volunteer-abroad/requirements",
+      "note": "Communications, IT and design roles do come up",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits young people who want a fully funded way to live and work abroad while building UN experience in communications, IT or media roles. Most assignments ask for a diploma or degree, and placements are often in developing countries.",
+  "sources": [
+    {
+      "label": "UNV: volunteer abroad requirements",
+      "url": "https://www.unv.org/become-volunteer/volunteer-abroad/requirements"
+    },
+    {
+      "label": "UNV: International UN Youth Volunteer conditions of service (2024)",
+      "url": "https://explore.unv.org/sites/default/files/2024-11/International_UN_Youth_Volunteer_UCOS24EN.pdf"
+    }
+  ],
+  "unconfirmed": [
+    "Specialist volunteer allowance figures",
+    "How many assignments accept candidates without a degree"
+  ],
+  "plan": {
+    "start": "Flexible",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Most assignments need a higher technical diploma, bachelor's or master's; each assignment states its own"
-  },
-  {
-   "item": "Experience",
-   "detail": "Youth: 0-3 years; Specialist: 3-15 years"
-  },
-  {
-   "item": "Language",
-   "detail": "Good working knowledge of English, French or Spanish"
-  },
-  {
-   "item": "Age",
-   "detail": "Youth 18-26; Specialist 27-80; Expert 35-80"
-  },
-  {
-   "item": "Other",
-   "detail": "Requirements set per assignment description"
-  }
- ],
- "academic_min": "Usually a diploma or degree (varies by assignment)",
- "above_70": false,
- "cycle": {
-  "intake": "Assignments posted through the year",
-  "opens": "Year-round",
-  "deadline": "Per assignment",
-  "status": "Year-round"
- },
- "how_to_apply": [
-  "Create a profile on the UNV talent pool",
-  "Apply to posted international assignments that fit your field",
-  "Interview with the host UN agency"
- ],
- "programs": [
-  {
-   "institute": "UN agencies via UNV",
-   "city": "Duty stations worldwide",
-   "course": "International UN Youth Volunteer",
-   "duration": "3 to 48 months",
-   "language": "English / French / Spanish",
-   "tuition": "None",
-   "entry": "Age 18-26, 0-3 years' experience, usually a diploma or degree",
-   "link": "https://www.unv.org/become-volunteer/volunteer-abroad/requirements",
-   "note": "Communications, IT and design roles do come up",
-   "photo_file": null
-  }
- ],
- "fit": "Suits young people who want a fully funded way to live and work abroad while building UN experience in communications, IT or media roles. Most assignments ask for a diploma or degree, and placements are often in developing countries.",
- "sources": [
-  {
-   "label": "UNV: volunteer abroad requirements",
-   "url": "https://www.unv.org/become-volunteer/volunteer-abroad/requirements"
-  },
-  {
-   "label": "UNV: International UN Youth Volunteer conditions of service (2024)",
-   "url": "https://explore.unv.org/sites/default/files/2024-11/International_UN_Youth_Volunteer_UCOS24EN.pdf"
-  }
- ],
- "unconfirmed": [
-  "Specialist volunteer allowance figures",
-  "How many assignments accept candidates without a degree"
- ],
- "plan": {
-  "start": "Flexible",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }

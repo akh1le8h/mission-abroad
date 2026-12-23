@@ -1,96 +1,96 @@
 {
- "id": "gen-commonwealth-startup",
- "name": "Commonwealth Startup Fellowship",
- "country": "United Kingdom / Ghana",
- "region_label": "Europe / Africa",
- "kind": "Fellowship",
- "card_line": "6-month accelerator for founders: funded bootcamp in Accra, capstone week in London, up to £2,000 grant.",
- "level": "6-month startup fellowship",
- "funding": "Mostly funded",
- "funding_note": "Covers approved return travel and accommodation for the Accra bootcamp and London Capstone Week, visa fee reimbursement and up to £2,000 equity-free grant. No stipend mentioned.",
- "stipend": "None mentioned; up to £2,000 equity-free grant",
- "covers": [
-  {
-   "item": "Travel",
-   "detail": "Return flights to the Accra bootcamp and London Capstone Week"
+  "id": "gen-commonwealth-startup",
+  "name": "Commonwealth Startup Fellowship",
+  "country": "United Kingdom / Ghana",
+  "region_label": "Europe / Africa",
+  "kind": "Fellowship",
+  "card_line": "6-month accelerator for founders: funded bootcamp in Accra, capstone week in London, up to £2,000 grant.",
+  "level": "6-month startup fellowship",
+  "funding": "Mostly funded",
+  "funding_note": "Covers approved return travel and accommodation for the Accra bootcamp and London Capstone Week, visa fee reimbursement and up to £2,000 equity-free grant. No stipend mentioned.",
+  "stipend": "None mentioned; up to £2,000 equity-free grant",
+  "covers": [
+    {
+      "item": "Travel",
+      "detail": "Return flights to the Accra bootcamp and London Capstone Week"
+    },
+    {
+      "item": "Accommodation",
+      "detail": "For both in-person events"
+    },
+    {
+      "item": "Visa",
+      "detail": "Standard visa fee reimbursed"
+    },
+    {
+      "item": "Grant",
+      "detail": "Up to £2,000 equity-free for business or participation costs"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "At least graduate level"
+    },
+    {
+      "item": "Experience",
+      "detail": "Startup running 12+ months, past idea/prototype/pilot, with paying customers and a registered company"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Age",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Other",
+      "detail": "India is an eligible country; startup must not rely mainly on donations or grants"
+    }
+  ],
+  "academic_min": "Graduate level",
+  "above_70": false,
+  "cycle": {
+    "intake": "Yearly",
+    "opens": "Unconfirmed",
+    "deadline": "Unconfirmed",
+    "status": "Closed for this cycle"
   },
-  {
-   "item": "Accommodation",
-   "detail": "For both in-person events"
-  },
-  {
-   "item": "Visa",
-   "detail": "Standard visa fee reimbursed"
-  },
-  {
-   "item": "Grant",
-   "detail": "Up to £2,000 equity-free for business or participation costs"
+  "how_to_apply": [
+    "Run a registered startup with paying customers for 12+ months",
+    "Apply on the CSC site when the next call opens",
+    "Take part online, plus the Accra and London weeks"
+  ],
+  "programs": [
+    {
+      "institute": "Commonwealth Scholarship Commission + Imperial College London",
+      "city": "Accra and London",
+      "course": "Commonwealth Startup Fellowship",
+      "duration": "6 months (2026 start: 16 Nov 2026)",
+      "language": "English",
+      "tuition": "None",
+      "entry": "Graduate, trading startup 12+ months",
+      "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-startup-fellowship-information-for-candidates",
+      "note": "2026-27 bootcamp est. 25 Jan-4 Feb 2027; capstone est. 14-21 May 2027",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits founders who already run a trading company, such as a small studio selling games or apps. It is short trips rather than a move abroad, and it needs a degree.",
+  "sources": [
+    {
+      "label": "CSC: Commonwealth Startup Fellowship for candidates",
+      "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-startup-fellowship-information-for-candidates"
+    }
+  ],
+  "unconfirmed": [
+    "Next application window and deadline",
+    "Age limit"
+  ],
+  "plan": {
+    "start": "Nov",
+    "open": null,
+    "close": null,
+    "rolling": false
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "At least graduate level"
-  },
-  {
-   "item": "Experience",
-   "detail": "Startup running 12+ months, past idea/prototype/pilot, with paying customers and a registered company"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Age",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Other",
-   "detail": "India is an eligible country; startup must not rely mainly on donations or grants"
-  }
- ],
- "academic_min": "Graduate level",
- "above_70": false,
- "cycle": {
-  "intake": "Yearly",
-  "opens": "Unconfirmed",
-  "deadline": "Unconfirmed",
-  "status": "Closed for this cycle"
- },
- "how_to_apply": [
-  "Run a registered startup with paying customers for 12+ months",
-  "Apply on the CSC site when the next call opens",
-  "Take part online, plus the Accra and London weeks"
- ],
- "programs": [
-  {
-   "institute": "Commonwealth Scholarship Commission + Imperial College London",
-   "city": "Accra and London",
-   "course": "Commonwealth Startup Fellowship",
-   "duration": "6 months (2026 start: 16 Nov 2026)",
-   "language": "English",
-   "tuition": "None",
-   "entry": "Graduate, trading startup 12+ months",
-   "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-startup-fellowship-information-for-candidates",
-   "note": "2026-27 bootcamp est. 25 Jan-4 Feb 2027; capstone est. 14-21 May 2027",
-   "photo_file": null
-  }
- ],
- "fit": "Suits founders who already run a trading company, such as a small studio selling games or apps. It is short trips rather than a move abroad, and it needs a degree.",
- "sources": [
-  {
-   "label": "CSC: Commonwealth Startup Fellowship for candidates",
-   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-startup-fellowship-information-for-candidates"
-  }
- ],
- "unconfirmed": [
-  "Next application window and deadline",
-  "Age limit"
- ],
- "plan": {
-  "start": "Nov",
-  "open": null,
-  "close": null,
-  "rolling": false
- }
 }

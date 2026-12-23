@@ -1,28 +1,28 @@
 {
- "id": "nodeg-delfina-india",
- "card_line": "Twelve paid weeks in London for India-based visual artists under 40; animation is not named.",
- "programs": [
-  {
-   "institute": "Delfina Foundation",
-   "city": "London",
-   "course": "Open call for artists based in India",
-   "duration": "12 weeks",
-   "language": "English",
-   "tuition": "None",
-   "entry": "Indian, living in India, under 40, contemporary visual artist",
-   "link": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf",
-   "note": "Film, moving image and animation are not mentioned",
-   "photo_file": null
-  }
- ],
- "fit": "Suits Indian contemporary visual artists and is fully paid. Animators fit only if their work reads as moving-image art, such as experimental or installation pieces.",
- "sources": [
-  {
-   "label": "Delfina India open call guidance notes 2026",
-   "url": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf"
-  }
- ],
- "unconfirmed": [
-  "Whether animators or moving-image artists are eligible (not stated)"
- ]
+  "id": "nodeg-delfina-india",
+  "card_line": "Twelve paid weeks in London for India-based visual artists under 40; animation is not named.",
+  "programs": [
+    {
+      "institute": "Delfina Foundation",
+      "city": "London",
+      "course": "Open call for artists based in India",
+      "duration": "12 weeks",
+      "language": "English",
+      "tuition": "None",
+      "entry": "Indian, living in India, under 40, contemporary visual artist",
+      "link": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf",
+      "note": "Film, moving image and animation are not mentioned",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits Indian contemporary visual artists and is fully paid. Animators fit only if their work reads as moving-image art, such as experimental or installation pieces.",
+  "sources": [
+    {
+      "label": "Delfina India open call guidance notes 2026",
+      "url": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf"
+    }
+  ],
+  "unconfirmed": [
+    "Whether animators or moving-image artists are eligible (not stated)"
+  ]
 }

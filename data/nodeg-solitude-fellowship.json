@@ -1,102 +1,102 @@
 {
- "id": "nodeg-solitude-fellowship",
- "name": "Akademie Schloss Solitude Fellowship",
- "country": "Germany",
- "region_label": "Europe",
- "kind": "Residency",
- "card_line": "6–9 months in Stuttgart: €1,300 a month, free studio flat and travel; open to digital artists of any age.",
- "level": "Artist residency (no degree)",
- "funding": "Fully funded",
- "funding_note": "Monthly stipend, furnished live/work studio with utilities and a one-time travel allowance.",
- "stipend": "€1,300 a month",
- "covers": [
-  {
-   "item": "Stipend",
-   "detail": "€1,300 a month"
-  },
-  {
-   "item": "Housing",
-   "detail": "Furnished live/work studio in Stuttgart incl. utilities"
-  },
-  {
-   "item": "Travel",
-   "detail": "One-time allowance for arrival and departure (amount not stated)"
-  }
- ],
- "eligibility": [
-  {
-   "item": "Academic minimum",
-   "detail": "No degree; 'completed training' then 2–10 years of independent practice"
-  },
-  {
-   "item": "Work experience",
-   "detail": "2–10 years of independent practice"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Age",
-   "detail": "Any age"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Required in the application"
-  }
- ],
- "academic_min": "None stated",
- "above_70": false,
- "cycle": {
-  "intake": "Fellowships 2026–2028",
-  "opens": "15 October 2025",
-  "deadline": "14 November 2025 (stage 2: 19 December 2025)",
-  "status": "Closed for this cycle"
- },
- "how_to_apply": [
-  "Send the short open application in the call window",
-  "If invited, send the full application in stage 2",
-  "Apply in the DIGITAL sphere (new media and digital art)"
- ],
- "programs": [
-  {
-   "institute": "Akademie Schloss Solitude",
-   "city": "Stuttgart",
-   "course": "Solitude Fellowship (DIGITAL sphere)",
-   "duration": "6 or 9 months",
-   "language": "Not stated",
-   "tuition": "None",
-   "entry": "2–10 years of independent practice; current students excluded",
-   "link": "https://www.akademie-solitude.de/en/news/ausschreibung-der-solitude-stipendien-2026-2028/",
-   "note": "Games are not named; digital art is"
-  }
- ],
- "fit": "Suits makers of art-led, experimental games who want paid time in Germany, with no degree or age limit. Current students are excluded, and you need at least two years of independent practice to show.",
- "sources": [
-  {
-   "label": "Solitude Fellowships 2026–2028 call",
-   "url": "https://www.akademie-solitude.de/en/news/ausschreibung-der-solitude-stipendien-2026-2028/"
-  },
-  {
-   "label": "DAAD: Akademie Schloss Solitude",
-   "url": "https://www.daad.de/en/studying-in-germany/scholarships/music-art/schloss-solitude/"
-  }
- ],
- "unconfirmed": [
-  "Date of the next call (the last one was for 2026–2028)",
-  "Whether self-taught practice counts as 'completed training'",
-  "Whether game projects are accepted under DIGITAL",
-  "Fellowship start months"
- ],
- "plan": {
-  "start": "Jan",
-  "open": [
-   "Oct",
-   -1
+  "id": "nodeg-solitude-fellowship",
+  "name": "Akademie Schloss Solitude Fellowship",
+  "country": "Germany",
+  "region_label": "Europe",
+  "kind": "Residency",
+  "card_line": "6–9 months in Stuttgart: €1,300 a month, free studio flat and travel; open to digital artists of any age.",
+  "level": "Artist residency (no degree)",
+  "funding": "Fully funded",
+  "funding_note": "Monthly stipend, furnished live/work studio with utilities and a one-time travel allowance.",
+  "stipend": "€1,300 a month",
+  "covers": [
+    {
+      "item": "Stipend",
+      "detail": "€1,300 a month"
+    },
+    {
+      "item": "Housing",
+      "detail": "Furnished live/work studio in Stuttgart incl. utilities"
+    },
+    {
+      "item": "Travel",
+      "detail": "One-time allowance for arrival and departure (amount not stated)"
+    }
   ],
-  "close": [
-   "Nov",
-   -1
-  ]
- }
+  "eligibility": [
+    {
+      "item": "Academic minimum",
+      "detail": "No degree; 'completed training' then 2–10 years of independent practice"
+    },
+    {
+      "item": "Work experience",
+      "detail": "2–10 years of independent practice"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Age",
+      "detail": "Any age"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Required in the application"
+    }
+  ],
+  "academic_min": "None stated",
+  "above_70": false,
+  "cycle": {
+    "intake": "Fellowships 2026–2028",
+    "opens": "15 October 2025",
+    "deadline": "14 November 2025 (stage 2: 19 December 2025)",
+    "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+    "Send the short open application in the call window",
+    "If invited, send the full application in stage 2",
+    "Apply in the DIGITAL sphere (new media and digital art)"
+  ],
+  "programs": [
+    {
+      "institute": "Akademie Schloss Solitude",
+      "city": "Stuttgart",
+      "course": "Solitude Fellowship (DIGITAL sphere)",
+      "duration": "6 or 9 months",
+      "language": "Not stated",
+      "tuition": "None",
+      "entry": "2–10 years of independent practice; current students excluded",
+      "link": "https://www.akademie-solitude.de/en/news/ausschreibung-der-solitude-stipendien-2026-2028/",
+      "note": "Games are not named; digital art is"
+    }
+  ],
+  "fit": "Suits makers of art-led, experimental games who want paid time in Germany, with no degree or age limit. Current students are excluded, and you need at least two years of independent practice to show.",
+  "sources": [
+    {
+      "label": "Solitude Fellowships 2026–2028 call",
+      "url": "https://www.akademie-solitude.de/en/news/ausschreibung-der-solitude-stipendien-2026-2028/"
+    },
+    {
+      "label": "DAAD: Akademie Schloss Solitude",
+      "url": "https://www.daad.de/en/studying-in-germany/scholarships/music-art/schloss-solitude/"
+    }
+  ],
+  "unconfirmed": [
+    "Date of the next call (the last one was for 2026–2028)",
+    "Whether self-taught practice counts as 'completed training'",
+    "Whether game projects are accepted under DIGITAL",
+    "Fellowship start months"
+  ],
+  "plan": {
+    "start": "Jan",
+    "open": [
+      "Oct",
+      -1
+    ],
+    "close": [
+      "Nov",
+      -1
+    ]
+  }
 }

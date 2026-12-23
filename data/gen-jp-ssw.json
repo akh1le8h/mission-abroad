@@ -1,101 +1,101 @@
 {
- "id": "gen-jp-ssw",
- "name": "Japan Specified Skilled Worker (SSW)",
- "country": "Japan",
- "region_label": "East Asia",
- "kind": "Job + visa",
- "card_line": "Pass a skills test and basic Japanese (JFT-Basic or N4), sign a job contract. No degree needed.",
- "level": "Work visa: 5 years (i), no limit (ii)",
- "funding": "Paid",
- "funding_note": "A job route: the employer pays a salary set at the level Japanese workers earn.",
- "stipend": "Salary at Japanese workers' level",
- "covers": [
-  {
-   "item": "Work",
-   "detail": "Hands-on jobs in 19 fields (SSW i), e.g. aviation, lodging, auto repair, manufacturing, nursing care"
+  "id": "gen-jp-ssw",
+  "name": "Japan Specified Skilled Worker (SSW)",
+  "country": "Japan",
+  "region_label": "East Asia",
+  "kind": "Job + visa",
+  "card_line": "Pass a skills test and basic Japanese (JFT-Basic or N4), sign a job contract. No degree needed.",
+  "level": "Work visa: 5 years (i), no limit (ii)",
+  "funding": "Paid",
+  "funding_note": "A job route: the employer pays a salary set at the level Japanese workers earn.",
+  "stipend": "Salary at Japanese workers' level",
+  "covers": [
+    {
+      "item": "Work",
+      "detail": "Hands-on jobs in 19 fields (SSW i), e.g. aviation, lodging, auto repair, manufacturing, nursing care"
+    },
+    {
+      "item": "Stay",
+      "detail": "SSW (i): 5 years in total; SSW (ii): no upper limit"
+    },
+    {
+      "item": "Family",
+      "detail": "Not with SSW (i); allowed with SSW (ii)"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Not mentioned in the official requirements"
+    },
+    {
+      "item": "Experience",
+      "detail": "Not required for SSW (i); pass the field's skills exam"
+    },
+    {
+      "item": "Language",
+      "detail": "JFT-Basic or JLPT N4 for SSW (i); nursing care needs an extra test"
+    },
+    {
+      "item": "Age",
+      "detail": "Over 18"
+    },
+    {
+      "item": "Other",
+      "detail": "Employment contract with a Japanese employer; India and Japan signed an SSW Memorandum of Cooperation (Jan 2021)"
+    }
+  ],
+  "academic_min": "None stated",
+  "above_70": false,
+  "cycle": {
+    "intake": "When hired",
+    "opens": "Tests run through the year",
+    "deadline": "None",
+    "status": "Year-round"
   },
-  {
-   "item": "Stay",
-   "detail": "SSW (i): 5 years in total; SSW (ii): no upper limit"
-  },
-  {
-   "item": "Family",
-   "detail": "Not with SSW (i); allowed with SSW (ii)"
+  "how_to_apply": [
+    "Learn Japanese to JFT-Basic or JLPT N4",
+    "Pass the skills exam for one field",
+    "Find an employer directly or through an agency and sign a contract",
+    "Apply for the status of residence"
+  ],
+  "programs": [
+    {
+      "institute": "Any accepting Japanese organisation",
+      "city": "Japan",
+      "course": "Specified Skilled Worker (i)",
+      "duration": "Up to 5 years in total",
+      "language": "Japanese",
+      "tuition": "None",
+      "entry": "Skills exam + JFT-Basic/N4 + job contract",
+      "link": "https://www.ssw.go.jp/en/about/visa/",
+      "note": "Food service is not taking new applications",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits people willing to learn basic Japanese and do hands-on work in Japan without a degree. None of the fields are creative or tech roles, so it is a way abroad rather than a career step into games.",
+  "sources": [
+    {
+      "label": "Immigration Services Agency: SSW status",
+      "url": "https://www.ssw.go.jp/en/about/visa/"
+    },
+    {
+      "label": "MOFA Japan: SSW general process",
+      "url": "https://www.mofa.go.jp/mofaj/ca/fna/ssw/us/introduction/"
+    },
+    {
+      "label": "Embassy of Japan in India: SSW Memorandum of Cooperation",
+      "url": "https://www.in.emb-japan.go.jp/itpr_en/11_000001_00100.html"
+    }
+  ],
+  "unconfirmed": [
+    "Which SSW skills tests are held in India",
+    "JFT-Basic test centres in India"
+  ],
+  "plan": {
+    "start": "Flexible",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Not mentioned in the official requirements"
-  },
-  {
-   "item": "Experience",
-   "detail": "Not required for SSW (i); pass the field's skills exam"
-  },
-  {
-   "item": "Language",
-   "detail": "JFT-Basic or JLPT N4 for SSW (i); nursing care needs an extra test"
-  },
-  {
-   "item": "Age",
-   "detail": "Over 18"
-  },
-  {
-   "item": "Other",
-   "detail": "Employment contract with a Japanese employer; India and Japan signed an SSW Memorandum of Cooperation (Jan 2021)"
-  }
- ],
- "academic_min": "None stated",
- "above_70": false,
- "cycle": {
-  "intake": "When hired",
-  "opens": "Tests run through the year",
-  "deadline": "None",
-  "status": "Year-round"
- },
- "how_to_apply": [
-  "Learn Japanese to JFT-Basic or JLPT N4",
-  "Pass the skills exam for one field",
-  "Find an employer directly or through an agency and sign a contract",
-  "Apply for the status of residence"
- ],
- "programs": [
-  {
-   "institute": "Any accepting Japanese organisation",
-   "city": "Japan",
-   "course": "Specified Skilled Worker (i)",
-   "duration": "Up to 5 years in total",
-   "language": "Japanese",
-   "tuition": "None",
-   "entry": "Skills exam + JFT-Basic/N4 + job contract",
-   "link": "https://www.ssw.go.jp/en/about/visa/",
-   "note": "Food service is not taking new applications",
-   "photo_file": null
-  }
- ],
- "fit": "Suits people willing to learn basic Japanese and do hands-on work in Japan without a degree. None of the fields are creative or tech roles, so it is a way abroad rather than a career step into games.",
- "sources": [
-  {
-   "label": "Immigration Services Agency: SSW status",
-   "url": "https://www.ssw.go.jp/en/about/visa/"
-  },
-  {
-   "label": "MOFA Japan: SSW general process",
-   "url": "https://www.mofa.go.jp/mofaj/ca/fna/ssw/us/introduction/"
-  },
-  {
-   "label": "Embassy of Japan in India: SSW Memorandum of Cooperation",
-   "url": "https://www.in.emb-japan.go.jp/itpr_en/11_000001_00100.html"
-  }
- ],
- "unconfirmed": [
-  "Which SSW skills tests are held in India",
-  "JFT-Basic test centres in India"
- ],
- "plan": {
-  "start": "Flexible",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }

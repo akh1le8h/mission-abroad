@@ -1,96 +1,96 @@
 {
- "id": "gen-at-whv",
- "name": "Austria Working Holiday Programme for Indians",
- "country": "Austria",
- "region_label": "Europe",
- "kind": "Job + visa",
- "card_line": "New working holiday for Indians under 31, agreed in the 2023 India-Austria pact. Details Unconfirmed.",
- "level": "Working holiday (length Unconfirmed)",
- "funding": "Paid",
- "funding_note": "A working holiday: you pay your way and earn from jobs. Work limits Unconfirmed.",
- "stipend": "Your own wages; no allowance",
- "covers": [
-  {
-   "item": "Work",
-   "detail": "Unconfirmed (news reports say up to 6 months of work)"
+  "id": "gen-at-whv",
+  "name": "Austria Working Holiday Programme for Indians",
+  "country": "Austria",
+  "region_label": "Europe",
+  "kind": "Job + visa",
+  "card_line": "New working holiday for Indians under 31, agreed in the 2023 India-Austria pact. Details Unconfirmed.",
+  "level": "Working holiday (length Unconfirmed)",
+  "funding": "Paid",
+  "funding_note": "A working holiday: you pay your way and earn from jobs. Work limits Unconfirmed.",
+  "stipend": "Your own wages; no allowance",
+  "covers": [
+    {
+      "item": "Work",
+      "detail": "Unconfirmed (news reports say up to 6 months of work)"
+    },
+    {
+      "item": "Stay",
+      "detail": "Unconfirmed (news reports say up to 12 months)"
+    },
+    {
+      "item": "Costs",
+      "detail": "Yours; funds proof Unconfirmed"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Unconfirmed"
+    },
+    {
+      "item": "Experience",
+      "detail": "Unconfirmed"
+    },
+    {
+      "item": "Language",
+      "detail": "Unconfirmed"
+    },
+    {
+      "item": "Age",
+      "detail": "Unconfirmed (news reports say 18 to 30)"
+    },
+    {
+      "item": "Other",
+      "detail": "Indian citizen; the 2023 Migration and Mobility Partnership says both countries intend a reciprocal Working Holiday Programme"
+    }
+  ],
+  "academic_min": "Unconfirmed",
+  "above_70": null,
+  "cycle": {
+    "intake": "Unconfirmed",
+    "opens": "Unconfirmed",
+    "deadline": "Unconfirmed",
+    "status": "Unconfirmed"
   },
-  {
-   "item": "Stay",
-   "detail": "Unconfirmed (news reports say up to 12 months)"
-  },
-  {
-   "item": "Costs",
-   "detail": "Yours; funds proof Unconfirmed"
+  "how_to_apply": [
+    "Check the Austrian Embassy in New Delhi for the official rules before planning",
+    "Apply for the visa there once the rules are confirmed"
+  ],
+  "programs": [
+    {
+      "institute": "Austrian Embassy New Delhi",
+      "city": "Austria",
+      "course": "Working Holiday visa",
+      "duration": "Unconfirmed",
+      "language": "German / English",
+      "tuition": "None",
+      "entry": "Unconfirmed",
+      "link": "https://www.bundeskanzleramt.gv.at/dam/jcr:48210014-f019-487b-b077-e50cf4bd6115/48_18_beilage_en.pdf",
+      "note": "Official text found only commits to the programme; terms come from news",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits under-31s who want a year in Europe without a degree requirement. Treat it as a lead to watch until the embassy publishes the rules.",
+  "sources": [
+    {
+      "label": "India-Austria Migration and Mobility Partnership agreement (Article 6)",
+      "url": "https://www.bundeskanzleramt.gv.at/dam/jcr:48210014-f019-487b-b077-e50cf4bd6115/48_18_beilage_en.pdf"
+    },
+    {
+      "label": "Trak.in (news, Nov 2026)",
+      "url": "https://trak.in/stories/austria-offers-indians-a-12-month-working-holiday-visa-without-a-job-offer/"
+    }
+  ],
+  "unconfirmed": [
+    "Whether the programme has launched for Indians",
+    "Age limit, length of stay, work limit, quota, funds, fee, education rule",
+    "Application window"
+  ],
+  "plan": {
+    "start": "Flexible",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Unconfirmed"
-  },
-  {
-   "item": "Experience",
-   "detail": "Unconfirmed"
-  },
-  {
-   "item": "Language",
-   "detail": "Unconfirmed"
-  },
-  {
-   "item": "Age",
-   "detail": "Unconfirmed (news reports say 18 to 30)"
-  },
-  {
-   "item": "Other",
-   "detail": "Indian citizen; the 2023 Migration and Mobility Partnership says both countries intend a reciprocal Working Holiday Programme"
-  }
- ],
- "academic_min": "Unconfirmed",
- "above_70": null,
- "cycle": {
-  "intake": "Unconfirmed",
-  "opens": "Unconfirmed",
-  "deadline": "Unconfirmed",
-  "status": "Unconfirmed"
- },
- "how_to_apply": [
-  "Check the Austrian Embassy in New Delhi for the official rules before planning",
-  "Apply for the visa there once the rules are confirmed"
- ],
- "programs": [
-  {
-   "institute": "Austrian Embassy New Delhi",
-   "city": "Austria",
-   "course": "Working Holiday visa",
-   "duration": "Unconfirmed",
-   "language": "German / English",
-   "tuition": "None",
-   "entry": "Unconfirmed",
-   "link": "https://www.bundeskanzleramt.gv.at/dam/jcr:48210014-f019-487b-b077-e50cf4bd6115/48_18_beilage_en.pdf",
-   "note": "Official text found only commits to the programme; terms come from news",
-   "photo_file": null
-  }
- ],
- "fit": "Suits under-31s who want a year in Europe without a degree requirement. Treat it as a lead to watch until the embassy publishes the rules.",
- "sources": [
-  {
-   "label": "India-Austria Migration and Mobility Partnership agreement (Article 6)",
-   "url": "https://www.bundeskanzleramt.gv.at/dam/jcr:48210014-f019-487b-b077-e50cf4bd6115/48_18_beilage_en.pdf"
-  },
-  {
-   "label": "Trak.in (news, Nov 2026)",
-   "url": "https://trak.in/stories/austria-offers-indians-a-12-month-working-holiday-visa-without-a-job-offer/"
-  }
- ],
- "unconfirmed": [
-  "Whether the programme has launched for Indians",
-  "Age limit, length of stay, work limit, quota, funds, fee, education rule",
-  "Application window"
- ],
- "plan": {
-  "start": "Flexible",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }

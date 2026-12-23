@@ -1,111 +1,111 @@
 {
- "id": "route-fi-specialist",
- "tracks": [
-  "games"
- ],
- "name": "Finland residence permit for specialists",
- "country": "Finland",
- "region_label": "Europe",
- "kind": "Job + visa",
- "card_line": "Special expertise from work can stand in for a degree; pay must be at least €3,937 a month (2026).",
- "level": "Full-time job",
- "funding": "Paid",
- "funding_note": "Employer pays salary; big Finnish studios offer relocation help.",
- "stipend": "At least €3,937 gross/month (2026)",
- "covers": [
-  {
-   "item": "Salary",
-   "detail": "At least €3,937 a month"
+  "id": "route-fi-specialist",
+  "tracks": [
+    "games"
+  ],
+  "name": "Finland residence permit for specialists",
+  "country": "Finland",
+  "region_label": "Europe",
+  "kind": "Job + visa",
+  "card_line": "Special expertise from work can stand in for a degree; pay must be at least €3,937 a month (2026).",
+  "level": "Full-time job",
+  "funding": "Paid",
+  "funding_note": "Employer pays salary; big Finnish studios offer relocation help.",
+  "stipend": "At least €3,937 gross/month (2026)",
+  "covers": [
+    {
+      "item": "Salary",
+      "detail": "At least €3,937 a month"
+    },
+    {
+      "item": "Relocation",
+      "detail": "Remedy: relocation agent and up to 3 weeks' temporary housing; Supercell: Global Mobility team"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Usually a higher education degree, or special expertise gained through work experience or other education"
+    },
+    {
+      "item": "Experience",
+      "detail": "Must be enough to show special expertise; employer verifies it"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Age",
+      "detail": "None stated"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Studios hire on portfolio"
+    }
+  ],
+  "academic_min": "No degree needed",
+  "above_70": false,
+  "cycle": {
+    "intake": "Year-round",
+    "opens": "Year-round",
+    "deadline": "None (apply to jobs)",
+    "status": "Year-round"
   },
-  {
-   "item": "Relocation",
-   "detail": "Remedy: relocation agent and up to 3 weeks' temporary housing; Supercell: Global Mobility team"
+  "how_to_apply": [
+    "Get a confirmed job offer in work needing special expertise such as IT",
+    "Employer adds the terms of employment to your application",
+    "Apply online with Migri; first permit up to 2 years"
+  ],
+  "programs": [
+    {
+      "institute": "Remedy Entertainment",
+      "city": "Espoo",
+      "course": "Game dev roles",
+      "duration": "Permanent",
+      "language": "English",
+      "tuition": "Paid job",
+      "entry": "Portfolio",
+      "link": "https://www.remedygames.com/careers",
+      "note": "Relocation agent and up to 3 weeks' temporary housing; visa help not stated",
+      "photo_file": null
+    },
+    {
+      "institute": "Supercell",
+      "city": "Helsinki",
+      "course": "Game dev roles",
+      "duration": "Permanent",
+      "language": "English",
+      "tuition": "Paid job",
+      "entry": "Portfolio",
+      "link": "https://supercell.com/en/careers/joining-supercell",
+      "note": "Global Mobility team relocates you and family; visa help not stated",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits experienced developers and artists: the salary bar is lower than in the UK or Germany, and work experience can count as expertise. Remedy and Supercell mostly hire experienced people, so a strong shipped portfolio matters more than paper.",
+  "sources": [
+    {
+      "label": "Migri: Specialist permit",
+      "url": "https://migri.fi/en/specialist"
+    },
+    {
+      "label": "Remedy careers",
+      "url": "https://www.remedygames.com/careers"
+    },
+    {
+      "label": "Supercell: Joining Supercell",
+      "url": "https://supercell.com/en/careers/joining-supercell"
+    }
+  ],
+  "unconfirmed": [
+    "How much experience Migri accepts as special expertise",
+    "Whether Remedy/Supercell handle the permit itself"
+  ],
+  "plan": {
+    "start": "Sep",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Usually a higher education degree, or special expertise gained through work experience or other education"
-  },
-  {
-   "item": "Experience",
-   "detail": "Must be enough to show special expertise; employer verifies it"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Age",
-   "detail": "None stated"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Studios hire on portfolio"
-  }
- ],
- "academic_min": "No degree needed",
- "above_70": false,
- "cycle": {
-  "intake": "Year-round",
-  "opens": "Year-round",
-  "deadline": "None (apply to jobs)",
-  "status": "Year-round"
- },
- "how_to_apply": [
-  "Get a confirmed job offer in work needing special expertise such as IT",
-  "Employer adds the terms of employment to your application",
-  "Apply online with Migri; first permit up to 2 years"
- ],
- "programs": [
-  {
-   "institute": "Remedy Entertainment",
-   "city": "Espoo",
-   "course": "Game dev roles",
-   "duration": "Permanent",
-   "language": "English",
-   "tuition": "Paid job",
-   "entry": "Portfolio",
-   "link": "https://www.remedygames.com/careers",
-   "note": "Relocation agent and up to 3 weeks' temporary housing; visa help not stated",
-   "photo_file": null
-  },
-  {
-   "institute": "Supercell",
-   "city": "Helsinki",
-   "course": "Game dev roles",
-   "duration": "Permanent",
-   "language": "English",
-   "tuition": "Paid job",
-   "entry": "Portfolio",
-   "link": "https://supercell.com/en/careers/joining-supercell",
-   "note": "Global Mobility team relocates you and family; visa help not stated",
-   "photo_file": null
-  }
- ],
- "fit": "Suits experienced developers and artists: the salary bar is lower than in the UK or Germany, and work experience can count as expertise. Remedy and Supercell mostly hire experienced people, so a strong shipped portfolio matters more than paper.",
- "sources": [
-  {
-   "label": "Migri: Specialist permit",
-   "url": "https://migri.fi/en/specialist"
-  },
-  {
-   "label": "Remedy careers",
-   "url": "https://www.remedygames.com/careers"
-  },
-  {
-   "label": "Supercell: Joining Supercell",
-   "url": "https://supercell.com/en/careers/joining-supercell"
-  }
- ],
- "unconfirmed": [
-  "How much experience Migri accepts as special expertise",
-  "Whether Remedy/Supercell handle the permit itself"
- ],
- "plan": {
-  "start": "Sep",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }

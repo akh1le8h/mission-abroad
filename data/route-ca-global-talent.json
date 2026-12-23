@@ -1,112 +1,112 @@
 {
- "id": "route-ca-global-talent",
- "tracks": [
-  "games",
-  "animation"
- ],
- "name": "Canada Global Talent Stream",
- "country": "Canada",
- "region_label": "North America",
- "kind": "Job + visa",
- "card_line": "Fast-track hiring for software developers at the prevailing wage; no degree rule for Category B.",
- "level": "Full-time job",
- "funding": "Paid",
- "funding_note": "Employer pays salary and applies; studios like Ubisoft Toronto have a Global Mobility team.",
- "stipend": "Prevailing wage for developers; digital media designers at least C$38.46/hour (about C$80,000/year)",
- "covers": [
-  {
-   "item": "Salary",
-   "detail": "At least the prevailing wage"
+  "id": "route-ca-global-talent",
+  "tracks": [
+    "games",
+    "animation"
+  ],
+  "name": "Canada Global Talent Stream",
+  "country": "Canada",
+  "region_label": "North America",
+  "kind": "Job + visa",
+  "card_line": "Fast-track hiring for software developers at the prevailing wage; no degree rule for Category B.",
+  "level": "Full-time job",
+  "funding": "Paid",
+  "funding_note": "Employer pays salary and applies; studios like Ubisoft Toronto have a Global Mobility team.",
+  "stipend": "Prevailing wage for developers; digital media designers at least C$38.46/hour (about C$80,000/year)",
+  "covers": [
+    {
+      "item": "Salary",
+      "detail": "At least the prevailing wage"
+    },
+    {
+      "item": "Relocation",
+      "detail": "Ubisoft Toronto: relocation, immigration help, settlement and PR support"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "No general degree requirement for Category B"
+    },
+    {
+      "item": "Experience",
+      "detail": "Digital media designers need at least 3 years in listed skills"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Age",
+      "detail": "None stated"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Studios hire on portfolio/showreel"
+    }
+  ],
+  "academic_min": "No degree needed",
+  "above_70": false,
+  "cycle": {
+    "intake": "Year-round",
+    "opens": "Year-round",
+    "deadline": "None (apply to jobs)",
+    "status": "Year-round"
   },
-  {
-   "item": "Relocation",
-   "detail": "Ubisoft Toronto: relocation, immigration help, settlement and PR support"
+  "how_to_apply": [
+    "Apply to Canadian studios for roles on the Global Talent occupations list (e.g. NOC 21232 software developers)",
+    "Employer files the Global Talent Stream application",
+    "Then apply for the work permit"
+  ],
+  "programs": [
+    {
+      "institute": "Ubisoft Toronto",
+      "city": "Toronto",
+      "course": "Game dev roles",
+      "duration": "Permanent",
+      "language": "English",
+      "tuition": "Paid job",
+      "entry": "Portfolio",
+      "link": "https://toronto.ubisoft.com/relocation",
+      "note": "Global Mobility team: relocation, immigration help and support with permanent residence",
+      "photo_file": null
+    },
+    {
+      "institute": "Cinesite",
+      "city": "Montréal / Vancouver",
+      "course": "Animation and VFX roles",
+      "duration": "Permanent/contract",
+      "language": "English/French",
+      "tuition": "Paid job",
+      "entry": "Showreel",
+      "link": "https://cinesite.com/?p=4534",
+      "note": "Applicants needing a visa can apply; not all jobs are eligible",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits programmers, since developer roles need no degree and have a fast track. Animators qualify only with three or more years and a high wage. Ubisoft Toronto even supports permanent residence later.",
+  "sources": [
+    {
+      "label": "Canada.ca: Global Talent Stream requirements",
+      "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/global-talent/requirements.html"
+    },
+    {
+      "label": "Ubisoft Toronto: Relocation",
+      "url": "https://toronto.ubisoft.com/relocation"
+    },
+    {
+      "label": "Cinesite careers FAQ",
+      "url": "https://cinesite.com/?p=4534"
+    }
+  ],
+  "unconfirmed": [
+    "Processing time (not stated on the page read)",
+    "Whether Ubisoft Toronto hires juniors from abroad"
+  ],
+  "plan": {
+    "start": "Sep",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "No general degree requirement for Category B"
-  },
-  {
-   "item": "Experience",
-   "detail": "Digital media designers need at least 3 years in listed skills"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Age",
-   "detail": "None stated"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Studios hire on portfolio/showreel"
-  }
- ],
- "academic_min": "No degree needed",
- "above_70": false,
- "cycle": {
-  "intake": "Year-round",
-  "opens": "Year-round",
-  "deadline": "None (apply to jobs)",
-  "status": "Year-round"
- },
- "how_to_apply": [
-  "Apply to Canadian studios for roles on the Global Talent occupations list (e.g. NOC 21232 software developers)",
-  "Employer files the Global Talent Stream application",
-  "Then apply for the work permit"
- ],
- "programs": [
-  {
-   "institute": "Ubisoft Toronto",
-   "city": "Toronto",
-   "course": "Game dev roles",
-   "duration": "Permanent",
-   "language": "English",
-   "tuition": "Paid job",
-   "entry": "Portfolio",
-   "link": "https://toronto.ubisoft.com/relocation",
-   "note": "Global Mobility team: relocation, immigration help and support with permanent residence",
-   "photo_file": null
-  },
-  {
-   "institute": "Cinesite",
-   "city": "Montréal / Vancouver",
-   "course": "Animation and VFX roles",
-   "duration": "Permanent/contract",
-   "language": "English/French",
-   "tuition": "Paid job",
-   "entry": "Showreel",
-   "link": "https://cinesite.com/?p=4534",
-   "note": "Applicants needing a visa can apply; not all jobs are eligible",
-   "photo_file": null
-  }
- ],
- "fit": "Suits programmers, since developer roles need no degree and have a fast track. Animators qualify only with three or more years and a high wage. Ubisoft Toronto even supports permanent residence later.",
- "sources": [
-  {
-   "label": "Canada.ca: Global Talent Stream requirements",
-   "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/global-talent/requirements.html"
-  },
-  {
-   "label": "Ubisoft Toronto: Relocation",
-   "url": "https://toronto.ubisoft.com/relocation"
-  },
-  {
-   "label": "Cinesite careers FAQ",
-   "url": "https://cinesite.com/?p=4534"
-  }
- ],
- "unconfirmed": [
-  "Processing time (not stated on the page read)",
-  "Whether Ubisoft Toronto hires juniors from abroad"
- ],
- "plan": {
-  "start": "Sep",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }

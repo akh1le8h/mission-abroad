@@ -1,110 +1,110 @@
 {
- "id": "animexp-annecy-residency",
- "name": "Annecy Festival Residency",
- "country": "France",
- "region_label": "Europe",
- "kind": "Residency",
- "card_line": "Three months in Annecy for a 1st or 2nd animated feature: €1,000 a month, a room, a workstation, return trip.",
- "level": "Professional residency (no degree)",
- "funding": "Fully funded",
- "funding_note": "Monthly creation grant, three months' accommodation at the Villa, a workspace with industry software, one return journey, a mentor and a Mifa accreditation. Meals and local transport are not included.",
- "stipend": "€1,000 a month for 3 months (paid against an invoice or copyright statement)",
- "covers": [
-  {
-   "item": "Grant",
-   "detail": "€1,000 a month creation grant"
-  },
-  {
-   "item": "Housing",
-   "detail": "Accommodation for one person for 3 months at the Villa"
-  },
-  {
-   "item": "Travel",
-   "detail": "One return trip by plane or train"
-  },
-  {
-   "item": "Workspace",
-   "detail": "Workstation and animation-industry software"
-  },
-  {
-   "item": "Mentoring",
-   "detail": "A mentor for up to 8 days, plus Mifa accreditation"
-  }
- ],
- "eligibility": [
-  {
-   "item": "Academic minimum",
-   "detail": "None stated"
-  },
-  {
-   "item": "Work experience",
-   "detail": "The feature must be your 1st or 2nd in this format; earlier films are not required by the call"
-  },
-  {
-   "item": "Language",
-   "detail": "Application and mentoring in French or English"
-  },
-  {
-   "item": "Age",
-   "detail": "None stated"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Feature project dossier: treatment, two dialogue scenes, graphics, storyboard sketches, CV with links to previous work"
-  }
- ],
- "academic_min": "None stated",
- "above_70": null,
- "cycle": {
-  "intake": "Mid-March to mid-June 2027",
-  "opens": "July 2026 (2027 call)",
-  "deadline": "13 Sep 2026 (2027 call)",
-  "status": "Closed for this cycle"
- },
- "how_to_apply": [
-  "Develop an animated feature project (pure or hybrid) as its author/director",
-  "Watch for the next call, which opened in July for the 2027 edition",
-  "Email one PDF (max 50 MB) to the address in the call, with synopsis, treatment, two dialogue scenes, artwork, statement of intent and CV",
-  "Selection is announced in December; the residency runs mid-March to mid-June"
- ],
- "programs": [
-  {
-   "institute": "Annecy Festival / CITIA",
-   "city": "Annecy",
-   "course": "Annecy Festival Residency",
-   "duration": "3 months",
-   "language": "French or English",
-   "tuition": "None",
-   "entry": "Author/director of a 1st or 2nd animated feature project",
-   "link": "https://www.annecyfestival.com/sites/default/files/2026-07/Call_for_projects_2027_Annecy_Festival_Residency_0.pdf",
-   "note": "One resident per project; a co-author may join at their own cost and the grant is shared",
-   "photo_file": "Annecy Château 7.JPG"
-  }
- ],
- "fit": "Suits filmmakers with a serious feature-film project and artwork strong enough to beat professionals. It is open to foreigners, in English, with no degree asked and no earlier films required, and pays for the trip, a room and three months of work at the heart of the animation industry.",
- "sources": [
-  {
-   "label": "Annecy Festival Residency 2027 call for projects (PDF)",
-   "url": "https://www.annecyfestival.com/sites/default/files/2026-07/Call_for_projects_2027_Annecy_Festival_Residency_0.pdf"
-  },
-  {
-   "label": "2027 Annecy Festival Residency rules (PDF)",
-   "url": "https://www.annecyfestival.com/sites/default/files/2026-07/2027_Annecy_Festival_Residency_Rules_and_Regulations.pdf"
-  }
- ],
- "unconfirmed": [
-  "2028 call dates (2027 call: July to 13 Sep 2026)",
-  "Whether the 2028 edition keeps the same grant"
- ],
- "plan": {
-  "start": "Mar",
-  "open": [
-   "Jul",
-   -1
+  "id": "animexp-annecy-residency",
+  "name": "Annecy Festival Residency",
+  "country": "France",
+  "region_label": "Europe",
+  "kind": "Residency",
+  "card_line": "Three months in Annecy for a 1st or 2nd animated feature: €1,000 a month, a room, a workstation, return trip.",
+  "level": "Professional residency (no degree)",
+  "funding": "Fully funded",
+  "funding_note": "Monthly creation grant, three months' accommodation at the Villa, a workspace with industry software, one return journey, a mentor and a Mifa accreditation. Meals and local transport are not included.",
+  "stipend": "€1,000 a month for 3 months (paid against an invoice or copyright statement)",
+  "covers": [
+    {
+      "item": "Grant",
+      "detail": "€1,000 a month creation grant"
+    },
+    {
+      "item": "Housing",
+      "detail": "Accommodation for one person for 3 months at the Villa"
+    },
+    {
+      "item": "Travel",
+      "detail": "One return trip by plane or train"
+    },
+    {
+      "item": "Workspace",
+      "detail": "Workstation and animation-industry software"
+    },
+    {
+      "item": "Mentoring",
+      "detail": "A mentor for up to 8 days, plus Mifa accreditation"
+    }
   ],
-  "close": [
-   "Sep",
-   -1
-  ]
- }
+  "eligibility": [
+    {
+      "item": "Academic minimum",
+      "detail": "None stated"
+    },
+    {
+      "item": "Work experience",
+      "detail": "The feature must be your 1st or 2nd in this format; earlier films are not required by the call"
+    },
+    {
+      "item": "Language",
+      "detail": "Application and mentoring in French or English"
+    },
+    {
+      "item": "Age",
+      "detail": "None stated"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Feature project dossier: treatment, two dialogue scenes, graphics, storyboard sketches, CV with links to previous work"
+    }
+  ],
+  "academic_min": "None stated",
+  "above_70": null,
+  "cycle": {
+    "intake": "Mid-March to mid-June 2027",
+    "opens": "July 2026 (2027 call)",
+    "deadline": "13 Sep 2026 (2027 call)",
+    "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+    "Develop an animated feature project (pure or hybrid) as its author/director",
+    "Watch for the next call, which opened in July for the 2027 edition",
+    "Email one PDF (max 50 MB) to the address in the call, with synopsis, treatment, two dialogue scenes, artwork, statement of intent and CV",
+    "Selection is announced in December; the residency runs mid-March to mid-June"
+  ],
+  "programs": [
+    {
+      "institute": "Annecy Festival / CITIA",
+      "city": "Annecy",
+      "course": "Annecy Festival Residency",
+      "duration": "3 months",
+      "language": "French or English",
+      "tuition": "None",
+      "entry": "Author/director of a 1st or 2nd animated feature project",
+      "link": "https://www.annecyfestival.com/sites/default/files/2026-07/Call_for_projects_2027_Annecy_Festival_Residency_0.pdf",
+      "note": "One resident per project; a co-author may join at their own cost and the grant is shared",
+      "photo_file": "Annecy Château 7.JPG"
+    }
+  ],
+  "fit": "Suits filmmakers with a serious feature-film project and artwork strong enough to beat professionals. It is open to foreigners, in English, with no degree asked and no earlier films required, and pays for the trip, a room and three months of work at the heart of the animation industry.",
+  "sources": [
+    {
+      "label": "Annecy Festival Residency 2027 call for projects (PDF)",
+      "url": "https://www.annecyfestival.com/sites/default/files/2026-07/Call_for_projects_2027_Annecy_Festival_Residency_0.pdf"
+    },
+    {
+      "label": "2027 Annecy Festival Residency rules (PDF)",
+      "url": "https://www.annecyfestival.com/sites/default/files/2026-07/2027_Annecy_Festival_Residency_Rules_and_Regulations.pdf"
+    }
+  ],
+  "unconfirmed": [
+    "2028 call dates (2027 call: July to 13 Sep 2026)",
+    "Whether the 2028 edition keeps the same grant"
+  ],
+  "plan": {
+    "start": "Mar",
+    "open": [
+      "Jul",
+      -1
+    ],
+    "close": [
+      "Sep",
+      -1
+    ]
+  }
 }

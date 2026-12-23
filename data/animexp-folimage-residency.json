@@ -1,112 +1,112 @@
 {
- "id": "animexp-folimage-residency",
- "name": "Folimage Young Audience Residency",
- "country": "France",
- "region_label": "Europe",
- "kind": "Residency",
- "card_line": "10–12 months making a 6-minute kids' short at Folimage studio: €15,000, a studio flat and travel paid.",
- "level": "Professional residency (no degree)",
- "funding": "Fully funded",
- "funding_note": "Lump sum for rights and salary, a studio flat in Valence near the studio, travel to Valence, and the studio's production facilities.",
- "stipend": "€15,000 lump sum (rights and salary)",
- "covers": [
-  {
-   "item": "Pay",
-   "detail": "€15,000 lump sum covering rights and salary"
+  "id": "animexp-folimage-residency",
+  "name": "Folimage Young Audience Residency",
+  "country": "France",
+  "region_label": "Europe",
+  "kind": "Residency",
+  "card_line": "10–12 months making a 6-minute kids' short at Folimage studio: €15,000, a studio flat and travel paid.",
+  "level": "Professional residency (no degree)",
+  "funding": "Fully funded",
+  "funding_note": "Lump sum for rights and salary, a studio flat in Valence near the studio, travel to Valence, and the studio's production facilities.",
+  "stipend": "€15,000 lump sum (rights and salary)",
+  "covers": [
+    {
+      "item": "Pay",
+      "detail": "€15,000 lump sum covering rights and salary"
+    },
+    {
+      "item": "Housing",
+      "detail": "Studio flat in Valence, a short walk from the studio"
+    },
+    {
+      "item": "Travel",
+      "detail": "Travel to Valence covered"
+    },
+    {
+      "item": "Facilities",
+      "detail": "Folimage studio equipment for making the film"
+    },
+    {
+      "item": "Distribution",
+      "detail": "The film is screened in French cinemas and offered to Institut français offices worldwide"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Academic minimum",
+      "detail": "None stated"
+    },
+    {
+      "item": "Work experience",
+      "detail": "Must have directed one or two short films; art-school films count"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated (call published in English)"
+    },
+    {
+      "item": "Age",
+      "detail": "None stated"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Project dossier for a 6-minute comedy for ages 5–7 with original artwork; any technique except 3D"
+    }
+  ],
+  "academic_min": "None stated",
+  "above_70": null,
+  "cycle": {
+    "intake": "March to December of the year after selection",
+    "opens": "Unconfirmed",
+    "deadline": "31 May each year (31 May 2026 for the 2027 residency)",
+    "status": "Unconfirmed"
   },
-  {
-   "item": "Housing",
-   "detail": "Studio flat in Valence, a short walk from the studio"
-  },
-  {
-   "item": "Travel",
-   "detail": "Travel to Valence covered"
-  },
-  {
-   "item": "Facilities",
-   "detail": "Folimage studio equipment for making the film"
-  },
-  {
-   "item": "Distribution",
-   "detail": "The film is screened in French cinemas and offered to Institut français offices worldwide"
+  "how_to_apply": [
+    "Direct at least one short film first",
+    "Write a 6-minute comedy for 5–7-year-olds in 2D or stop-motion (no 3D)",
+    "Send the form, CV and project PDF (synopsis, script, statement, storyboard extracts) to Folimage by 31 May",
+    "Results come in autumn; the residency starts the following year"
+  ],
+  "programs": [
+    {
+      "institute": "Folimage",
+      "city": "Bourg-lès-Valence",
+      "course": "Young Audience Artist-in-Residence",
+      "duration": "10 months to 1 year",
+      "language": "Not stated",
+      "tuition": "None",
+      "entry": "Director of one or two short films",
+      "link": "https://www.folimage.fr/en/residence-jeune-public/",
+      "note": "Only the director attends if there are several authors",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits 2D or stop-motion directors from anywhere who have already directed a short; no degree is asked. It is the best-paid option here, but 3D is excluded, so 3D artists would need to switch technique for this film.",
+  "sources": [
+    {
+      "label": "Folimage: Young Audience Residency",
+      "url": "https://www.folimage.fr/en/residence-jeune-public/"
+    },
+    {
+      "label": "Taiwan Ministry of Culture listing: Folimage residency",
+      "url": "https://artres.moc.gov.tw/en/calls/content/ff8081819cd603ad019d1f51a95b0026"
+    },
+    {
+      "label": "ASEF Culture360: Folimage residency 2027",
+      "url": "https://culture360.org/opportunities/france-young-audience-animation-film-residence-2027/"
+    }
+  ],
+  "unconfirmed": [
+    "Working or application language",
+    "Whether the 31 May 2027 call (for 2028) has opened",
+    "Whether the €15,000 is gross or net"
+  ],
+  "plan": {
+    "start": "Mar",
+    "open": null,
+    "close": [
+      "May",
+      -1
+    ]
   }
- ],
- "eligibility": [
-  {
-   "item": "Academic minimum",
-   "detail": "None stated"
-  },
-  {
-   "item": "Work experience",
-   "detail": "Must have directed one or two short films; art-school films count"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated (call published in English)"
-  },
-  {
-   "item": "Age",
-   "detail": "None stated"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Project dossier for a 6-minute comedy for ages 5–7 with original artwork; any technique except 3D"
-  }
- ],
- "academic_min": "None stated",
- "above_70": null,
- "cycle": {
-  "intake": "March to December of the year after selection",
-  "opens": "Unconfirmed",
-  "deadline": "31 May each year (31 May 2026 for the 2027 residency)",
-  "status": "Unconfirmed"
- },
- "how_to_apply": [
-  "Direct at least one short film first",
-  "Write a 6-minute comedy for 5–7-year-olds in 2D or stop-motion (no 3D)",
-  "Send the form, CV and project PDF (synopsis, script, statement, storyboard extracts) to Folimage by 31 May",
-  "Results come in autumn; the residency starts the following year"
- ],
- "programs": [
-  {
-   "institute": "Folimage",
-   "city": "Bourg-lès-Valence",
-   "course": "Young Audience Artist-in-Residence",
-   "duration": "10 months to 1 year",
-   "language": "Not stated",
-   "tuition": "None",
-   "entry": "Director of one or two short films",
-   "link": "https://www.folimage.fr/en/residence-jeune-public/",
-   "note": "Only the director attends if there are several authors",
-   "photo_file": null
-  }
- ],
- "fit": "Suits 2D or stop-motion directors from anywhere who have already directed a short; no degree is asked. It is the best-paid option here, but 3D is excluded, so 3D artists would need to switch technique for this film.",
- "sources": [
-  {
-   "label": "Folimage: Young Audience Residency",
-   "url": "https://www.folimage.fr/en/residence-jeune-public/"
-  },
-  {
-   "label": "Taiwan Ministry of Culture listing: Folimage residency",
-   "url": "https://artres.moc.gov.tw/en/calls/content/ff8081819cd603ad019d1f51a95b0026"
-  },
-  {
-   "label": "ASEF Culture360: Folimage residency 2027",
-   "url": "https://culture360.org/opportunities/france-young-audience-animation-film-residence-2027/"
-  }
- ],
- "unconfirmed": [
-  "Working or application language",
-  "Whether the 31 May 2027 call (for 2028) has opened",
-  "Whether the €15,000 is gross or net"
- ],
- "plan": {
-  "start": "Mar",
-  "open": null,
-  "close": [
-   "May",
-   -1
-  ]
- }
 }

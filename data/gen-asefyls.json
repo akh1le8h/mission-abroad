@@ -1,103 +1,103 @@
 {
- "id": "gen-asefyls",
- "name": "ASEF Young Leaders Summit",
- "country": "Europe / Asia (varies)",
- "region_label": "Europe",
- "kind": "Travel grant",
- "card_line": "Free online training, then a funded week in person (Norway in 2026) for youth leaders aged 18-30.",
- "level": "Online training + 5-day in-person summit",
- "funding": "Fully funded",
- "funding_note": "No fees. For the in-person week ASEF covers the programme, shared room, meals and a travel subsidy for economy flights, insurance and visa, reimbursed after the event.",
- "stipend": "None",
- "covers": [
-  {
-   "item": "Training",
-   "detail": "Online training, all costs covered"
-  },
-  {
-   "item": "In person",
-   "detail": "5-day programme, shared twin room, meals"
-  },
-  {
-   "item": "Travel",
-   "detail": "Subsidy for economy flights, insurance and visa fees, reimbursed up to 3 months after"
-  },
-  {
-   "item": "Fees",
-   "detail": "None"
-  }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Not required (students and young professionals)"
-  },
-  {
-   "item": "Experience",
-   "detail": "Leading role in a youth organisation or student association"
-  },
-  {
-   "item": "Language",
-   "detail": "Excellent English"
-  },
-  {
-   "item": "Age",
-   "detail": "18 to 30 (up to 35 in exceptional cases)"
-  },
-  {
-   "item": "Other",
-   "detail": "Citizen of an eligible Asian or European country; India is an ASEM member and funds ASEF"
-  }
- ],
- "academic_min": "None",
- "above_70": false,
- "cycle": {
-  "intake": "Training from June",
-  "opens": "Unconfirmed",
-  "deadline": "2026 edition closed 12 May 2026",
-  "status": "Closed for this cycle"
- },
- "how_to_apply": [
-  "Watch asef.org for the next open call",
-  "Apply online with your youth-organisation role",
-  "Selected people join online training; some go to the in-person week"
- ],
- "programs": [
-  {
-   "institute": "Asia-Europe Foundation (ASEF)",
-   "city": "Online + Tromsø, Norway (2026)",
-   "course": "ASEF Young Leaders Summit",
-   "duration": "Jun-Nov (online, action phase), 23-29 Aug 2026 in person",
-   "language": "English",
-   "tuition": "None",
-   "entry": "Age 18-30, youth leadership role",
-   "link": "https://www.fkit.unizg.hr/_news/49163/ASEFYLS2026_OverviewFAQs.pdf",
-   "note": "Travel is paid upfront and reimbursed",
-   "photo_file": null
-  }
- ],
- "fit": "Suits people aged 18–30 who lead a club, community or student group and want a funded trip to meet peers from Asia and Europe. Training starts online, and only selected participants travel.",
- "sources": [
-  {
-   "label": "ASEFYLS 2026 overview and FAQs (call document)",
-   "url": "https://www.fkit.unizg.hr/_news/49163/ASEFYLS2026_OverviewFAQs.pdf"
-  },
-  {
-   "label": "MEA: India in ASEM and ASEF",
-   "url": "https://www.mea.gov.in/Portal/ForeignRelation/ASEM_BRIEF2__1_.pdf"
-  }
- ],
- "unconfirmed": [
-  "Next edition dates (2026 and 2024 editions found; frequency unclear)",
-  "Whether India is on the eligible country list for the next call"
- ],
- "plan": {
-  "start": "Jun",
-  "open": null,
-  "close": [
-   "May",
-   0
+  "id": "gen-asefyls",
+  "name": "ASEF Young Leaders Summit",
+  "country": "Europe / Asia (varies)",
+  "region_label": "Europe",
+  "kind": "Travel grant",
+  "card_line": "Free online training, then a funded week in person (Norway in 2026) for youth leaders aged 18-30.",
+  "level": "Online training + 5-day in-person summit",
+  "funding": "Fully funded",
+  "funding_note": "No fees. For the in-person week ASEF covers the programme, shared room, meals and a travel subsidy for economy flights, insurance and visa, reimbursed after the event.",
+  "stipend": "None",
+  "covers": [
+    {
+      "item": "Training",
+      "detail": "Online training, all costs covered"
+    },
+    {
+      "item": "In person",
+      "detail": "5-day programme, shared twin room, meals"
+    },
+    {
+      "item": "Travel",
+      "detail": "Subsidy for economy flights, insurance and visa fees, reimbursed up to 3 months after"
+    },
+    {
+      "item": "Fees",
+      "detail": "None"
+    }
   ],
-  "rolling": false
- }
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Not required (students and young professionals)"
+    },
+    {
+      "item": "Experience",
+      "detail": "Leading role in a youth organisation or student association"
+    },
+    {
+      "item": "Language",
+      "detail": "Excellent English"
+    },
+    {
+      "item": "Age",
+      "detail": "18 to 30 (up to 35 in exceptional cases)"
+    },
+    {
+      "item": "Other",
+      "detail": "Citizen of an eligible Asian or European country; India is an ASEM member and funds ASEF"
+    }
+  ],
+  "academic_min": "None",
+  "above_70": false,
+  "cycle": {
+    "intake": "Training from June",
+    "opens": "Unconfirmed",
+    "deadline": "2026 edition closed 12 May 2026",
+    "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+    "Watch asef.org for the next open call",
+    "Apply online with your youth-organisation role",
+    "Selected people join online training; some go to the in-person week"
+  ],
+  "programs": [
+    {
+      "institute": "Asia-Europe Foundation (ASEF)",
+      "city": "Online + Tromsø, Norway (2026)",
+      "course": "ASEF Young Leaders Summit",
+      "duration": "Jun-Nov (online, action phase), 23-29 Aug 2026 in person",
+      "language": "English",
+      "tuition": "None",
+      "entry": "Age 18-30, youth leadership role",
+      "link": "https://www.fkit.unizg.hr/_news/49163/ASEFYLS2026_OverviewFAQs.pdf",
+      "note": "Travel is paid upfront and reimbursed",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits people aged 18–30 who lead a club, community or student group and want a funded trip to meet peers from Asia and Europe. Training starts online, and only selected participants travel.",
+  "sources": [
+    {
+      "label": "ASEFYLS 2026 overview and FAQs (call document)",
+      "url": "https://www.fkit.unizg.hr/_news/49163/ASEFYLS2026_OverviewFAQs.pdf"
+    },
+    {
+      "label": "MEA: India in ASEM and ASEF",
+      "url": "https://www.mea.gov.in/Portal/ForeignRelation/ASEM_BRIEF2__1_.pdf"
+    }
+  ],
+  "unconfirmed": [
+    "Next edition dates (2026 and 2024 editions found; frequency unclear)",
+    "Whether India is on the eligible country list for the next call"
+  ],
+  "plan": {
+    "start": "Jun",
+    "open": null,
+    "close": [
+      "May",
+      0
+    ],
+    "rolling": false
+  }
 }

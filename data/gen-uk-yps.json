@@ -1,107 +1,107 @@
 {
- "id": "gen-uk-yps",
- "name": "UK India Young Professionals Scheme",
- "country": "United Kingdom",
- "region_label": "Europe",
- "kind": "Job + visa",
- "card_line": "Live and work in the UK for up to 2 years, by ballot. 3,000 places in 2026. Needs a bachelor's degree.",
- "level": "2-year work visa",
- "funding": "Paid",
- "funding_note": "You pay the visa fee and health surcharge and show savings; after that you earn from your UK job.",
- "stipend": "Your own wages; no allowance",
- "covers": [
-  {
-   "item": "Work",
-   "detail": "Most jobs; self-employment allowed with limits (rented premises, equipment up to £5,000, no employees)"
-  },
-  {
-   "item": "Stay",
-   "detail": "Up to 24 months, not extendable"
-  },
-  {
-   "item": "Costs",
-   "detail": "Application fee £340, healthcare surcharge £1,552, savings of £2,530 held for 28 days"
-  }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Bachelor's degree level or above (RQF 6-8 or equivalent)"
-  },
-  {
-   "item": "Experience",
-   "detail": "Not required"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated on the eligibility page"
-  },
-  {
-   "item": "Age",
-   "detail": "18 to 30"
-  },
-  {
-   "item": "Other",
-   "detail": "Indian national, no children under 18 living with you or financially dependent, selected in the ballot, not been in the UK on this scheme or the Youth Mobility Scheme before"
-  }
- ],
- "academic_min": "Bachelor's degree",
- "above_70": false,
- "cycle": {
-  "intake": "Ballots in February and July",
-  "opens": "2026 ballots: February and 21 Jul 2026",
-  "deadline": "July 2026 ballot closed 23 Jul 2026, 9am",
-  "status": "Closed for this cycle"
- },
- "how_to_apply": [
-  "Check eligibility, then enter the ballot during its short window on GOV.UK",
-  "Results arrive by email within 2 weeks",
-  "If selected, apply for the visa and pay the fee and health surcharge",
-  "Show £2,530 savings held for 28 days"
- ],
- "programs": [
-  {
-   "institute": "UK Home Office",
-   "city": "Anywhere in the UK",
-   "course": "India Young Professionals Scheme visa",
-   "duration": "Up to 24 months",
-   "language": "English",
-   "tuition": "Fee £340 + surcharge £1,552",
-   "entry": "Ballot, bachelor's degree, age 18-30, £2,530 savings",
-   "link": "https://www.gov.uk/india-young-professionals-scheme-visa/eligibility",
-   "note": "No further ballots in 2026; 2027 dates not yet published",
-   "photo_file": null
-  }
- ],
- "fit": "Suits graduates under 31 who want two years of real UK work experience, studios included, without employer sponsorship. A bachelor's degree is required before applying.",
- "sources": [
-  {
-   "label": "GOV.UK: eligibility",
-   "url": "https://www.gov.uk/india-young-professionals-scheme-visa/eligibility"
-  },
-  {
-   "label": "GOV.UK: overview",
-   "url": "https://www.gov.uk/india-young-professionals-scheme-visa/overview"
-  },
-  {
-   "label": "GOV.UK: ballot system",
-   "url": "https://www.gov.uk/guidance/india-young-professionals-scheme-visa-ballot-system"
-  }
- ],
- "unconfirmed": [
-  "2027 ballot dates and number of places",
-  "Exact February 2026 ballot dates"
- ],
- "plan": {
-  "start": "Flexible",
-  "open": [
-   "Feb",
-   0
+  "id": "gen-uk-yps",
+  "name": "UK India Young Professionals Scheme",
+  "country": "United Kingdom",
+  "region_label": "Europe",
+  "kind": "Job + visa",
+  "card_line": "Live and work in the UK for up to 2 years, by ballot. 3,000 places in 2026. Needs a bachelor's degree.",
+  "level": "2-year work visa",
+  "funding": "Paid",
+  "funding_note": "You pay the visa fee and health surcharge and show savings; after that you earn from your UK job.",
+  "stipend": "Your own wages; no allowance",
+  "covers": [
+    {
+      "item": "Work",
+      "detail": "Most jobs; self-employment allowed with limits (rented premises, equipment up to £5,000, no employees)"
+    },
+    {
+      "item": "Stay",
+      "detail": "Up to 24 months, not extendable"
+    },
+    {
+      "item": "Costs",
+      "detail": "Application fee £340, healthcare surcharge £1,552, savings of £2,530 held for 28 days"
+    }
   ],
-  "close": [
-   "Feb",
-   0
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Bachelor's degree level or above (RQF 6-8 or equivalent)"
+    },
+    {
+      "item": "Experience",
+      "detail": "Not required"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated on the eligibility page"
+    },
+    {
+      "item": "Age",
+      "detail": "18 to 30"
+    },
+    {
+      "item": "Other",
+      "detail": "Indian national, no children under 18 living with you or financially dependent, selected in the ballot, not been in the UK on this scheme or the Youth Mobility Scheme before"
+    }
   ],
-  "rolling": false
- }
+  "academic_min": "Bachelor's degree",
+  "above_70": false,
+  "cycle": {
+    "intake": "Ballots in February and July",
+    "opens": "2026 ballots: February and 21 Jul 2026",
+    "deadline": "July 2026 ballot closed 23 Jul 2026, 9am",
+    "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+    "Check eligibility, then enter the ballot during its short window on GOV.UK",
+    "Results arrive by email within 2 weeks",
+    "If selected, apply for the visa and pay the fee and health surcharge",
+    "Show £2,530 savings held for 28 days"
+  ],
+  "programs": [
+    {
+      "institute": "UK Home Office",
+      "city": "Anywhere in the UK",
+      "course": "India Young Professionals Scheme visa",
+      "duration": "Up to 24 months",
+      "language": "English",
+      "tuition": "Fee £340 + surcharge £1,552",
+      "entry": "Ballot, bachelor's degree, age 18-30, £2,530 savings",
+      "link": "https://www.gov.uk/india-young-professionals-scheme-visa/eligibility",
+      "note": "No further ballots in 2026; 2027 dates not yet published",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits graduates under 31 who want two years of real UK work experience, studios included, without employer sponsorship. A bachelor's degree is required before applying.",
+  "sources": [
+    {
+      "label": "GOV.UK: eligibility",
+      "url": "https://www.gov.uk/india-young-professionals-scheme-visa/eligibility"
+    },
+    {
+      "label": "GOV.UK: overview",
+      "url": "https://www.gov.uk/india-young-professionals-scheme-visa/overview"
+    },
+    {
+      "label": "GOV.UK: ballot system",
+      "url": "https://www.gov.uk/guidance/india-young-professionals-scheme-visa-ballot-system"
+    }
+  ],
+  "unconfirmed": [
+    "2027 ballot dates and number of places",
+    "Exact February 2026 ballot dates"
+  ],
+  "plan": {
+    "start": "Flexible",
+    "open": [
+      "Feb",
+      0
+    ],
+    "close": [
+      "Feb",
+      0
+    ],
+    "rolling": false
+  }
 }

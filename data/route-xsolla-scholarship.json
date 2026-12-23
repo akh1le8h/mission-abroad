@@ -1,120 +1,120 @@
 {
- "id": "route-xsolla-scholarship",
- "tracks": [
-  "games"
- ],
- "name": "Xsolla Scholarship (GDC and gamescom)",
- "country": "United States / Germany",
- "region_label": "Worldwide",
- "kind": "Travel grant",
- "card_line": "A GDC or gamescom pass plus four hotel nights for developers with a game in development. Flights not included.",
- "level": "Event trip",
- "funding": "Mostly funded",
- "funding_note": "Pass and four hotel nights covered; airfare and meals are not.",
- "stipend": "No cash; pass and 4 hotel nights",
- "covers": [
-  {
-   "item": "Pass",
-   "detail": "GDC Festival Pass (or gamescom 3-day Business Pass)"
-  },
-  {
-   "item": "Hotel",
-   "detail": "Four nights"
-  },
-  {
-   "item": "Flights",
-   "detail": "Not covered"
-  }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "None"
-  },
-  {
-   "item": "Experience",
-   "detail": "An active game in development; one person per studio"
-  },
-  {
-   "item": "Language",
-   "detail": "Not stated"
-  },
-  {
-   "item": "Age",
-   "detail": "18+ (gamescom edition)"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Your game in development"
-  }
- ],
- "academic_min": "No degree needed",
- "above_70": false,
- "cycle": {
-  "intake": "GDC, Mar 2027",
-  "opens": "16 Oct 2026",
-  "deadline": "30 Nov 2026",
-  "status": "Closed for this cycle"
- },
- "how_to_apply": [
-  "Apply on Xsolla's events page when the next round opens (GDC round opened Oct 2026)",
-  "gamescom round: 1–15 Jul 2026, 20 places",
-  "Have an unreleased game in development"
- ],
- "programs": [
-  {
-   "institute": "GDC Festival of Gaming",
-   "city": "San Francisco",
-   "course": "Xsolla GDC Scholarship (75 places for 2027)",
-   "duration": "4 nights",
-   "language": "English",
-   "tuition": "Free",
-   "entry": "Game in development",
-   "link": "https://www.gamespress.com/XSOLLA-SCHOLARSHIP-PROGRAM-AT-GDC-2027-OPENS-APPLICATIONS-FOR-75-DEVEL",
-   "note": "Recipients announced Jan 2027",
-   "photo_file": null
-  },
-  {
-   "institute": "gamescom",
-   "city": "Cologne",
-   "course": "Xsolla Developer Scholarship (20 places)",
-   "duration": "4 nights",
-   "language": "English",
-   "tuition": "Free",
-   "entry": "Unreleased game",
-   "link": "https://xsolla.com/blog/apply-for-the-xsolla-developer-scholarship-cologne-2026",
-   "note": "Applications 1–15 Jul 2026",
-   "photo_file": null
-  }
- ],
- "fit": "Suits solo developers anywhere in the world with a game in progress. Flights to San Francisco or Cologne are self-paid, so it is mostly rather than fully funded.",
- "sources": [
-  {
-   "label": "Xsolla GDC 2027 press release",
-   "url": "https://www.gamespress.com/XSOLLA-SCHOLARSHIP-PROGRAM-AT-GDC-2027-OPENS-APPLICATIONS-FOR-75-DEVEL"
-  },
-  {
-   "label": "Xsolla GDC 2026 terms (no airfare)",
-   "url": "https://events.xsolla.com/GDCscholarship2026"
-  },
-  {
-   "label": "Xsolla gamescom 2026 scholarship",
-   "url": "https://xsolla.com/blog/apply-for-the-xsolla-developer-scholarship-cologne-2026"
-  }
- ],
- "unconfirmed": [
-  "gamescom 2027 round dates"
- ],
- "plan": {
-  "start": "Mar",
-  "open": [
-   "Oct",
-   -1
+  "id": "route-xsolla-scholarship",
+  "tracks": [
+    "games"
   ],
-  "close": [
-   "Nov",
-   -1
+  "name": "Xsolla Scholarship (GDC and gamescom)",
+  "country": "United States / Germany",
+  "region_label": "Worldwide",
+  "kind": "Travel grant",
+  "card_line": "A GDC or gamescom pass plus four hotel nights for developers with a game in development. Flights not included.",
+  "level": "Event trip",
+  "funding": "Mostly funded",
+  "funding_note": "Pass and four hotel nights covered; airfare and meals are not.",
+  "stipend": "No cash; pass and 4 hotel nights",
+  "covers": [
+    {
+      "item": "Pass",
+      "detail": "GDC Festival Pass (or gamescom 3-day Business Pass)"
+    },
+    {
+      "item": "Hotel",
+      "detail": "Four nights"
+    },
+    {
+      "item": "Flights",
+      "detail": "Not covered"
+    }
   ],
-  "rolling": false
- }
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "None"
+    },
+    {
+      "item": "Experience",
+      "detail": "An active game in development; one person per studio"
+    },
+    {
+      "item": "Language",
+      "detail": "Not stated"
+    },
+    {
+      "item": "Age",
+      "detail": "18+ (gamescom edition)"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Your game in development"
+    }
+  ],
+  "academic_min": "No degree needed",
+  "above_70": false,
+  "cycle": {
+    "intake": "GDC, Mar 2027",
+    "opens": "16 Oct 2026",
+    "deadline": "30 Nov 2026",
+    "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+    "Apply on Xsolla's events page when the next round opens (GDC round opened Oct 2026)",
+    "gamescom round: 1–15 Jul 2026, 20 places",
+    "Have an unreleased game in development"
+  ],
+  "programs": [
+    {
+      "institute": "GDC Festival of Gaming",
+      "city": "San Francisco",
+      "course": "Xsolla GDC Scholarship (75 places for 2027)",
+      "duration": "4 nights",
+      "language": "English",
+      "tuition": "Free",
+      "entry": "Game in development",
+      "link": "https://www.gamespress.com/XSOLLA-SCHOLARSHIP-PROGRAM-AT-GDC-2027-OPENS-APPLICATIONS-FOR-75-DEVEL",
+      "note": "Recipients announced Jan 2027",
+      "photo_file": null
+    },
+    {
+      "institute": "gamescom",
+      "city": "Cologne",
+      "course": "Xsolla Developer Scholarship (20 places)",
+      "duration": "4 nights",
+      "language": "English",
+      "tuition": "Free",
+      "entry": "Unreleased game",
+      "link": "https://xsolla.com/blog/apply-for-the-xsolla-developer-scholarship-cologne-2026",
+      "note": "Applications 1–15 Jul 2026",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits solo developers anywhere in the world with a game in progress. Flights to San Francisco or Cologne are self-paid, so it is mostly rather than fully funded.",
+  "sources": [
+    {
+      "label": "Xsolla GDC 2027 press release",
+      "url": "https://www.gamespress.com/XSOLLA-SCHOLARSHIP-PROGRAM-AT-GDC-2027-OPENS-APPLICATIONS-FOR-75-DEVEL"
+    },
+    {
+      "label": "Xsolla GDC 2026 terms (no airfare)",
+      "url": "https://events.xsolla.com/GDCscholarship2026"
+    },
+    {
+      "label": "Xsolla gamescom 2026 scholarship",
+      "url": "https://xsolla.com/blog/apply-for-the-xsolla-developer-scholarship-cologne-2026"
+    }
+  ],
+  "unconfirmed": [
+    "gamescom 2027 round dates"
+  ],
+  "plan": {
+    "start": "Mar",
+    "open": [
+      "Oct",
+      -1
+    ],
+    "close": [
+      "Nov",
+      -1
+    ],
+    "rolling": false
+  }
 }

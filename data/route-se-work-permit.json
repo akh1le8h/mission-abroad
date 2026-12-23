@@ -1,97 +1,97 @@
 {
- "id": "route-se-work-permit",
- "tracks": [
-  "games",
-  "animation"
- ],
- "name": "Sweden work permit",
- "country": "Sweden",
- "region_label": "Europe",
- "kind": "Job + visa",
- "card_line": "Any job offer paying SEK 34,470+/month; the Migration Agency lists no degree requirement.",
- "level": "Full-time job",
- "funding": "Paid",
- "funding_note": "Employer pays salary; some studios help with the permit and relocation.",
- "stipend": "At least SEK 34,470/month (90% of the median, from 16 Jun 2026)",
- "covers": [
-  {
-   "item": "Salary",
-   "detail": "At least SEK 34,470 a month"
+  "id": "route-se-work-permit",
+  "tracks": [
+    "games",
+    "animation"
+  ],
+  "name": "Sweden work permit",
+  "country": "Sweden",
+  "region_label": "Europe",
+  "kind": "Job + visa",
+  "card_line": "Any job offer paying SEK 34,470+/month; the Migration Agency lists no degree requirement.",
+  "level": "Full-time job",
+  "funding": "Paid",
+  "funding_note": "Employer pays salary; some studios help with the permit and relocation.",
+  "stipend": "At least SEK 34,470/month (90% of the median, from 16 Jun 2026)",
+  "covers": [
+    {
+      "item": "Salary",
+      "detail": "At least SEK 34,470 a month"
+    },
+    {
+      "item": "Relocation",
+      "detail": "Massive: work permit application help, relocation advice, tax help, Swedish classes"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Not mentioned in the rules"
+    },
+    {
+      "item": "Experience",
+      "detail": "None set by the permit"
+    },
+    {
+      "item": "Language",
+      "detail": "Not set by the permit"
+    },
+    {
+      "item": "Age",
+      "detail": "None stated"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Studios hire on portfolio/showreel"
+    }
+  ],
+  "academic_min": "No degree needed",
+  "above_70": false,
+  "cycle": {
+    "intake": "Year-round",
+    "opens": "Year-round",
+    "deadline": "None (apply to jobs)",
+    "status": "Year-round"
   },
-  {
-   "item": "Relocation",
-   "detail": "Massive: work permit application help, relocation advice, tax help, Swedish classes"
+  "how_to_apply": [
+    "Get a job offer that meets the salary bar",
+    "Employer starts the application; you complete it online",
+    "Employees of young tech start-ups (under 5 years, under 100 staff) only need 75% of the median"
+  ],
+  "programs": [
+    {
+      "institute": "Massive Entertainment (Ubisoft)",
+      "city": "Malmö",
+      "course": "Game dev roles",
+      "duration": "Permanent",
+      "language": "English",
+      "tuition": "Paid job",
+      "entry": "Portfolio",
+      "link": "https://massive.se/career/living-in-sweden",
+      "note": "Helps with the work permit application, relocation, tax and Swedish classes",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits developers and animators with a few years of experience; the route is simple and degree-free. The salary bar rose in June 2026, which shuts out low-paid junior roles.",
+  "sources": [
+    {
+      "label": "Migrationsverket: New work permit rules",
+      "url": "https://www.migrationsverket.se/en/news/2026-06-01-new-rules-for-work-permits-now-apply.html"
+    },
+    {
+      "label": "Migrationsverket: Salary requirement",
+      "url": "https://migrationsverket.se/en/word-explanations/salary-requirements-for-a-work-permit.html"
+    },
+    {
+      "label": "Massive: Living in Sweden",
+      "url": "https://massive.se/career/living-in-sweden"
+    }
+  ],
+  "unconfirmed": [],
+  "plan": {
+    "start": "Sep",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Not mentioned in the rules"
-  },
-  {
-   "item": "Experience",
-   "detail": "None set by the permit"
-  },
-  {
-   "item": "Language",
-   "detail": "Not set by the permit"
-  },
-  {
-   "item": "Age",
-   "detail": "None stated"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Studios hire on portfolio/showreel"
-  }
- ],
- "academic_min": "No degree needed",
- "above_70": false,
- "cycle": {
-  "intake": "Year-round",
-  "opens": "Year-round",
-  "deadline": "None (apply to jobs)",
-  "status": "Year-round"
- },
- "how_to_apply": [
-  "Get a job offer that meets the salary bar",
-  "Employer starts the application; you complete it online",
-  "Employees of young tech start-ups (under 5 years, under 100 staff) only need 75% of the median"
- ],
- "programs": [
-  {
-   "institute": "Massive Entertainment (Ubisoft)",
-   "city": "Malmö",
-   "course": "Game dev roles",
-   "duration": "Permanent",
-   "language": "English",
-   "tuition": "Paid job",
-   "entry": "Portfolio",
-   "link": "https://massive.se/career/living-in-sweden",
-   "note": "Helps with the work permit application, relocation, tax and Swedish classes",
-   "photo_file": null
-  }
- ],
- "fit": "Suits developers and animators with a few years of experience; the route is simple and degree-free. The salary bar rose in June 2026, which shuts out low-paid junior roles.",
- "sources": [
-  {
-   "label": "Migrationsverket: New work permit rules",
-   "url": "https://www.migrationsverket.se/en/news/2026-06-01-new-rules-for-work-permits-now-apply.html"
-  },
-  {
-   "label": "Migrationsverket: Salary requirement",
-   "url": "https://migrationsverket.se/en/word-explanations/salary-requirements-for-a-work-permit.html"
-  },
-  {
-   "label": "Massive: Living in Sweden",
-   "url": "https://massive.se/career/living-in-sweden"
-  }
- ],
- "unconfirmed": [],
- "plan": {
-  "start": "Sep",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }

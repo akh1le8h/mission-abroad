@@ -103,7 +103,7 @@
     if (!ph || !safeUrl(ph.src)) return `<figure class="ph noimg ${cls}" style="${bg}"><span>${esc(initials(p ? p.institute : s.short))}</span>${ov}</figure>`;
     return `<figure class="ph ${cls}" style="${bg}"><span>${esc(initials(p.institute))}</span>
       <img src="${safeUrl(ph.src)}" alt="${esc(p.institute)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()">
-      ${ov}${cls === "cover" ? "" : `<a class="credit" href="${safeUrl(ph.page)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>`}</figure>`;
+      ${ov}${cls !== "banner" && cls !== "campus" ? "" : `<a class="credit" href="${safeUrl(ph.page)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>`}</figure>`;
   };
   const fundCls = (f) => (/fully|paid/i.test(f) ? "full" : /mostly/i.test(f) ? "mostly" : "partly");
 

@@ -1,103 +1,103 @@
 {
- "id": "route-nl-highly-skilled-migrant",
- "tracks": [
-  "games",
-  "animation"
- ],
- "name": "Netherlands Highly Skilled Migrant permit",
- "country": "Netherlands",
- "region_label": "Europe",
- "kind": "Job + visa",
- "card_line": "A recognised Dutch sponsor hires you at €4,357+/month (under 30); the IND lists no degree requirement.",
- "level": "Full-time job",
- "funding": "Paid",
- "funding_note": "Employer pays salary and files the permit. Some studios add relocation, housing and help with the 30% tax ruling.",
- "stipend": "€4,357 gross/month if under 30; €5,942 if 30+ (2026, excluding holiday allowance)",
- "covers": [
-  {
-   "item": "Salary",
-   "detail": "At least the IND income requirement and in line with the market rate"
+  "id": "route-nl-highly-skilled-migrant",
+  "tracks": [
+    "games",
+    "animation"
+  ],
+  "name": "Netherlands Highly Skilled Migrant permit",
+  "country": "Netherlands",
+  "region_label": "Europe",
+  "kind": "Job + visa",
+  "card_line": "A recognised Dutch sponsor hires you at €4,357+/month (under 30); the IND lists no degree requirement.",
+  "level": "Full-time job",
+  "funding": "Paid",
+  "funding_note": "Employer pays salary and files the permit. Some studios add relocation, housing and help with the 30% tax ruling.",
+  "stipend": "€4,357 gross/month if under 30; €5,942 if 30+ (2026, excluding holiday allowance)",
+  "covers": [
+    {
+      "item": "Salary",
+      "detail": "At least the IND income requirement and in line with the market rate"
+    },
+    {
+      "item": "Permit",
+      "detail": "Employer, who must be an IND recognised sponsor, applies for you"
+    },
+    {
+      "item": "Relocation",
+      "detail": "Depends on the studio (Guerrilla offers a paid apartment and allowance)"
+    }
+  ],
+  "eligibility": [
+    {
+      "item": "Degree",
+      "detail": "Not listed as a requirement on the IND page"
+    },
+    {
+      "item": "Experience",
+      "detail": "None set by the permit; studios decide"
+    },
+    {
+      "item": "Language",
+      "detail": "Not set by the permit"
+    },
+    {
+      "item": "Age",
+      "detail": "Lower salary bar under 30"
+    },
+    {
+      "item": "Portfolio",
+      "detail": "Studios hire on portfolio/showreel"
+    }
+  ],
+  "academic_min": "No degree needed",
+  "above_70": false,
+  "cycle": {
+    "intake": "Year-round",
+    "opens": "Year-round",
+    "deadline": "None (apply to jobs)",
+    "status": "Year-round"
   },
-  {
-   "item": "Permit",
-   "detail": "Employer, who must be an IND recognised sponsor, applies for you"
-  },
-  {
-   "item": "Relocation",
-   "detail": "Depends on the studio (Guerrilla offers a paid apartment and allowance)"
+  "how_to_apply": [
+    "Apply to Dutch studios that are IND recognised sponsors",
+    "Salary must meet €4,357/month (under 30) and the market rate for the job",
+    "The employer submits the permit application"
+  ],
+  "programs": [
+    {
+      "institute": "Guerrilla Games",
+      "city": "Amsterdam",
+      "course": "Game dev roles",
+      "duration": "Permanent",
+      "language": "English",
+      "tuition": "Paid job",
+      "entry": "Portfolio",
+      "link": "https://guerrilla-games.com/join/relocation",
+      "note": "Relocation consultant handles visa/permits; 2 months' paid apartment; relocation allowance; help applying for the 30% tax ruling",
+      "photo_file": null
+    }
+  ],
+  "fit": "Suits experienced developers and artists with shipped work: no degree is needed, just a sponsor and a salary bar. Guerrilla's relocation support is among the best stated anywhere, but its open roles skew senior.",
+  "sources": [
+    {
+      "label": "IND: Highly skilled migrant",
+      "url": "https://ind.nl/en/work/pages/highly-skilled-migrant.aspx"
+    },
+    {
+      "label": "IND: Income requirements",
+      "url": "https://ind.nl/en/Pages/required-amounts-income-requirement.aspx"
+    },
+    {
+      "label": "Guerrilla: Relocation",
+      "url": "https://guerrilla-games.com/join/relocation"
+    }
+  ],
+  "unconfirmed": [
+    "Whether Guerrilla hires juniors from abroad"
+  ],
+  "plan": {
+    "start": "Sep",
+    "open": null,
+    "close": null,
+    "rolling": true
   }
- ],
- "eligibility": [
-  {
-   "item": "Degree",
-   "detail": "Not listed as a requirement on the IND page"
-  },
-  {
-   "item": "Experience",
-   "detail": "None set by the permit; studios decide"
-  },
-  {
-   "item": "Language",
-   "detail": "Not set by the permit"
-  },
-  {
-   "item": "Age",
-   "detail": "Lower salary bar under 30"
-  },
-  {
-   "item": "Portfolio",
-   "detail": "Studios hire on portfolio/showreel"
-  }
- ],
- "academic_min": "No degree needed",
- "above_70": false,
- "cycle": {
-  "intake": "Year-round",
-  "opens": "Year-round",
-  "deadline": "None (apply to jobs)",
-  "status": "Year-round"
- },
- "how_to_apply": [
-  "Apply to Dutch studios that are IND recognised sponsors",
-  "Salary must meet €4,357/month (under 30) and the market rate for the job",
-  "The employer submits the permit application"
- ],
- "programs": [
-  {
-   "institute": "Guerrilla Games",
-   "city": "Amsterdam",
-   "course": "Game dev roles",
-   "duration": "Permanent",
-   "language": "English",
-   "tuition": "Paid job",
-   "entry": "Portfolio",
-   "link": "https://guerrilla-games.com/join/relocation",
-   "note": "Relocation consultant handles visa/permits; 2 months' paid apartment; relocation allowance; help applying for the 30% tax ruling",
-   "photo_file": null
-  }
- ],
- "fit": "Suits experienced developers and artists with shipped work: no degree is needed, just a sponsor and a salary bar. Guerrilla's relocation support is among the best stated anywhere, but its open roles skew senior.",
- "sources": [
-  {
-   "label": "IND: Highly skilled migrant",
-   "url": "https://ind.nl/en/work/pages/highly-skilled-migrant.aspx"
-  },
-  {
-   "label": "IND: Income requirements",
-   "url": "https://ind.nl/en/Pages/required-amounts-income-requirement.aspx"
-  },
-  {
-   "label": "Guerrilla: Relocation",
-   "url": "https://guerrilla-games.com/join/relocation"
-  }
- ],
- "unconfirmed": [
-  "Whether Guerrilla hires juniors from abroad"
- ],
- "plan": {
-  "start": "Sep",
-  "open": null,
-  "close": null,
-  "rolling": true
- }
 }
