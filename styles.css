@@ -240,3 +240,59 @@ h3 { font-size: 1.02rem; font-weight: 650; }
 .dl.approx-tile .days { font-size: 1.6rem; color: var(--ink-2); }
 .card.missed { opacity: .6; }
 .card.missed:hover { opacity: 1; }
+
+/* ---------- Aesthetic pass ---------- */
+:root { --display: "Bricolage Grotesque", var(--font); }
+h1, h2, .card h3, .dl .days, .stats dd, .kpi .v.big { font-family: var(--display); }
+
+.hero { position: relative; padding: 56px 0 8px; isolation: isolate; }
+.hero::before {
+  content: ""; position: absolute; inset: 0 -40px -24px; z-index: -1;
+  background-image: radial-gradient(var(--line-2) 1px, transparent 1.2px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 90% at 30% 20%, #000 20%, transparent 75%);
+          mask-image: radial-gradient(ellipse 70% 90% at 30% 20%, #000 20%, transparent 75%);
+  opacity: .7;
+}
+.hero-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.hero h1 { font-size: clamp(2.6rem, 6.4vw, 4.8rem); letter-spacing: -.04em; line-height: .98; font-weight: 800; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 36px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.stats div { padding: 16px 0 0; }
+.stats div + div { padding-left: 20px; border-left: 1px solid var(--line); }
+.stats dt { font-size: .76rem; font-weight: 650; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; }
+.stats dd { margin: 4px 0 0; font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 800; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+@media (max-width: 620px) {
+  .stats { grid-template-columns: 1fr 1fr; row-gap: 16px; }
+  .stats div:nth-child(3) { padding-left: 0; border-left: 0; }
+}
+
+/* flag strip */
+.strip { display: flex; height: 4px; }
+.strip i { flex: 1; box-shadow: inset 0 0 0 1px rgba(17, 19, 24, .06); }
+.card { overflow: hidden; padding: 24px 22px 20px; }
+.card > .strip { position: absolute; top: 0; left: 0; right: 0; transition: height .15s ease; }
+.card:hover > .strip { height: 6px; }
+.card:hover { border-color: var(--line-2); }
+.card h3 { font-size: 1.4rem; font-weight: 700; letter-spacing: -.025em; }
+.card.missed > .strip { filter: grayscale(1); opacity: .5; }
+
+.deadlines { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 1fr); grid-template-columns: none; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 10px; margin: 32px -2px 0; scrollbar-width: thin; }
+.dl { position: relative; overflow: hidden; scroll-snap-align: start; padding-left: 22px; }
+.dl > .strip { position: absolute; left: 0; top: 0; bottom: 0; width: 4px; height: auto; flex-direction: column; }
+.dl .days { letter-spacing: -.03em; }
+
+.group { margin-top: 48px; }
+.group > h2 { font-size: 1.6rem; letter-spacing: -.03em; font-weight: 800; }
+.group > h2 .n { font-family: var(--font); font-size: .82rem; font-weight: 650; color: var(--ink-2); background: var(--muted-soft); padding: 2px 9px; border-radius: 999px; letter-spacing: 0; align-self: center; }
+
+.d-head > .strip { width: 64px; height: 6px; border-radius: 3px; overflow: hidden; margin-bottom: 6px; }
+.d-head h1 { font-size: clamp(2.1rem, 4.8vw, 3.4rem); letter-spacing: -.035em; line-height: 1.02; max-width: 22ch; }
+.kpi .v.big { font-size: 1.9rem; letter-spacing: -.03em; }
+.prog { transition: border-color .15s ease, transform .15s ease; }
+.prog:hover { border-color: var(--line-2); transform: translateY(-1px); }
+.prog h3 { font-size: 1.1rem; }
+
+@media (prefers-color-scheme: dark) {
+  .strip i { box-shadow: none; }
+  .hero::before { opacity: .5; }
+}

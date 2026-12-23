@@ -48,6 +48,26 @@ PLANS = {
     "extra-commonwealth-masters": dict(start="Sep", open=None, close=("Oct", -1), known={2027: (None, "2026-10-20")}),
 }
 
+
+# Flag colours for the strip on each card.
+EU = ["#003399", "#FFCC00"]
+UK = ["#012169", "#FFFFFF", "#C8102E"]
+JP = ["#FFFFFF", "#BC002D"]
+COLORS = {
+    "erasmus-replay": EU, "extra-reanima": EU, "extra-digicrea": EU,
+    "stipendium-hungaricum": ["#CE2939", "#FFFFFF", "#477050"],
+    "chevening": UK, "extra-commonwealth-masters": UK,
+    "italy-dsu": ["#009246", "#FFFFFF", "#CE2B37"],
+    "daad-design": ["#000000", "#DD0000", "#FFCE00"],
+    "goi-ies": ["#169B62", "#FFFFFF", "#FF883E"],
+    "charpak": ["#0055A4", "#FFFFFF", "#EF4135"],
+    "moe-taiwan": ["#FE0000", "#000095"],
+    "inlaks": ["#FF9933", "#FFFFFF", "#138808"],
+    "mext": JP, "extra-mext-stc": JP,
+    "extra-csc-china": ["#EE1C25", "#FFDE00"],
+    "extra-brunei-bdgs": ["#F7E017", "#FFFFFF", "#000000"],
+}
+
 # Corrections made after review.
 PATCH = {
     "italy-dsu": {"cycle": {"status": "Unconfirmed"}},
@@ -66,6 +86,7 @@ def load(stem, short, iso, group):
     pl = dict(PLANS[stem])
     pl["known"] = {str(k): v for k, v in pl.get("known", {}).items()}
     d["plan"] = pl
+    d["colors"] = COLORS[stem]
     return d
 
 items = [load(s, n, i, "pick") for s, n, i in PICKS] + [load(s, n, i, "extra") for s, n, i in EXTRAS]

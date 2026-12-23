@@ -70,6 +70,8 @@
     }
     return { cls: "soon", text: "Opens " + w.open.label, rank: 2 };
   };
+  const strip = (s) => `<span class="strip" aria-hidden="true">${(s.colors || []).filter((c) => /^#[0-9a-f]{6}$/i.test(c))
+    .map((c) => `<i style="background:${c}"></i>`).join("")}</span>`;
   const fundCls = (f) => (/fully/i.test(f) ? "full" : /mostly/i.test(f) ? "mostly" : "partly");
 
   const pctFlag = (s) =>
@@ -109,6 +111,7 @@
     const t = track[s.id];
     const tLabel = t ? (TRACK.find((x) => x[0] === t) || [])[1] : "";
     return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(s.id)}" style="animation-delay:${i * 70}ms">
+      ${strip(s)}
       <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
       <h3>${esc(s.short)}</h3>
       <p>${esc(s.card_line)}</p>
@@ -135,18 +138,26 @@
     const grid = (list) => list.length ? `<div class="grid">${list.map((s) => card(s, n++)).join("")}</div>` : `<p class="empty">—</p>`;
 
     app.innerHTML = `<div class="wrap">
-      <div class="home-head"><h1>Game design, abroad, funded.</h1>${yearPicker()}</div>
+      <section class="hero">
+        <div class="hero-top"><h1>Game design,<br>abroad, funded.</h1>${yearPicker()}</div>
+        <dl class="stats">
+          <div><dt>Scholarships</dt><dd>${DATA.length}</dd></div>
+          <div><dt>Fully funded</dt><dd>${DATA.filter((s) => /fully/i.test(s.funding)).length}</dd></div>
+          <div><dt>Open now</dt><dd>${DATA.filter((s) => statusOf(s).cls === "open").length}</dd></div>
+          <div><dt>Programs</dt><dd>${DATA.reduce((n, s) => n + (s.programs || []).length, 0)}</dd></div>
+        </dl>
+      </section>
       ${upcoming.length ? `<div class="deadlines">${upcoming.map((s) => {
         const c = windowFor(s, year).close;
         if (c.exact) {
           const l = daysLeft(c.iso);
-          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(s.id)}"><div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
+          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(s.id)}">${strip(s)}<div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
         }
-        return `<a class="dl approx-tile" href="#/${esc(s.id)}"><div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
+        return `<a class="dl approx-tile" href="#/${esc(s.id)}">${strip(s)}<div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
       }).join("")}</div>` : ""}
       <div class="filters" role="group" aria-label="Filter">${FILTERS.map(([k, label, fn]) =>
         `<button class="chip" data-f="${k}" aria-pressed="${filter === k}">${label}<span class="n">${DATA.filter(fn).length}</span></button>`).join("")}</div>
-      <section class="group"><h2>Your ten <span class="n">${picks.length}</span></h2>${grid(picks)}</section>
+      <section class="group"><h2>Focused <span class="n">${picks.length}</span></h2>${grid(picks)}</section>
       <section class="group"><h2>Also worth a look <span class="n">${extras.length}</span></h2>${grid(extras)}</section>
       <footer class="foot">Checked ${CHECKED}</footer>
     </div>`;
@@ -199,6 +210,7 @@
     app.innerHTML = `<div class="wrap">
       <div class="d-top"><a class="back" href="#/">${icon.back}All scholarships</a>${yearPicker()}</div>
       <header class="d-head">
+        ${strip(s)}
         <span class="region">${esc(s.region_label || s.country)} · ${esc(s.level)}</span>
         <h1>${esc(s.name)}</h1>
         <p class="lead">${esc(s.card_line)}</p>
