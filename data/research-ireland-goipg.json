@@ -1,0 +1,108 @@
+{
+ "id": "research-ireland-goipg",
+ "name": "Government of Ireland Postgraduate Scholarship (Research Ireland)",
+ "country": "Ireland",
+ "region_label": "Ireland",
+ "card_line": "€22,000 a year plus fees up to €5,750 for a research Master's or PhD at any Irish university.",
+ "level": "Research Master's or PhD",
+ "funding": "Mostly funded",
+ "funding_note": "€22,000 a year, up to €5,750 a year towards fees (non-EU fees included) and up to €3,250 for research costs, up to €31,000 a year in all. Non-EU fees above €5,750 are not covered unless the university waives them.",
+ "stipend": "€22,000 a year",
+ "covers": [
+  {
+   "item": "Stipend",
+   "detail": "€22,000 a year."
+  },
+  {
+   "item": "Tuition",
+   "detail": "Up to €5,750 a year towards fees, including non-EU fees."
+  },
+  {
+   "item": "Research costs",
+   "detail": "Up to €3,250 a year."
+  },
+  {
+   "item": "Travel",
+   "detail": "Not covered."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "First or upper second class honours bachelor's (or equivalent), or a Master's. A postgraduate diploma alone does not count."
+  },
+  {
+   "item": "Level",
+   "detail": "Structured research Master's or PhD at an eligible Irish institution; first registration on or after 1 September of the year before the award."
+  },
+  {
+   "item": "Disciplines",
+   "detail": "All disciplines, arts and humanities included."
+  },
+  {
+   "item": "Supervisor",
+   "detail": "Needs a supervisor at the Irish institution and the research office's endorsement."
+  }
+ ],
+ "academic_min": "1.1 or 2.1 honours bachelor's, or a Master's",
+ "above_70": false,
+ "cycle": {
+  "intake": "September 2028",
+  "opens": "Expected September 2027 (2026 call opened by 12 September 2025)",
+  "deadline": "Expected late October 2027 (2026 call: applicants 23 October 2025, supervisors 6 November 2025)",
+  "status": "Opens later"
+ },
+ "how_to_apply": [
+  "Pick an Irish university and a supervisor who works on games, interaction or graphics.",
+  "Pass Research Ireland's eligibility quiz and write the application on its online system.",
+  "Your supervisor sends a supporting form, and the university's research office endorses the application.",
+  "Results come out around the end of April; the award starts on 1 September."
+ ],
+ "programs": [
+  {
+   "institute": "Trinity College Dublin",
+   "city": "Dublin",
+   "course": "PhD or research Master's in Computer Science (graphics, games and interaction research)",
+   "duration": "Up to 4 years (PhD)",
+   "language": "English",
+   "tuition": "Up to €5,750 a year covered",
+   "entry": "2.1 honours or a Master's; supervisor agreement.",
+   "link": "https://research.ie/funding/goipg/",
+   "note": "Any eligible Irish institution works; Trinity, University of Limerick and TU Dublin all run games-related teaching."
+  },
+  {
+   "institute": "University of Limerick",
+   "city": "Limerick",
+   "course": "PhD or research Master's (Computer Science and Information Systems, interaction design)",
+   "duration": "Up to 4 years (PhD)",
+   "language": "English",
+   "tuition": "Up to €5,750 a year covered",
+   "entry": "2.1 honours or a Master's; supervisor agreement.",
+   "link": "https://research.ie/funding/goipg/",
+   "note": "UL runs a BSc in Computer Games Development and an MA/MSc in Interaction and Experience Design."
+  }
+ ],
+ "fit": "Suits graduates who want to research games, play or interactive media in Ireland and can find a supervisor. A 2.1 is roughly 60% or more in Indian marks. The fee cap is the catch for non-EU students, so check whether the university charges the rest.",
+ "sources": [
+  {
+   "label": "Research Ireland GOIPG page",
+   "url": "https://research.ie/funding/goipg/"
+  },
+  {
+   "label": "Research Ireland GOIPG 2026 FAQs",
+   "url": "https://www.researchireland.ie/funding/government-ireland-postgraduate/faqs_2026-government-of-ireland-postgraduate-scholarship"
+  },
+  {
+   "label": "UCC: 2026 calls now open",
+   "url": "https://www.ucc.ie/en/scholarships/news/research-ireland-2026-government-of-ireland-postgraduate-and-postdoctoral-calls-are-now-open.html"
+  },
+  {
+   "label": "UL BSc Computer Games Development",
+   "url": "https://www.ul.ie/study/undergraduate/computer-games-development-bsc/fees-and-funding"
+  }
+ ],
+ "unconfirmed": [
+  "Dates of the 2027 call (for a September 2028 start).",
+  "Whether each university waives non-EU fees above €5,750 for award holders."
+ ]
+}

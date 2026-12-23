@@ -2170,6 +2170,552 @@ window.TRACKS = [
       ],
       "badge": "Fully Funded",
       "flag": "jp"
+     },
+     {
+      "id": "galway-phd",
+      "name": "University of Galway PhD Scholarships (Hardiman)",
+      "country": "Ireland",
+      "region_label": "Galway, Ireland",
+      "card_line": "Four-year funded PhD in Galway: €25,000 (≈₹24.8 lakh) a year, all fees waived, open to every nationality.",
+      "level": "PhD (4 years)",
+      "funding": "Fully funded",
+      "funding_note": "€25,000 (≈₹24.8 lakh) a year for four years, full tuition waived at EU or non-EU level, and up to €5,000 (≈₹4.96 lakh) a year for research costs. The student levy, travel and visa costs are not covered.",
+      "stipend": "€25,000 (≈₹24.8 lakh) a year for 4 years",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "Full fee waiver at EU or non-EU level for four years."
+       },
+       {
+        "item": "Stipend",
+        "detail": "€25,000 (≈₹24.8 lakh) a year."
+       },
+       {
+        "item": "Research costs",
+        "detail": "Up to €5,000 (≈₹4.96 lakh) a year for direct research costs; more may be requested if funds allow."
+       },
+       {
+        "item": "Travel",
+        "detail": "Not covered."
+       },
+       {
+        "item": "Student levy",
+        "detail": "Not covered; paid by the student."
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Academic minimum",
+        "detail": "First or upper second class honours degree (1.1 or 2.1), or a Master's, or an international equivalent."
+       },
+       {
+        "item": "Nationality",
+        "detail": "All nationalities; no age limit."
+       },
+       {
+        "item": "Supervisor",
+        "detail": "Needs the support of an eligible primary supervisor at University of Galway, who submits the application."
+       },
+       {
+        "item": "Language",
+        "detail": "Must meet the university's English requirements before registering."
+       },
+       {
+        "item": "Exclusions",
+        "detail": "Not for current PhD students or PhD holders; full-time only."
+       }
+      ],
+      "academic_min": "1.1 or 2.1 honours, or a Master's (international equivalent)",
+      "above_70": false,
+      "cycle": {
+       "intake": "1 September 2027",
+       "opens": "2 December 2026",
+       "deadline": "Supervisor contact by 8 January 2027; full application by 5 February 2027",
+       "status": "Open"
+      },
+      "how_to_apply": [
+       "Find a University of Galway supervisor whose research fits yours and email them by 8 January 2027.",
+       "Write the full application form and personal details form with your supervisor.",
+       "Ask two academic referees to send their forms to your supervisor by 2 February 2027.",
+       "Your supervisor submits everything through the university's system by 5 February 2027.",
+       "Shortlisted applicants are interviewed 13–21 April 2027; outcomes by 19 May 2027.",
+       "Apply separately for the PhD programme itself."
+      ],
+      "programs": [
+       {
+        "institute": "University of Galway",
+        "city": "Galway",
+        "course": "Structured PhD, any discipline (games research fits the Creativity, Culture and Society or Data and AI themes)",
+        "duration": "4 years full-time",
+        "language": "English",
+        "tuition": "Waived",
+        "entry": "1.1 or 2.1 honours or a Master's; supervisor support; English requirement.",
+        "link": "https://universityofgalway.ie/galwayphd/",
+        "note": "Themes for the 2027 round: Innovation for Health; Creativity, Culture and Society; Sustainable and Resilient Environments; Transformative Data and AI.",
+        "photo": null
+       }
+      ],
+      "fit": "Suits graduates with a clear research idea, such as game AI, play and culture, or interactive media, who want a long, fully paid stay abroad. A 2.1 is roughly 60% or more in Indian marks. The hard part is finding a willing supervisor before 8 January.",
+      "sources": [
+       {
+        "label": "Galway PhD Scholarships",
+        "url": "https://universityofgalway.ie/galwayphd/"
+       }
+      ],
+      "unconfirmed": [
+       "Which Galway supervisors take games-related PhDs for 2027.",
+       "How Galway converts Indian percentages to a 2.1."
+      ],
+      "short": "Galway PhD Scholarships",
+      "deadline_iso": "2027-02-05",
+      "group": "Focused",
+      "plan": {
+       "start": "Sep",
+       "open": [
+        "Dec",
+        -1
+       ],
+       "close": [
+        "Feb",
+        0
+       ],
+       "known": {
+        "2027": [
+         "2026-12-02",
+         "2027-02-05"
+        ]
+       },
+       "rule": "Email a Galway supervisor by early January {Y}."
+      },
+      "colors": [
+       "#169B62",
+       "#FFFFFF",
+       "#FF883E"
+      ],
+      "badge": "Fully Funded",
+      "flag": "ie"
+     },
+     {
+      "id": "research-ireland-goipg",
+      "name": "Government of Ireland Postgraduate Scholarship (Research Ireland)",
+      "country": "Ireland",
+      "region_label": "Ireland",
+      "card_line": "€22,000 (≈₹21.8 lakh) a year plus fees up to €5,750 (≈₹5.7 lakh) for a research Master's or PhD at any Irish university.",
+      "level": "Research Master's or PhD",
+      "funding": "Mostly funded",
+      "funding_note": "€22,000 (≈₹21.8 lakh) a year, up to €5,750 (≈₹5.7 lakh) a year towards fees (non-EU fees included) and up to €3,250 (≈₹3.22 lakh) for research costs, up to €31,000 (≈₹30.7 lakh) a year in all. Non-EU fees above €5,750 (≈₹5.7 lakh) are not covered unless the university waives them.",
+      "stipend": "€22,000 (≈₹21.8 lakh) a year",
+      "covers": [
+       {
+        "item": "Stipend",
+        "detail": "€22,000 (≈₹21.8 lakh) a year."
+       },
+       {
+        "item": "Tuition",
+        "detail": "Up to €5,750 (≈₹5.7 lakh) a year towards fees, including non-EU fees."
+       },
+       {
+        "item": "Research costs",
+        "detail": "Up to €3,250 (≈₹3.22 lakh) a year."
+       },
+       {
+        "item": "Travel",
+        "detail": "Not covered."
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Academic minimum",
+        "detail": "First or upper second class honours bachelor's (or equivalent), or a Master's. A postgraduate diploma alone does not count."
+       },
+       {
+        "item": "Level",
+        "detail": "Structured research Master's or PhD at an eligible Irish institution; first registration on or after 1 September of the year before the award."
+       },
+       {
+        "item": "Disciplines",
+        "detail": "All disciplines, arts and humanities included."
+       },
+       {
+        "item": "Supervisor",
+        "detail": "Needs a supervisor at the Irish institution and the research office's endorsement."
+       }
+      ],
+      "academic_min": "1.1 or 2.1 honours bachelor's, or a Master's",
+      "above_70": false,
+      "cycle": {
+       "intake": "September 2028",
+       "opens": "Expected September 2027 (2026 call opened by 12 September 2025)",
+       "deadline": "Expected late October 2027 (2026 call: applicants 23 October 2025, supervisors 6 November 2025)",
+       "status": "Opens later"
+      },
+      "how_to_apply": [
+       "Pick an Irish university and a supervisor who works on games, interaction or graphics.",
+       "Pass Research Ireland's eligibility quiz and write the application on its online system.",
+       "Your supervisor sends a supporting form, and the university's research office endorses the application.",
+       "Results come out around the end of April; the award starts on 1 September."
+      ],
+      "programs": [
+       {
+        "institute": "Trinity College Dublin",
+        "city": "Dublin",
+        "course": "PhD or research Master's in Computer Science (graphics, games and interaction research)",
+        "duration": "Up to 4 years (PhD)",
+        "language": "English",
+        "tuition": "Up to €5,750 (≈₹5.7 lakh) a year covered",
+        "entry": "2.1 honours or a Master's; supervisor agreement.",
+        "link": "https://research.ie/funding/goipg/",
+        "note": "Any eligible Irish institution works; Trinity, University of Limerick and TU Dublin all run games-related teaching.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Front_Square_of_Trinity_College_Dublin.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Front_Square_of_Trinity_College_Dublin.jpg",
+         "caption": "Front Square, Trinity College Dublin"
+        }
+       },
+       {
+        "institute": "University of Limerick",
+        "city": "Limerick",
+        "course": "PhD or research Master's (Computer Science and Information Systems, interaction design)",
+        "duration": "Up to 4 years (PhD)",
+        "language": "English",
+        "tuition": "Up to €5,750 (≈₹5.7 lakh) a year covered",
+        "entry": "2.1 honours or a Master's; supervisor agreement.",
+        "link": "https://research.ie/funding/goipg/",
+        "note": "UL runs a BSc in Computer Games Development and an MA/MSc in Interaction and Experience Design.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tierney_Building%2C_University_of_Limerick%2C_May_2018.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Tierney_Building%2C_University_of_Limerick%2C_May_2018.jpg",
+         "caption": "Tierney Building, University of Limerick"
+        }
+       }
+      ],
+      "fit": "Suits graduates who want to research games, play or interactive media in Ireland and can find a supervisor. A 2.1 is roughly 60% or more in Indian marks. The fee cap is the catch for non-EU students, so check whether the university charges the rest.",
+      "sources": [
+       {
+        "label": "Research Ireland GOIPG page",
+        "url": "https://research.ie/funding/goipg/"
+       },
+       {
+        "label": "Research Ireland GOIPG 2026 FAQs",
+        "url": "https://www.researchireland.ie/funding/government-ireland-postgraduate/faqs_2026-government-of-ireland-postgraduate-scholarship"
+       },
+       {
+        "label": "UCC: 2026 calls now open",
+        "url": "https://www.ucc.ie/en/scholarships/news/research-ireland-2026-government-of-ireland-postgraduate-and-postdoctoral-calls-are-now-open.html"
+       },
+       {
+        "label": "UL BSc Computer Games Development",
+        "url": "https://www.ul.ie/study/undergraduate/computer-games-development-bsc/fees-and-funding"
+       }
+      ],
+      "unconfirmed": [
+       "Dates of the 2027 call (for a September 2028 start).",
+       "Whether each university waives non-EU fees above €5,750 (≈₹5.7 lakh) for award holders."
+      ],
+      "short": "Government of Ireland Postgraduate",
+      "deadline_iso": null,
+      "group": "Focused",
+      "plan": {
+       "start": "Sep",
+       "open": [
+        "Sep",
+        -1
+       ],
+       "close": [
+        "Oct",
+        -1
+       ],
+       "rule": "Needs a supervisor at an Irish university.",
+       "known": {}
+      },
+      "colors": [
+       "#169B62",
+       "#FFFFFF",
+       "#FF883E"
+      ],
+      "badge": "Partially Funded",
+      "flag": "ie"
+     },
+     {
+      "id": "uppsala-global",
+      "name": "Uppsala University Global Scholarship",
+      "country": "Sweden",
+      "region_label": "Visby, Gotland",
+      "card_line": "Full tuition for Uppsala's two-year MA in Game Design on Gotland; living costs are yours.",
+      "level": "Master's (2 years)",
+      "funding": "Tuition only",
+      "funding_note": "Covers the full tuition fee (SEK 330,000 (≈₹29.1 lakh) for the autumn 2027 intake). Living costs, travel and insurance are not covered. About 2% of applicants receive it.",
+      "stipend": "None (tuition only)",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "Full tuition fee for the Master's (SEK 330,000 (≈₹29.1 lakh) in total for autumn 2027)."
+       },
+       {
+        "item": "Living costs",
+        "detail": "Not covered."
+       },
+       {
+        "item": "Travel",
+        "detail": "Not covered."
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Academic minimum",
+        "detail": "No fixed percentage; a bachelor's degree equal to a Swedish kandidatexamen."
+       },
+       {
+        "item": "Nationality",
+        "detail": "Citizen of a country outside the EU/EEA and Switzerland."
+       },
+       {
+        "item": "Priority",
+        "detail": "The Uppsala programme must be your first choice on University Admissions."
+       },
+       {
+        "item": "Portfolio",
+        "detail": "The MA asks for a one-page statement of purpose and a digital portfolio of 1–5 items."
+       },
+       {
+        "item": "Language",
+        "detail": "English at the level of Swedish upper secondary English 6."
+       }
+      ],
+      "academic_min": "No fixed minimum (bachelor's degree)",
+      "above_70": false,
+      "cycle": {
+       "intake": "Autumn 2027",
+       "opens": "Programme applications from 16 October 2026",
+       "deadline": "Programme by 15 January 2027; scholarship 16 January – 1 February 2027",
+       "status": "Open"
+      },
+      "how_to_apply": [
+       "Apply to the Master's Programme in Game Design (code UU-M5380) on University Admissions by 15 January 2027, ranked first.",
+       "Pay the application fee and upload your documents, statement of purpose and portfolio before the deadline.",
+       "Apply for the Global Scholarship between 16 January and 1 February 2027.",
+       "Admission results come in late March; scholarship results follow."
+      ],
+      "programs": [
+       {
+        "institute": "Uppsala University, Campus Gotland",
+        "city": "Visby",
+        "course": "Master's Programme in Game Design (MA)",
+        "duration": "2 years full-time (120 credits)",
+        "language": "English",
+        "tuition": "SEK 330,000 (≈₹29.1 lakh) total (autumn 2027)",
+        "entry": "Bachelor's degree; English 6; statement of purpose and portfolio. No game or programming experience required.",
+        "link": "https://www.uu.se/en/study/programme/masters-programme-game-design",
+        "note": "On campus in Visby; graduates go into the games industry or a PhD.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Visby_domkyrka_July_2019_07.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Visby_domkyrka_July_2019_07.jpg",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits people with a game portfolio who want a games-specific MA in Europe. There is no grade floor. The catch is living costs on Gotland, and only about 2% of applicants win.",
+      "sources": [
+       {
+        "label": "Uppsala MA in Game Design",
+        "url": "https://www.uu.se/en/study/programme/masters-programme-game-design"
+       },
+       {
+        "label": "Uppsala University Master's scholarships",
+        "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
+       }
+      ],
+      "unconfirmed": [
+       "Exact University Admissions dates for the autumn 2028 intake."
+      ],
+      "short": "Uppsala Global Scholarship",
+      "deadline_iso": "2027-02-01",
+      "group": "Focused",
+      "plan": {
+       "start": "Aug",
+       "open": [
+        "Oct",
+        -1
+       ],
+       "close": [
+        "Feb",
+        0
+       ],
+       "known": {
+        "2027": [
+         "2026-10-16",
+         "2027-02-01"
+        ]
+       },
+       "rule": "Programme application due mid-January {Y}, ranked first."
+      },
+      "colors": [
+       "#006AA7",
+       "#FECC00"
+      ],
+      "badge": "Partially Funded",
+      "flag": "se"
+     },
+     {
+      "id": "iyt-italy",
+      "name": "Invest Your Talent in Italy (IYT)",
+      "country": "Italy",
+      "region_label": "Milan · Genoa",
+      "card_line": "Italian government award: €10,800 (≈₹10.7 lakh) for the year and no university fees on listed Master's courses.",
+      "level": "Master's (2 years; award renewable)",
+      "funding": "Mostly funded",
+      "funding_note": "€10,800 (≈₹10.7 lakh) for the 9-month academic year, paid quarterly, plus exemption from enrolment fees and university contributions. Regional tax, stamp duty, insurance, travel and housing are not covered.",
+      "stipend": "€10,800 (≈₹10.7 lakh) a year (paid quarterly)",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "Exempt from enrolment fees and university contributions."
+       },
+       {
+        "item": "Stipend",
+        "detail": "€10,800 (≈₹10.7 lakh) for the 9-month academic year, paid quarterly into an Italian bank account."
+       },
+       {
+        "item": "Travel",
+        "detail": "Not covered."
+       },
+       {
+        "item": "Housing",
+        "detail": "Not covered."
+       },
+       {
+        "item": "Insurance",
+        "detail": "Not covered; health insurance is paid by the student."
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Nationality",
+        "detail": "Citizens of listed countries who live there; India is listed and has a reserved quota for Architecture and Design courses."
+       },
+       {
+        "item": "Academic minimum",
+        "detail": "No fixed percentage; a degree that qualifies for the chosen course."
+       },
+       {
+        "item": "Age",
+        "detail": "2026 call: born on or after 1 January 2000."
+       },
+       {
+        "item": "Degree status",
+        "detail": "Degree must be complete when applying; final-year students are not eligible."
+       },
+       {
+        "item": "Course",
+        "detail": "Only courses in the IYT list; one course per applicant. No prior study at an Italian university."
+       }
+      ],
+      "academic_min": "No fixed minimum (course entry rules apply)",
+      "above_70": false,
+      "cycle": {
+       "intake": "October 2027",
+       "opens": "Expected April 2027 (2026 call: 20 April 2026)",
+       "deadline": "Expected May 2027 (2026 call closed 11 May 2026)",
+       "status": "Opens later"
+      },
+      "how_to_apply": [
+       "Choose one course from the IYT list (for games, Politecnico di Milano or Genoa below).",
+       "Apply on the IYT portal when the call opens in spring, with your degree certificate and documents.",
+       "Apply to the university course itself as well and meet its entry rules.",
+       "Winners get the stipend quarterly; renewal for the second year needs proof of progress."
+      ],
+      "programs": [
+       {
+        "institute": "Politecnico di Milano",
+        "city": "Milan",
+        "course": "MSc Digital and Interaction Design",
+        "duration": "2 years",
+        "language": "English",
+        "tuition": "Waived under IYT",
+        "entry": "Relevant bachelor's and portfolio; limited places.",
+        "link": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=1",
+        "note": "In the Architecture and Design area, where India has a reserved quota.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Polimi_Leonardo_campus_main_building.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Polimi_Leonardo_campus_main_building.jpg",
+         "caption": "Main building of Politecnico di Milano's Leonardo campus"
+        }
+       },
+       {
+        "institute": "Politecnico di Milano",
+        "city": "Milan",
+        "course": "MSc Computer Science and Engineering",
+        "duration": "2 years",
+        "language": "English",
+        "tuition": "Waived under IYT",
+        "entry": "Computing or engineering bachelor's; limited places.",
+        "link": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=3",
+        "note": "Polimi teaches a Videogame Design and Programming course.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Polimi_Leonardo_campus_main_building.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Polimi_Leonardo_campus_main_building.jpg",
+         "caption": "Main building of Politecnico di Milano's Leonardo campus"
+        }
+       },
+       {
+        "institute": "University of Genoa",
+        "city": "Genoa",
+        "course": "MA Digital Humanities – Interactive Systems and Digital Media",
+        "duration": "2 years",
+        "language": "English",
+        "tuition": "Waived under IYT",
+        "entry": "Bachelor's that meets the course's entry rules.",
+        "link": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=3",
+        "note": "Interactive systems and digital media course with open access.",
+        "photo": null
+       }
+      ],
+      "fit": "Suits recent graduates aiming at interaction design or game programming in Italy. There is no grade floor, and India has its own design quota. The age limit and the rule that your degree must be finished are the things to check first.",
+      "sources": [
+       {
+        "label": "IYT current call",
+        "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call"
+       },
+       {
+        "label": "IYT courses: Architecture and Design",
+        "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=1"
+       },
+       {
+        "label": "IYT courses: Engineering and Advanced Technologies",
+        "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=3"
+       },
+       {
+        "label": "Polimi Videogame Design and Programming (course outline)",
+        "url": "https://www.design-old.polimi.it/wp-content/uploads/LANZI-Videogames-design-and-programming.pdf"
+       }
+      ],
+      "unconfirmed": [
+       "Dates, age limit and course list of the 2027 call.",
+       "Whether the Polimi game course is open to Digital and Interaction Design students."
+      ],
+      "short": "Invest Your Talent in Italy",
+      "deadline_iso": null,
+      "group": "Focused",
+      "plan": {
+       "start": "Oct",
+       "open": [
+        "Apr",
+        0
+       ],
+       "close": [
+        "May",
+        0
+       ],
+       "rule": "2026 call: born on or after 1 Jan 2000; degree finished when applying.",
+       "known": {}
+      },
+      "colors": [
+       "#009246",
+       "#FFFFFF",
+       "#CE2B37"
+      ],
+      "badge": "Partially Funded",
+      "flag": "it"
      }
     ]
    },

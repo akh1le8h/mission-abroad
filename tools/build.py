@@ -15,6 +15,10 @@ PICKS = [
     ("moe-taiwan", "MOE Taiwan", None),
     ("inlaks", "Inlaks Shivdasani", None),
     ("mext", "MEXT Research Student", None),
+    ("galway-phd", "Galway PhD Scholarships", "2027-02-05"),
+    ("research-ireland-goipg", "Government of Ireland Postgraduate", None),
+    ("uppsala-global", "Uppsala Global Scholarship", "2027-02-01"),
+    ("iyt-italy", "Invest Your Talent in Italy", None),
 ]
 EXTRAS = [
     ("extra-reanima", "Erasmus Mundus RE:ANIMA", "2027-01-27"),
@@ -46,6 +50,12 @@ PLANS = {
     "extra-csc-china": dict(start="Sep", open=("Oct", -1), close=("Apr", 0), rule="Each university runs its own round; some close by Dec {Y-1}."),
     "extra-brunei-bdgs": dict(start="Aug", open=("Dec", -1), close=("Feb", 0), rule="Under 25 on 1 Jul {Y} for a bachelor's, under 35 for a Master's."),
     "extra-commonwealth-masters": dict(start="Sep", open=None, close=("Oct", -1), known={2027: (None, "2026-10-20")}),
+    "galway-phd": dict(start="Sep", open=("Dec", -1), close=("Feb", 0), known={2027: ("2026-12-02", "2027-02-05")},
+                       rule="Email a Galway supervisor by early January {Y}."),
+    "research-ireland-goipg": dict(start="Sep", open=("Sep", -1), close=("Oct", -1), rule="Needs a supervisor at an Irish university."),
+    "uppsala-global": dict(start="Aug", open=("Oct", -1), close=("Feb", 0), known={2027: ("2026-10-16", "2027-02-01")},
+                           rule="Programme application due mid-January {Y}, ranked first."),
+    "iyt-italy": dict(start="Oct", open=("Apr", 0), close=("May", 0), rule="2026 call: born on or after 1 Jan 2000; degree finished when applying."),
 }
 
 
@@ -60,6 +70,8 @@ COLORS = {
     "italy-dsu": ["#009246", "#FFFFFF", "#CE2B37"],
     "daad-design": ["#000000", "#DD0000", "#FFCE00"],
     "goi-ies": ["#169B62", "#FFFFFF", "#FF883E"],
+    "galway-phd": ["#169B62", "#FFFFFF", "#FF883E"], "research-ireland-goipg": ["#169B62", "#FFFFFF", "#FF883E"],
+    "uppsala-global": ["#006AA7", "#FECC00"], "iyt-italy": ["#009246", "#FFFFFF", "#CE2B37"],
     "charpak": ["#0055A4", "#FFFFFF", "#EF4135"],
     "moe-taiwan": ["#FE0000", "#000095"],
     "inlaks": ["#FF9933", "#FFFFFF", "#138808"],

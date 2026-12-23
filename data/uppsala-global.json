@@ -1,0 +1,89 @@
+{
+ "id": "uppsala-global",
+ "name": "Uppsala University Global Scholarship",
+ "country": "Sweden",
+ "region_label": "Visby, Gotland",
+ "card_line": "Full tuition for Uppsala's two-year MA in Game Design on Gotland; living costs are yours.",
+ "level": "Master's (2 years)",
+ "funding": "Tuition only",
+ "funding_note": "Covers the full tuition fee (SEK 330,000 for the autumn 2027 intake). Living costs, travel and insurance are not covered. About 2% of applicants receive it.",
+ "stipend": "None (tuition only)",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Full tuition fee for the Master's (SEK 330,000 in total for autumn 2027)."
+  },
+  {
+   "item": "Living costs",
+   "detail": "Not covered."
+  },
+  {
+   "item": "Travel",
+   "detail": "Not covered."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "No fixed percentage; a bachelor's degree equal to a Swedish kandidatexamen."
+  },
+  {
+   "item": "Nationality",
+   "detail": "Citizen of a country outside the EU/EEA and Switzerland."
+  },
+  {
+   "item": "Priority",
+   "detail": "The Uppsala programme must be your first choice on University Admissions."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "The MA asks for a one-page statement of purpose and a digital portfolio of 1–5 items."
+  },
+  {
+   "item": "Language",
+   "detail": "English at the level of Swedish upper secondary English 6."
+  }
+ ],
+ "academic_min": "No fixed minimum (bachelor's degree)",
+ "above_70": false,
+ "cycle": {
+  "intake": "Autumn 2027",
+  "opens": "Programme applications from 16 October 2026",
+  "deadline": "Programme by 15 January 2027; scholarship 16 January – 1 February 2027",
+  "status": "Open"
+ },
+ "how_to_apply": [
+  "Apply to the Master's Programme in Game Design (code UU-M5380) on University Admissions by 15 January 2027, ranked first.",
+  "Pay the application fee and upload your documents, statement of purpose and portfolio before the deadline.",
+  "Apply for the Global Scholarship between 16 January and 1 February 2027.",
+  "Admission results come in late March; scholarship results follow."
+ ],
+ "programs": [
+  {
+   "institute": "Uppsala University, Campus Gotland",
+   "city": "Visby",
+   "course": "Master's Programme in Game Design (MA)",
+   "duration": "2 years full-time (120 credits)",
+   "language": "English",
+   "tuition": "SEK 330,000 total (autumn 2027)",
+   "entry": "Bachelor's degree; English 6; statement of purpose and portfolio. No game or programming experience required.",
+   "link": "https://www.uu.se/en/study/programme/masters-programme-game-design",
+   "note": "On campus in Visby; graduates go into the games industry or a PhD.",
+   "photo_file": "Visby domkyrka July 2019 07.jpg"
+  }
+ ],
+ "fit": "Suits people with a game portfolio who want a games-specific MA in Europe. There is no grade floor. The catch is living costs on Gotland, and only about 2% of applicants win.",
+ "sources": [
+  {
+   "label": "Uppsala MA in Game Design",
+   "url": "https://www.uu.se/en/study/programme/masters-programme-game-design"
+  },
+  {
+   "label": "Uppsala University Master's scholarships",
+   "url": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
+  }
+ ],
+ "unconfirmed": [
+  "Exact University Admissions dates for the autumn 2028 intake."
+ ]
+}

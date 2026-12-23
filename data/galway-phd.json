@@ -1,0 +1,95 @@
+{
+ "id": "galway-phd",
+ "name": "University of Galway PhD Scholarships (Hardiman)",
+ "country": "Ireland",
+ "region_label": "Galway, Ireland",
+ "card_line": "Four-year funded PhD in Galway: €25,000 a year, all fees waived, open to every nationality.",
+ "level": "PhD (4 years)",
+ "funding": "Fully funded",
+ "funding_note": "€25,000 a year for four years, full tuition waived at EU or non-EU level, and up to €5,000 a year for research costs. The student levy, travel and visa costs are not covered.",
+ "stipend": "€25,000 a year for 4 years",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Full fee waiver at EU or non-EU level for four years."
+  },
+  {
+   "item": "Stipend",
+   "detail": "€25,000 a year."
+  },
+  {
+   "item": "Research costs",
+   "detail": "Up to €5,000 a year for direct research costs; more may be requested if funds allow."
+  },
+  {
+   "item": "Travel",
+   "detail": "Not covered."
+  },
+  {
+   "item": "Student levy",
+   "detail": "Not covered; paid by the student."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "First or upper second class honours degree (1.1 or 2.1), or a Master's, or an international equivalent."
+  },
+  {
+   "item": "Nationality",
+   "detail": "All nationalities; no age limit."
+  },
+  {
+   "item": "Supervisor",
+   "detail": "Needs the support of an eligible primary supervisor at University of Galway, who submits the application."
+  },
+  {
+   "item": "Language",
+   "detail": "Must meet the university's English requirements before registering."
+  },
+  {
+   "item": "Exclusions",
+   "detail": "Not for current PhD students or PhD holders; full-time only."
+  }
+ ],
+ "academic_min": "1.1 or 2.1 honours, or a Master's (international equivalent)",
+ "above_70": false,
+ "cycle": {
+  "intake": "1 September 2027",
+  "opens": "2 December 2026",
+  "deadline": "Supervisor contact by 8 January 2027; full application by 5 February 2027",
+  "status": "Open"
+ },
+ "how_to_apply": [
+  "Find a University of Galway supervisor whose research fits yours and email them by 8 January 2027.",
+  "Write the full application form and personal details form with your supervisor.",
+  "Ask two academic referees to send their forms to your supervisor by 2 February 2027.",
+  "Your supervisor submits everything through the university's system by 5 February 2027.",
+  "Shortlisted applicants are interviewed 13–21 April 2027; outcomes by 19 May 2027.",
+  "Apply separately for the PhD programme itself."
+ ],
+ "programs": [
+  {
+   "institute": "University of Galway",
+   "city": "Galway",
+   "course": "Structured PhD, any discipline (games research fits the Creativity, Culture and Society or Data and AI themes)",
+   "duration": "4 years full-time",
+   "language": "English",
+   "tuition": "Waived",
+   "entry": "1.1 or 2.1 honours or a Master's; supervisor support; English requirement.",
+   "link": "https://universityofgalway.ie/galwayphd/",
+   "note": "Themes for the 2027 round: Innovation for Health; Creativity, Culture and Society; Sustainable and Resilient Environments; Transformative Data and AI."
+  }
+ ],
+ "fit": "Suits graduates with a clear research idea, such as game AI, play and culture, or interactive media, who want a long, fully paid stay abroad. A 2.1 is roughly 60% or more in Indian marks. The hard part is finding a willing supervisor before 8 January.",
+ "sources": [
+  {
+   "label": "Galway PhD Scholarships",
+   "url": "https://universityofgalway.ie/galwayphd/"
+  }
+ ],
+ "unconfirmed": [
+  "Which Galway supervisors take games-related PhDs for 2027.",
+  "How Galway converts Indian percentages to a 2.1."
+ ]
+}

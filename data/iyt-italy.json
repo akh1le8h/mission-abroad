@@ -1,0 +1,127 @@
+{
+ "id": "iyt-italy",
+ "name": "Invest Your Talent in Italy (IYT)",
+ "country": "Italy",
+ "region_label": "Milan · Genoa",
+ "card_line": "Italian government award: €10,800 for the year and no university fees on listed Master's courses.",
+ "level": "Master's (2 years; award renewable)",
+ "funding": "Mostly funded",
+ "funding_note": "€10,800 for the 9-month academic year, paid quarterly, plus exemption from enrolment fees and university contributions. Regional tax, stamp duty, insurance, travel and housing are not covered.",
+ "stipend": "€10,800 a year (paid quarterly)",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Exempt from enrolment fees and university contributions."
+  },
+  {
+   "item": "Stipend",
+   "detail": "€10,800 for the 9-month academic year, paid quarterly into an Italian bank account."
+  },
+  {
+   "item": "Travel",
+   "detail": "Not covered."
+  },
+  {
+   "item": "Housing",
+   "detail": "Not covered."
+  },
+  {
+   "item": "Insurance",
+   "detail": "Not covered; health insurance is paid by the student."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Nationality",
+   "detail": "Citizens of listed countries who live there; India is listed and has a reserved quota for Architecture and Design courses."
+  },
+  {
+   "item": "Academic minimum",
+   "detail": "No fixed percentage; a degree that qualifies for the chosen course."
+  },
+  {
+   "item": "Age",
+   "detail": "2026 call: born on or after 1 January 2000."
+  },
+  {
+   "item": "Degree status",
+   "detail": "Degree must be complete when applying; final-year students are not eligible."
+  },
+  {
+   "item": "Course",
+   "detail": "Only courses in the IYT list; one course per applicant. No prior study at an Italian university."
+  }
+ ],
+ "academic_min": "No fixed minimum (course entry rules apply)",
+ "above_70": false,
+ "cycle": {
+  "intake": "October 2027",
+  "opens": "Expected April 2027 (2026 call: 20 April 2026)",
+  "deadline": "Expected May 2027 (2026 call closed 11 May 2026)",
+  "status": "Opens later"
+ },
+ "how_to_apply": [
+  "Choose one course from the IYT list (for games, Politecnico di Milano or Genoa below).",
+  "Apply on the IYT portal when the call opens in spring, with your degree certificate and documents.",
+  "Apply to the university course itself as well and meet its entry rules.",
+  "Winners get the stipend quarterly; renewal for the second year needs proof of progress."
+ ],
+ "programs": [
+  {
+   "institute": "Politecnico di Milano",
+   "city": "Milan",
+   "course": "MSc Digital and Interaction Design",
+   "duration": "2 years",
+   "language": "English",
+   "tuition": "Waived under IYT",
+   "entry": "Relevant bachelor's and portfolio; limited places.",
+   "link": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=1",
+   "note": "In the Architecture and Design area, where India has a reserved quota."
+  },
+  {
+   "institute": "Politecnico di Milano",
+   "city": "Milan",
+   "course": "MSc Computer Science and Engineering",
+   "duration": "2 years",
+   "language": "English",
+   "tuition": "Waived under IYT",
+   "entry": "Computing or engineering bachelor's; limited places.",
+   "link": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=3",
+   "note": "Polimi teaches a Videogame Design and Programming course."
+  },
+  {
+   "institute": "University of Genoa",
+   "city": "Genoa",
+   "course": "MA Digital Humanities – Interactive Systems and Digital Media",
+   "duration": "2 years",
+   "language": "English",
+   "tuition": "Waived under IYT",
+   "entry": "Bachelor's that meets the course's entry rules.",
+   "link": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=3",
+   "note": "Interactive systems and digital media course with open access."
+  }
+ ],
+ "fit": "Suits recent graduates aiming at interaction design or game programming in Italy. There is no grade floor, and India has its own design quota. The age limit and the rule that your degree must be finished are the things to check first.",
+ "sources": [
+  {
+   "label": "IYT current call",
+   "url": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call"
+  },
+  {
+   "label": "IYT courses: Architecture and Design",
+   "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=1"
+  },
+  {
+   "label": "IYT courses: Engineering and Advanced Technologies",
+   "url": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/Courses?ID_Area=3"
+  },
+  {
+   "label": "Polimi Videogame Design and Programming (course outline)",
+   "url": "https://www.design-old.polimi.it/wp-content/uploads/LANZI-Videogames-design-and-programming.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Dates, age limit and course list of the 2027 call.",
+  "Whether the Polimi game course is open to Digital and Interaction Design students."
+ ]
+}
