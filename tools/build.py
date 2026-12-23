@@ -1,0 +1,98 @@
+"""Merge data/*.json into data.js for the static site. Run: python3 tools/build.py"""
+import json, glob, os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# Display order, short names, and machine-readable deadlines (only dates read on official pages).
+PICKS = [
+    ("erasmus-replay", "Erasmus Mundus REPLAY", "2027-01-08"),
+    ("stipendium-hungaricum", "Stipendium Hungaricum", "2027-01-15"),
+    ("chevening", "Chevening", None),
+    ("italy-dsu", "Italy Regional DSU", None),
+    ("daad-design", "DAAD Arts & Design", None),
+    ("goi-ies", "Government of Ireland IES", None),
+    ("charpak", "Charpak Master's", None),
+    ("moe-taiwan", "MOE Taiwan", None),
+    ("inlaks", "Inlaks Shivdasani", None),
+    ("mext", "MEXT Research Student", None),
+]
+EXTRAS = [
+    ("extra-reanima", "Erasmus Mundus RE:ANIMA", "2027-01-27"),
+    ("extra-digicrea", "Erasmus Mundus DigiCrea", "2027-02-17"),
+    ("extra-mext-stc", "MEXT Specialized Training College", None),
+    ("extra-csc-china", "Chinese Government Scholarship", None),
+    ("extra-brunei-bdgs", "Brunei Darussalam Government", None),
+    ("extra-commonwealth-masters", "Commonwealth Master's", None),
+]
+
+# Application windows for a chosen start year Y. open/close = (month, year offset from Y).
+# "known" holds dates read on official pages; every other year is shown as expected from past rounds.
+PLANS = {
+    "erasmus-replay": dict(start="Sep", open=("Oct", -1), close=("Jan", 0), known={2027: ("2026-10-07", "2027-01-08")}),
+    "stipendium-hungaricum": dict(start="Sep", open=("Dec", -1), close=("Jan", 0), known={2027: ("2026-12-14", "2027-01-15")},
+                                  rule="Bachelor's degree in hand by 1 Aug {Y}. UGC asks for 60%."),
+    "chevening": dict(start="Sep", open=("Aug", -1), close=("Oct", -1), known={2027: ("2026-08-04", "2026-10-06")},
+                      rule="2,800 hours of work after your degree, done by Oct {Y-1}.", flag="Work rule"),
+    "italy-dsu": dict(start="Sep", open=("Jul", 0), close=("Sep", 0), rule="Regional calls come out each summer; dates differ by region."),
+    "daad-design": dict(start="Oct", open=("Jun", -1), close=("Nov", -1), rule="Work samples due by 10 Jan {Y}. Arts degree no older than 6 years."),
+    "goi-ies": dict(start="Sep", open=None, close=("Mar", 0)),
+    "charpak": dict(start="Sep", open=None, close=("Feb", 0), rule="Age 30 or under when applying."),
+    "moe-taiwan": dict(start="Sep", open=("Feb", 0), close=("Mar", 0)),
+    "inlaks": dict(start="Sep", open=None, close=("Mar", 0), rule="University offer needed before applying. 2026 round: born on or after 1 Jan 1996."),
+    "mext": dict(start="Apr", open=None, close=("May", -1), rule="Embassy round runs about a year before the April or October start."),
+    "extra-reanima": dict(start="Sep", open=None, close=("Jan", 0), known={2027: (None, "2027-01-27")}),
+    "extra-digicrea": dict(start="Sep", open=("Nov", -1), close=("Feb", 0), known={2027: ("2026-11-16", "2027-02-17")}),
+    "extra-mext-stc": dict(start="Apr", open=("Apr", -1), close=("May", -1), rule="Age limit moves each round (2027 round: born on or after 2 Apr 2002)."),
+    "extra-csc-china": dict(start="Sep", open=("Oct", -1), close=("Apr", 0), rule="Each university runs its own round; some close by Dec {Y-1}."),
+    "extra-brunei-bdgs": dict(start="Aug", open=("Dec", -1), close=("Feb", 0), rule="Under 25 on 1 Jul {Y} for a bachelor's, under 35 for a Master's."),
+    "extra-commonwealth-masters": dict(start="Sep", open=None, close=("Oct", -1), known={2027: (None, "2026-10-20")}),
+}
+
+
+# Flag colours for the strip on each card.
+EU = ["#003399", "#FFCC00"]
+UK = ["#012169", "#FFFFFF", "#C8102E"]
+JP = ["#FFFFFF", "#BC002D"]
+COLORS = {
+    "erasmus-replay": EU, "extra-reanima": EU, "extra-digicrea": EU,
+    "stipendium-hungaricum": ["#CE2939", "#FFFFFF", "#477050"],
+    "chevening": UK, "extra-commonwealth-masters": UK,
+    "italy-dsu": ["#009246", "#FFFFFF", "#CE2B37"],
+    "daad-design": ["#000000", "#DD0000", "#FFCE00"],
+    "goi-ies": ["#169B62", "#FFFFFF", "#FF883E"],
+    "charpak": ["#0055A4", "#FFFFFF", "#EF4135"],
+    "moe-taiwan": ["#FE0000", "#000095"],
+    "inlaks": ["#FF9933", "#FFFFFF", "#138808"],
+    "mext": JP, "extra-mext-stc": JP,
+    "extra-csc-china": ["#EE1C25", "#FFDE00"],
+    "extra-brunei-bdgs": ["#F7E017", "#FFFFFF", "#000000"],
+}
+
+# Corrections made after review.
+PATCH = {
+    "italy-dsu": {"cycle": {"status": "Unconfirmed"}},
+}
+
+def load(stem, short, iso, group):
+    d = json.load(open(os.path.join(ROOT, "data", stem + ".json"), encoding="utf-8"))
+    for k, v in PATCH.get(stem, {}).items():
+        if isinstance(v, dict):
+            d[k].update(v)
+        else:
+            d[k] = v
+    d["short"] = short
+    d["deadline_iso"] = iso
+    d["group"] = group
+    pl = dict(PLANS[stem])
+    pl["known"] = {str(k): v for k, v in pl.get("known", {}).items()}
+    d["plan"] = pl
+    d["colors"] = COLORS[stem]
+    return d
+
+items = [load(s, n, i, "pick") for s, n, i in PICKS] + [load(s, n, i, "extra") for s, n, i in EXTRAS]
+with open(os.path.join(ROOT, "data.js"), "w", encoding="utf-8") as f:
+    f.write("// Generated by tools/build.py from data/*.json. Researched 23 Dec 2026.\n")
+    f.write("window.SCHOLARSHIPS = ")
+    json.dump(items, f, ensure_ascii=False, indent=1)
+    f.write(";\n")
+print(len(items), "scholarships written to data.js")

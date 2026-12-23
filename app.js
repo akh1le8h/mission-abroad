@@ -1,0 +1,280 @@
+(function () {
+  "use strict";
+
+  const DATA = window.SCHOLARSHIPS || [];
+  const byId = Object.fromEntries(DATA.map((s) => [s.id, s]));
+  const app = document.getElementById("app");
+  const CHECKED = "23 Dec 2026";
+  const TRACK_KEY = "sch-track-v1";
+  const TRACK = [
+    ["", "Not started"],
+    ["prep", "Preparing"],
+    ["applied", "Applied"],
+    ["won", "Won"],
+  ];
+
+  // ---------- helpers ----------
+  const esc = (v) =>
+    String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = (u) => (/^https?:\/\//i.test(String(u || "")) ? esc(u) : "");
+  const isUnc = (v) => /unconfirmed|not stated/i.test(String(v || ""));
+  const val = (v) => (isUnc(v) ? `<span class="unconf">${esc(v)}</span>` : esc(v));
+
+  const loadTrack = () => {
+    try { return JSON.parse(localStorage.getItem(TRACK_KEY)) || {}; } catch (e) { return {}; }
+  };
+  const saveTrack = (t) => { try { localStorage.setItem(TRACK_KEY, JSON.stringify(t)); } catch (e) {} };
+  let track = loadTrack();
+
+  const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+  const daysLeft = (iso) => {
+    if (!iso) return null;
+    const [y, m, d] = iso.split("-").map(Number);
+    return Math.round((new Date(y, m - 1, d) - today()) / 86400000);
+  };
+  const fmtDate = (iso) =>
+    new Date(iso + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+
+  // ---------- target year ----------
+  const YEAR_KEY = "sch-year-v1";
+  const YEARS = [2027, 2028, 2029, 2030];
+  let year = Number((() => { try { return localStorage.getItem(YEAR_KEY); } catch (e) { return null; } })()) || 2028;
+  if (!YEARS.includes(year)) year = 2028;
+  const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const parseIso = (iso) => { const [y, m, d] = iso.split("-").map(Number); return new Date(y, m - 1, d); };
+  const fill = (t, Y) => String(t || "").replace(/\{Y-1\}/g, Y - 1).replace(/\{Y\}/g, Y);
+
+  // Application window for a start year: {open, close: {date, label, exact}}
+  function windowFor(s, Y) {
+    const p = s.plan || {};
+    const k = (p.known || {})[String(Y)];
+    const mk = (pair, edge) => {
+      if (!pair) return null;
+      const m = MON.indexOf(pair[0]), y = Y + pair[1];
+      const date = edge === "end" ? new Date(y, m + 1, 0) : new Date(y, m, 1);
+      return { date, label: `~${pair[0]} ${y}`, exact: false };
+    };
+    const ex = (iso) => iso ? { date: parseIso(iso), label: fmtDate(iso), exact: true, iso } : null;
+    const open = k && k[0] ? ex(k[0]) : mk(p.open, "start");
+    const close = k && k[1] ? ex(k[1]) : mk(p.close, "end");
+    return { open, close, start: `${p.start || ""} ${Y}`, rule: fill(p.rule, Y), flag: p.flag || "" };
+  }
+
+  const statusOf = (s) => {
+    const w = windowFor(s, year), now = today();
+    if (!w.close) return { cls: "unk", text: "Dates unconfirmed", rank: 3 };
+    if (w.close.date < now) return { cls: "closed", text: "Missed", rank: 4 };
+    if (!w.open) return { cls: "soon", text: "Closes " + w.close.label, rank: 2 };
+    if (w.open.date <= now) {
+      return w.close.exact ? { cls: "open", text: "Open now", rank: 0 } : { cls: "soon", text: "Open around now", rank: 1 };
+    }
+    return { cls: "soon", text: "Opens " + w.open.label, rank: 2 };
+  };
+  const strip = (s) => `<span class="strip" aria-hidden="true">${(s.colors || []).filter((c) => /^#[0-9a-f]{6}$/i.test(c))
+    .map((c) => `<i style="background:${c}"></i>`).join("")}</span>`;
+  const fundCls = (f) => (/fully/i.test(f) ? "full" : /mostly/i.test(f) ? "mostly" : "partly");
+
+  const pctFlag = (s) =>
+    s.above_70 === null ? '<span class="pill flag">% unclear</span>' : s.above_70 ? '<span class="pill flag">Above 70%</span>' : "";
+
+  const icon = {
+    money: '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
+    cal: '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+    cap: '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5 12 5l10 4.5L12 14 2 9.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 11.6V16c1.6 1.6 3.4 2.4 5.5 2.4s3.9-.8 5.5-2.4v-4.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
+    level: '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+    back: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    out: '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  };
+
+  const deadlineText = (s) => {
+    const c = windowFor(s, year).close;
+    if (!c) return val("Unconfirmed");
+    if (c.exact) {
+      const left = daysLeft(c.iso);
+      return `<span class="v">${esc(c.label)}</span>${left >= 0 ? " · " + (left === 0 ? "today" : left + " days") : ""}`;
+    }
+    return `<span class="approx">${esc(c.label)}</span>`;
+  };
+  const short = (t, n) => { t = String(t || ""); return t.length > n ? t.slice(0, n - 1).replace(/[\s,;(]+\S*$/, "") + "…" : t; };
+
+  // ---------- home ----------
+  let filter = "all";
+  const FILTERS = [
+    ["all", "All", () => true],
+    ["open", "Open now", (s) => statusOf(s).cls === "open"],
+    ["full", "Fully funded", (s) => /fully/i.test(s.funding)],
+    ["mine", "My list", (s) => !!track[s.id]],
+  ];
+
+  function card(s, i) {
+    const st = statusOf(s);
+    const t = track[s.id];
+    const tLabel = t ? (TRACK.find((x) => x[0] === t) || [])[1] : "";
+    return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(s.id)}" style="animation-delay:${i * 70}ms">
+      ${strip(s)}
+      <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
+      <h3>${esc(s.short)}</h3>
+      <p>${esc(s.card_line)}</p>
+      <div class="card-tags"><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${s.plan && s.plan.flag ? `<span class="pill flag" title="${esc(windowFor(s, year).rule)}">${esc(s.plan.flag)}</span>` : ""}${tLabel ? `<span class="pill track">${esc(tLabel)}</span>` : ""}</div>
+      <ul class="facts">
+        <li title="Stipend" aria-label="Stipend">${icon.money}<span>${val(short(s.stipend, 70))}</span></li>
+        <li title="Deadline" aria-label="Deadline">${icon.cal}<span>${deadlineText(s)}</span></li>
+        <li title="Academic minimum" aria-label="Academic minimum">${icon.cap}<span>${val(short(s.academic_min, 70))}</span></li>
+      </ul>
+    </a>`;
+  }
+
+  function renderHome() {
+    document.title = "Game Design Scholarships";
+    const pass = (FILTERS.find((f) => f[0] === filter) || FILTERS[0])[2];
+    const now = today();
+    const closeOf = (s) => { const c = windowFor(s, year).close; return c ? c.date : new Date(9e15); };
+    const upcoming = DATA.filter((s) => { const c = windowFor(s, year).close; return c && c.date >= now; })
+      .sort((a, b) => closeOf(a) - closeOf(b)).slice(0, 8);
+    const order = (a, b) => (statusOf(a).rank === 4) - (statusOf(b).rank === 4) || closeOf(a) - closeOf(b);
+    const picks = DATA.filter((s) => s.group === "pick" && pass(s)).sort(order);
+    const extras = DATA.filter((s) => s.group === "extra" && pass(s)).sort(order);
+    let n = 0;
+    const grid = (list) => list.length ? `<div class="grid">${list.map((s) => card(s, n++)).join("")}</div>` : `<p class="empty">—</p>`;
+
+    app.innerHTML = `<div class="wrap">
+      <section class="hero">
+        <div class="hero-top"><h1>Game design,<br>abroad, funded.</h1>${yearPicker()}</div>
+        <dl class="stats">
+          <div><dt>Scholarships</dt><dd>${DATA.length}</dd></div>
+          <div><dt>Fully funded</dt><dd>${DATA.filter((s) => /fully/i.test(s.funding)).length}</dd></div>
+          <div><dt>Open now</dt><dd>${DATA.filter((s) => statusOf(s).cls === "open").length}</dd></div>
+          <div><dt>Programs</dt><dd>${DATA.reduce((n, s) => n + (s.programs || []).length, 0)}</dd></div>
+        </dl>
+      </section>
+      ${upcoming.length ? `<div class="deadlines">${upcoming.map((s) => {
+        const c = windowFor(s, year).close;
+        if (c.exact) {
+          const l = daysLeft(c.iso);
+          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(s.id)}">${strip(s)}<div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
+        }
+        return `<a class="dl approx-tile" href="#/${esc(s.id)}">${strip(s)}<div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
+      }).join("")}</div>` : ""}
+      <div class="filters" role="group" aria-label="Filter">${FILTERS.map(([k, label, fn]) =>
+        `<button class="chip" data-f="${k}" aria-pressed="${filter === k}">${label}<span class="n">${DATA.filter(fn).length}</span></button>`).join("")}</div>
+      <section class="group"><h2>Focused <span class="n">${picks.length}</span></h2>${grid(picks)}</section>
+      <section class="group"><h2>Also worth a look <span class="n">${extras.length}</span></h2>${grid(extras)}</section>
+      <footer class="foot">Checked ${CHECKED}</footer>
+    </div>`;
+
+    app.querySelectorAll(".chip").forEach((b) =>
+      b.addEventListener("click", () => { filter = b.dataset.f; renderHome(); }));
+    wireYears();
+  }
+
+  function yearPicker() {
+    return `<div class="seg years" role="group" aria-label="Start year">${YEARS.map((y) =>
+      `<button data-y="${y}" aria-pressed="${y === year}">${y}</button>`).join("")}</div>`;
+  }
+  function wireYears() {
+    app.querySelectorAll(".years button").forEach((b) =>
+      b.addEventListener("click", () => {
+        year = Number(b.dataset.y);
+        try { localStorage.setItem(YEAR_KEY, String(year)); } catch (e) {}
+        const y = window.scrollY; route(); window.scrollTo(0, y);
+      }));
+  }
+
+  // ---------- detail ----------
+  function rows(list) {
+    return `<div class="rows">${(list || []).map((r) =>
+      `<div class="row"><div class="k">${esc(r.item)}</div><div class="v">${val(r.detail)}</div></div>`).join("")}</div>`;
+  }
+
+  function prog(p) {
+    const link = safeUrl(p.link);
+    const title = link ? `<a href="${link}" target="_blank" rel="noopener noreferrer">${esc(p.course)}</a>` : esc(p.course);
+    const meta = [p.duration, p.language, p.tuition].filter(Boolean).map((m) => `<span>${val(m)}</span>`).join("");
+    return `<article class="prog">
+      <h3>${title}</h3>
+      <div class="inst">${esc(p.institute)}${p.city ? " · " + esc(p.city) : ""}</div>
+      ${meta ? `<div class="meta">${meta}</div>` : ""}
+      ${p.entry ? `<p>${val(p.entry)}</p>` : ""}
+      ${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}
+    </article>`;
+  }
+
+  function renderDetail(s) {
+    document.title = s.short + " · Game Design Scholarships";
+    const st = statusOf(s);
+    const w = windowFor(s, year);
+    const left = w.close && w.close.exact ? daysLeft(w.close.iso) : null;
+    const c = s.cycle || {};
+    const t = track[s.id] || "";
+
+    app.innerHTML = `<div class="wrap">
+      <div class="d-top"><a class="back" href="#/">${icon.back}All scholarships</a>${yearPicker()}</div>
+      <header class="d-head">
+        ${strip(s)}
+        <span class="region">${esc(s.region_label || s.country)} · ${esc(s.level)}</span>
+        <h1>${esc(s.name)}</h1>
+        <p class="lead">${esc(s.card_line)}</p>
+        <div class="tags"><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${w.flag ? `<span class="pill flag">${esc(w.flag)}</span>` : ""}</div>
+      </header>
+
+      <div class="kpis">
+        <div class="kpi"><span class="k">Deadline</span>${left != null && left >= 0
+          ? `<span class="v big">${left} days</span><span class="v">${esc(w.close.label)}</span>`
+          : w.close ? `<span class="v ${w.close.exact ? "" : "approx"}">${esc(w.close.label)}</span>` : `<span class="v">${val("Unconfirmed")}</span>`}</div>
+        <div class="kpi"><span class="k">Stipend</span><span class="v">${val(s.stipend)}</span></div>
+        <div class="kpi"><span class="k">Academic minimum</span><span class="v">${val(s.academic_min)}</span></div>
+        <div class="kpi"><span class="k">Start</span><span class="v">${esc(w.start)}</span></div>
+      </div>
+
+      <div class="seg" role="group" aria-label="My progress">${TRACK.map(([k, label]) =>
+        `<button data-s="${k}" aria-pressed="${t === k}">${label}</button>`).join("")}</div>
+
+      <div class="layout">
+        <div>
+          ${s.programs && s.programs.length ? `<section class="section"><h2>Programs</h2><div class="progs">${s.programs.map(prog).join("")}</div></section>` : ""}
+          <section class="section"><h2>What it covers</h2>${s.funding_note ? `<p style="margin:0 0 14px;color:var(--ink-2)">${esc(s.funding_note)}</p>` : ""}${rows(s.covers)}</section>
+          <section class="section"><h2>Eligibility</h2>${rows(s.eligibility)}</section>
+          ${s.how_to_apply && s.how_to_apply.length ? `<section class="section"><h2>How to apply</h2><ol class="steps">${s.how_to_apply.map((x) => `<li><span>${val(x)}</span></li>`).join("")}</ol></section>` : ""}
+        </div>
+        <aside class="side">
+          ${s.fit ? `<div class="panel fit"><h2>For you</h2><p>${esc(s.fit)}</p></div>` : ""}
+          <div class="panel"><h2>For a ${year} start</h2><div class="cyc">
+            <div><span class="k">Opens</span><span class="v ${w.open && !w.open.exact ? "approx" : ""}">${w.open ? esc(w.open.label) : val("Unconfirmed")}</span></div>
+            <div><span class="k">Closes</span><span class="v ${w.close && !w.close.exact ? "approx" : ""}">${w.close ? esc(w.close.label) : val("Unconfirmed")}</span></div>
+            ${w.rule ? `<div><span class="k">Check</span><span class="v">${esc(w.rule)}</span></div>` : ""}
+          </div></div>
+          <div class="panel"><h2>Latest official round</h2><div class="cyc">
+            <div><span class="k">Start</span><span class="v">${val(c.intake)}</span></div>
+            <div><span class="k">Opens</span><span class="v">${val(c.opens)}</span></div>
+            <div><span class="k">Closes</span><span class="v">${val(c.deadline)}</span></div>
+          </div></div>
+          <div class="panel"><h2>Degree notes</h2><p>${val(s.ignou_note)}</p></div>
+          ${s.unconfirmed && s.unconfirmed.filter(Boolean).length ? `<div class="panel"><h2>Unconfirmed</h2><ul>${s.unconfirmed.filter(Boolean).map((u) => `<li>${esc(u)}</li>`).join("")}</ul></div>` : ""}
+          <div class="panel"><h2>Sources</h2><ul class="sources">${(s.sources || []).map((r) => {
+            const u = safeUrl(r.url);
+            return u ? `<li><a href="${u}" target="_blank" rel="noopener noreferrer">${icon.out}<span>${esc(r.label || r.url)}</span></a></li>` : "";
+          }).join("")}</ul></div>
+        </aside>
+      </div>
+    </div>`;
+
+    wireYears();
+    app.querySelectorAll(".seg button[data-s]").forEach((b) =>
+      b.addEventListener("click", () => {
+        if (b.dataset.s) track[s.id] = b.dataset.s; else delete track[s.id];
+        saveTrack(track);
+        app.querySelectorAll(".seg button[data-s]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      }));
+  }
+
+  // ---------- router ----------
+  function route() {
+    const id = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+    if (id && byId[id]) renderDetail(byId[id]);
+    else renderHome();
+    window.scrollTo(0, 0);
+    app.focus({ preventScroll: true });
+  }
+  window.addEventListener("hashchange", route);
+  route();
+})();

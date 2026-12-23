@@ -1,0 +1,190 @@
+{
+ "id": "daad-design",
+ "name": "DAAD Study Scholarships - Fine Art, Design, Visual Communication and Film",
+ "country": "Germany",
+ "region_label": "Germany",
+ "card_line": "€992/month DAAD stipend for an arts or design master's at a German state university.",
+ "level": "Master's (10-24 months of funding)",
+ "funding": "Mostly funded",
+ "funding_note": "Pays living costs, travel and insurance but not tuition, so it only works with tuition-free state programmes (semester contribution still applies).",
+ "stipend": "€992/month",
+ "covers": [
+  {
+   "item": "Monthly stipend",
+   "detail": "€992 per month for 10 to 24 months, matching the programme's standard length; progress is reviewed after year one."
+  },
+  {
+   "item": "Tuition",
+   "detail": "Not covered: DAAD states it does not pay tuition fees. Most state programmes are free but charge a semester contribution (about €353 at TH Köln)."
+  },
+  {
+   "item": "Travel",
+   "detail": "Travel allowance (amount not stated on the database page)."
+  },
+  {
+   "item": "Study allowance",
+   "detail": "One-off study allowance."
+  },
+  {
+   "item": "Insurance",
+   "detail": "Payments towards health, accident and personal liability insurance."
+  },
+  {
+   "item": "Rent and family",
+   "detail": "Monthly rent subsidy and family allowance in some cases."
+  },
+  {
+   "item": "German language",
+   "detail": "Online German course after award, a 2, 4 or 6 month course before departure if needed, and TestDaF or DSH fee refund."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "No fixed grade minimum stated; a committee of art, design and film professors judges artistic quality from work samples, study record and study plan."
+  },
+  {
+   "item": "Prior degree",
+   "detail": "Target group is graduates with a first university degree in the arts, normally no more than 6 years old at the deadline. Programme must be full-time and in person at a state or state-recognised German university."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required by DAAD. Some programmes ask for it (TH Köln Game Development and Research MA needs 12 months of relevant work)."
+  },
+  {
+   "item": "Language",
+   "detail": "Proof of the teaching language (German or English) at the university's level; certificates no older than two years. If not yet met, show how you will reach it."
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit stated; degree should be no more than 6 years old and you must not have lived in Germany over 15 months."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Work samples go to DAAD's media database, not the portal: designers send a PDF of up to 20 pages (each video or audio file counts as a page, max 8 minutes)."
+  }
+ ],
+ "academic_min": "No fixed minimum; arts degree expected",
+ "above_70": null,
+ "cycle": {
+  "intake": "October 2027 (or October 2028 for the next round)",
+  "opens": "June each year (DAAD portal)",
+  "deadline": "Unconfirmed for India this cycle (DAAD India's Nov 2024 scholarship menu listed 30 November); work samples by 10 January",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Choose up to the state master's programmes you want and fill DAAD's form on preferred master programmes.",
+  "Apply in the DAAD portal between June and the India deadline with transcripts, degree, language proof, motivation letter, study plan and list of work samples.",
+  "If the formal check passes, DAAD emails a media database link by 15 December; upload work samples by 10 January CET.",
+  "A professors' committee reviews the samples; results usually come in March.",
+  "Apply to the universities separately and pass their aptitude tests; the award is valid only with admission to the named university."
+ ],
+ "programs": [
+  {
+   "institute": "TH Köln - Cologne Game Lab",
+   "city": "Cologne",
+   "course": "Digital Games (M.A.)",
+   "duration": "3 semesters (90 ECTS)",
+   "language": "English",
+   "tuition": "None; semester contribution about €353",
+   "entry": "Degree of at least 210 ECTS in Digital Games or closely related field (180 ECTS with conditions), aptitude test, B2 English.",
+   "link": "https://www.th-koeln.de/en/academics/digital-games-masters-program--how-to-apply_51469.php",
+   "note": "International applicants registered with Cologne Game Lab by 31 March and applied via uni-assist mid-February to 31 March in 2026. A bachelor's is not a games-related degree."
+  },
+  {
+   "institute": "TH Köln - Cologne Game Lab",
+   "city": "Cologne",
+   "course": "Game Development and Research (M.A.)",
+   "duration": "4 semesters",
+   "language": "English",
+   "tuition": "€2,500 per semester for non-EU students, plus about €353 semester contribution",
+   "entry": "Bachelor's in any field, 12 months of relevant work after the first degree, portfolio (art, code, writing or game prototypes), B2 English.",
+   "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4247/",
+   "note": "Open to any degree, but DAAD would not cover the €2,500 fee."
+  },
+  {
+   "institute": "HTW Berlin",
+   "city": "Berlin",
+   "course": "Games Master (Game Design, M.A.)",
+   "duration": "3 semesters",
+   "language": "German and English",
+   "tuition": "None",
+   "entry": "Exposé of about three pages and portfolio, then a 15-minute interview; committee may accept other design degrees and, in special cases, computer science or humanities.",
+   "link": "https://gamedesign.htw-berlin.de/en/master/application-procedure-for-the-master",
+   "note": "20 places; aptitude submissions until 15 December for the summer intake. Some teaching is in German."
+  },
+  {
+   "institute": "HAW Hamburg",
+   "city": "Hamburg",
+   "course": "Games (M.A.)",
+   "duration": "3 semesters",
+   "language": "German C1 and English B1 required",
+   "tuition": "Unconfirmed",
+   "entry": "Bachelor's of 210 ECTS in computer science, design, animation, media production or related (180 ECTS possible with make-up), portfolio then oral exam.",
+   "link": "https://www.haw-hamburg.de/en/master-games/",
+   "note": "Aptitude test registration 1-31 October; summer semester intake only. German C1 makes it hard for now."
+  },
+  {
+   "institute": "ifs Internationale Filmschule Köln with Cologne Game Lab",
+   "city": "Cologne",
+   "course": "MA 3D Animation for Film & Games",
+   "duration": "4 semesters",
+   "language": "English",
+   "tuition": "€2,500 per semester for non-EU students, plus about €340 semester contribution",
+   "entry": "First degree in film, games, design, architecture or equivalent, 12 months of creative-industry work, interview.",
+   "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5308/",
+   "note": "Fees not covered by DAAD."
+  }
+ ],
+ "fit": "Suits arts and design graduates judged on artistic work samples; other degrees are a real obstacle. The money is good and the best German game Master's are tuition-free, but Cologne's Digital Games MA wants a games degree. HTW Berlin, which may accept other backgrounds, is the most realistic pairing if German can be managed.",
+ "sources": [
+  {
+   "label": "DAAD scholarship database: Fine Art, Design, Visual Communication and Film",
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135742"
+  },
+  {
+   "label": "DAAD additional information on work samples",
+   "url": "https://www.daad.de/artists-application"
+  },
+  {
+   "label": "DAAD India Scholarship Menu Nov 2024",
+   "url": "https://daad.in/files/2022/08/DAAD-Scholarship-Menu-Nov-2024.pdf"
+  },
+  {
+   "label": "TH Köln Digital Games MA: how to apply",
+   "url": "https://www.th-koeln.de/en/academics/digital-games-masters-program--how-to-apply_51469.php"
+  },
+  {
+   "label": "DAAD International Programmes: Digital Games MA",
+   "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5217/"
+  },
+  {
+   "label": "DAAD International Programmes: Game Development and Research MA",
+   "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4247/"
+  },
+  {
+   "label": "DAAD International Programmes: MA 3D Animation for Film & Games",
+   "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5308/"
+  },
+  {
+   "label": "HTW Berlin Games Master",
+   "url": "https://gamedesign.htw-berlin.de/en/master"
+  },
+  {
+   "label": "HTW Berlin Games Master application procedure",
+   "url": "https://gamedesign.htw-berlin.de/en/master/application-procedure-for-the-master"
+  },
+  {
+   "label": "HAW Hamburg Master Games",
+   "url": "https://www.haw-hamburg.de/en/master-games/"
+  }
+ ],
+ "unconfirmed": [
+  "India's application deadline for the current DAAD cycle (DAAD India listed 30 November in Nov 2024; the 2026 date was not found on an official page).",
+  "Whether the October 2027 round is already closed for India.",
+  "Amounts of the travel allowance, study allowance and rent subsidy.",
+  "Whether DAAD would accept a bachelor's holder with a games portfolio for the design track.",
+  "HAW Hamburg Games MA tuition and teaching language.",
+  "Cologne Game Lab and HTW Berlin dates for the 2027/28 intake."
+ ]
+}

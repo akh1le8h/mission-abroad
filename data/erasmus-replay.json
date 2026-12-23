@@ -1,0 +1,151 @@
+{
+ "id": "erasmus-replay",
+ "name": "Erasmus Mundus REPLAY – The European Game Design Master's",
+ "country": "Europe",
+ "region_label": "Portugal · Belgium · Finland",
+ "card_line": "Two-year joint Master's in game design across Lisbon, Genk and Helsinki, with EU scholarships.",
+ "level": "Master's (2 years, 120 ECTS)",
+ "funding": "Fully funded",
+ "funding_note": "Scholarship holders pay no tuition and get €1,400 a month for up to 24 months, but only part of the 24 places per intake get a scholarship.",
+ "stipend": "€1,400/month (up to 24 months)",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Full participation fee covered for Erasmus Mundus scholarship holders (non-scholarship fee is €15,000 for the four semesters)."
+  },
+  {
+   "item": "Monthly allowance",
+   "detail": "€1,400 per month for the academic period, up to 24 months, meant for installation, travel and subsistence."
+  },
+  {
+   "item": "Travel",
+   "detail": "No separate travel grant; travel from home and between semesters is paid from the monthly allowance."
+  },
+  {
+   "item": "Insurance",
+   "detail": "Emergency and accident insurance (Erasmus+ minimums) is included in the programme fee."
+  },
+  {
+   "item": "Housing",
+   "detail": "Not provided; paid from the allowance. The consortium estimates living costs at €600–1,000 per month."
+  },
+  {
+   "item": "Other",
+   "detail": "Enrolment at partner schools, exams, final diploma and a budget for thesis production are included in the fee."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Final BA or MA diploma at EQF level 6 or higher, with official transcripts. No minimum grade is stated; academic quality is judged from university results."
+  },
+  {
+   "item": "Field",
+   "detail": "Applicants from any field are welcome if they have relevant professional experience in game design and production."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not a fixed requirement; relevant game design or production experience is what makes a non-design degree eligible."
+  },
+  {
+   "item": "Language",
+   "detail": "IELTS Academic 6.0 with no band below 6.0 (taken within 2 years of enrolment), or TOEFL iBT 80 (L17, R18, S20, W17), or PTE Academic 56 (51 each), or Cambridge 169 (162 each), among others."
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit stated."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "PDF portfolio (links to website or Steam allowed), a showreel of up to 1 minute with subtitles on your role, and a post-mortem of up to two projects (max 2,000 characters each)."
+  },
+  {
+   "item": "Other documents",
+   "detail": "CV, motivation letter (max 3,000 characters), 2–3 signed recommendation letters, passport, headshot and residence certificate."
+  },
+  {
+   "item": "Restriction",
+   "detail": "You cannot hold another EU-funded scholarship for the same course or an earlier Erasmus Mundus scholarship."
+  }
+ ],
+ "academic_min": "No fixed % (EQF level 6 degree)",
+ "above_70": false,
+ "cycle": {
+  "intake": "Sept 2027 (2027–2029, 4th intake)",
+  "opens": "7 October 2026",
+  "deadline": "8 January 2027",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Take IELTS Academic (6.0 in every band) or an accepted equivalent.",
+  "Build a PDF portfolio, a 1-minute subtitled showreel and a post-mortem of one or two game projects.",
+  "Write the CV and motivation letter and collect 2–3 signed recommendation letters.",
+  "Submit the online application via the REPLAY Apply page (mundus.ulusofona.pt) before 8 January 2027.",
+  "Eligibility check, then assessment of academic quality, motivation, portfolio and English.",
+  "Top-scoring applicants are invited to an online interview; scholarships go to the highest-ranked."
+ ],
+ "programs": [
+  {
+   "institute": "Universidade Lusófona (Film and Media Arts Department)",
+   "city": "Lisbon, Portugal",
+   "course": "REPLAY Semester 1 – Critical Play, Design Sprints, Experimental Play Lab",
+   "duration": "Semester 1 (from Sept 2027)",
+   "language": "English",
+   "tuition": "Covered for scholarship holders; €15,000 total otherwise",
+   "entry": "Single joint application to REPLAY",
+   "link": "https://www.cup.ulusofona.pt/en/lisboa/erasmus-mundus/replay-erasmus-mundus-master-in-videogames",
+   "note": "Coordinating university; issues the joint degree with partners."
+  },
+  {
+   "institute": "LUCA School of Arts (C-Mine campus)",
+   "city": "Genk, Belgium",
+   "course": "REPLAY Semester 2",
+   "duration": "Semester 2 (from Jan 2028)",
+   "language": "English",
+   "tuition": "Included in the joint fee",
+   "entry": "Single joint application to REPLAY",
+   "link": "https://www.replaymasters.eu/",
+   "note": "Mandatory mobility semester."
+  },
+  {
+   "institute": "Aalto University, School of Arts, Design and Architecture",
+   "city": "Espoo (Helsinki), Finland",
+   "course": "REPLAY Semester 3 – specialisation",
+   "duration": "Semester 3 (from Sept 2028)",
+   "language": "English",
+   "tuition": "Included in the joint fee",
+   "entry": "Single joint application to REPLAY",
+   "link": "https://www.aalto.fi/en/study-options/replay-the-european-game-design-masters-erasmus-mundus-master-of-arts-art-and-design",
+   "note": "Semester 4 (thesis) is at one of the three schools or an official REPLAY partner."
+  }
+ ],
+ "fit": "Suits game makers from any field with real game-making experience: there is no grade cut-off, and selection rests on portfolio, showreel and post-mortems. The scholarship is competitive, the deadline is 8 January 2027, and a final bachelor's diploma and IELTS 6.0 in every band are needed.",
+ "sources": [
+  {
+   "label": "REPLAY official site (4th intake dates)",
+   "url": "https://www.replaymasters.eu/"
+  },
+  {
+   "label": "REPLAY admissions and requirements",
+   "url": "https://www.replaymasters.eu/admissions-and-requirements"
+  },
+  {
+   "label": "Aalto University – REPLAY study option",
+   "url": "https://www.aalto.fi/en/study-options/replay-the-european-game-design-masters-erasmus-mundus-master-of-arts-art-and-design"
+  },
+  {
+   "label": "Aalto student guide – REPLAY mobility",
+   "url": "https://www.aalto.fi/en/programmes/replay-the-european-game-design-masters-0"
+  },
+  {
+   "label": "Universidade Lusófona – REPLAY",
+   "url": "https://www.cup.ulusofona.pt/en/lisboa/erasmus-mundus/replay-erasmus-mundus-master-in-videogames"
+  }
+ ],
+ "unconfirmed": [
+  "Number or share of scholarships for the 2027–2029 intake (only 'a percentage of the 24 places').",
+  "Admissions page read was the 2025–2027 version; fees, English scores and document list for 2027 may have changed.",
+  "Whether final-year students can apply before receiving the bachelor's diploma.",
+  "Interview and result dates for the 2027 intake."
+ ]
+}

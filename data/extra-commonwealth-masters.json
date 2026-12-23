@@ -1,0 +1,116 @@
+{
+ "id": "commonwealth-masters",
+ "name": "Commonwealth Master's Scholarships (UK)",
+ "country": "United Kingdom",
+ "region_label": "UK",
+ "card_line": "UK-funded one-year Master's: tuition, flights and £1,712–£2,000 a month, for development-linked study.",
+ "level": "Master's (usually 1 year, taught)",
+ "funding": "Fully funded",
+ "funding_note": "Funded by the UK Foreign, Commonwealth and Development Office through the Commonwealth Scholarship Commission. Covers full approved tuition, return airfare, a monthly stipend and a study travel grant. Applicants must show their study supports development in their home country.",
+ "stipend": "£1,712 per month (£2,000 in the London area)",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Full approved tuition fees, paid by the CSC to the university"
+  },
+  {
+   "item": "Monthly stipend",
+   "detail": "£1,712 per month, or £2,000 per month at universities in the London area"
+  },
+  {
+   "item": "Travel",
+   "detail": "Approved return airfare between home country and the UK"
+  },
+  {
+   "item": "Study travel grant",
+   "detail": "Included; amount not stated on the page read"
+  },
+  {
+   "item": "Child allowance",
+   "detail": "For widowed, divorced or single-parent scholars only"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "First degree at upper second-class (2:1) honours, or a lower second plus a relevant postgraduate qualification. The Indian percentage equivalent is not stated by the CSC."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required by the CSC; nominators may add criteria"
+  },
+  {
+   "item": "Language",
+   "detail": "University's English requirement applies"
+  },
+  {
+   "item": "Age",
+   "detail": "No CSC age limit stated"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required by the CSC; the chosen university's game design course may ask for one"
+  }
+ ],
+ "academic_min": "UK 2:1 (Indian % equivalent not confirmed)",
+ "above_70": null,
+ "cycle": {
+  "intake": "September/October 2028 (next cycle)",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed (2027/28 closed 20 October 2026, 16:00 BST)",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Choose up to the allowed number of UK Master's courses and check they meet the CSC's development themes.",
+  "Apply first to the national nominator for India (Ministry of Education), following its own deadline and rules; the CSC takes no direct applications.",
+  "Submit the CSC online application with passport, full transcripts and two signed references by the CSC deadline (around October).",
+  "Nominated candidates are reviewed by the CSC; results come around July."
+ ],
+ "programs": [
+  {
+   "institute": "Abertay University",
+   "city": "Dundee, Scotland",
+   "course": "Professional Masters in Games Development (MProf)",
+   "duration": "12 months full-time (September start)",
+   "language": "English",
+   "tuition": "£19,950 per year (2026/27 and 2027/28); would be covered by the scholarship",
+   "entry": "2:1 honours in art, code, design, game production or audio (2:2 considered with a strong Portfolio of Evidence), personal statement, portfolio",
+   "link": "https://www.abertay.ac.uk/studying/postgraduate/mprof-professional-masters-in-games-development",
+   "note": "Portfolio must show a core games role such as programming or design"
+  },
+  {
+   "institute": "Teesside University",
+   "city": "Middlesbrough, England",
+   "course": "MA Games Design",
+   "duration": "1 year full-time (September) or 16 months (January)",
+   "language": "English",
+   "tuition": "£17,000 per year (2026-27, international); would be covered by the scholarship",
+   "entry": "2:2 minimum, normally in games design, development, programming or computer science; IELTS 6.0",
+   "link": "https://tees.ac.uk/postgraduate_courses/Computer_Games/MA_Games_Design.cfm",
+   "note": "A non-computing bachelor's may need a strong portfolio to be considered relevant"
+  }
+ ],
+ "fit": "Suits game makers who can frame a Master's around development impact at home, such as serious or educational games. It is fully funded with a stipend and flights, and India is eligible, but India's nominator shortlists only a few dozen candidates, the 2:1 percentage equivalent is unconfirmed, and the 2027/28 round is closed.",
+ "sources": [
+  {
+   "label": "CSC – Commonwealth Master's Scholarships",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarship/"
+  },
+  {
+   "label": "CSC – National nominating agencies",
+   "url": "https://cscuk.fcdo.gov.uk/apply/national-nominating-agencies"
+  },
+  {
+   "label": "India Ministry of Education – 2023 CMS nomination clarification (PDF)",
+   "url": "https://education.gov.in/sites/upload_files/mhrd/files/pn_cms_23.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Indian percentage accepted as equivalent to a UK 2:1",
+  "India Ministry of Education's own nomination criteria and deadline",
+  "Opening date of the 2028/29 cycle",
+  "Study travel grant amount",
+  "Whether a game design course would be accepted under the development themes",
+  "Whether Abertay or Teesside would accept a bachelor's graduate without a games-related first degree"
+ ]
+}

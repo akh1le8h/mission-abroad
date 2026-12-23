@@ -1,0 +1,170 @@
+{
+ "id": "charpak",
+ "name": "France Excellence Charpak Master's Scholarship",
+ "country": "France",
+ "region_label": "France",
+ "card_line": "French government monthly stipend, visa and insurance perks for Indians doing a Master's in France.",
+ "level": "Master's (1–2 years)",
+ "funding": "Partly funded",
+ "funding_note": "Pays a monthly living allowance, health cover and visa fees, but tuition is not guaranteed and travel to France is not covered.",
+ "stipend": "€860/month",
+ "covers": [
+  {
+   "item": "Monthly allowance",
+   "detail": "Living allowance of €860 per month (Campus France India)."
+  },
+  {
+   "item": "Tuition",
+   "detail": "Not paid directly. Government scholarship holders may be exempt from the higher 'differentiated' fees at public institutions; awardees must confirm with their institution."
+  },
+  {
+   "item": "Visa",
+   "detail": "Visa fee exemption when applying from India, plus exemption from Campus France procedure fees."
+  },
+  {
+   "item": "Housing",
+   "detail": "Help finding affordable housing through Campus France, with priority access to CROUS student residences, subject to availability."
+  },
+  {
+   "item": "Insurance",
+   "detail": "Student social security plus additional health insurance (mutuelle)."
+  },
+  {
+   "item": "Meals",
+   "detail": "University restaurant meals at €1."
+  },
+  {
+   "item": "Travel",
+   "detail": "Not covered: travel from India to France and within France is excluded."
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "No minimum CGPA or percentage stated. Must be enrolled in, or have completed, studies at an Indian higher-education institution."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required. An employment or internship record can be uploaded if available."
+  },
+  {
+   "item": "Language",
+   "detail": "French is not mandatory for the scholarship (an asset). The chosen course may require French, e.g. CNAM-ENJMIN asks for French B2."
+  },
+  {
+   "item": "Age",
+   "detail": "30 years old or younger at the time of application. Indian citizen or OCI holder."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required by the scholarship; game programmes ask for their own creative dossier or portfolio."
+  },
+  {
+   "item": "Admission",
+   "detail": "Must already have applied to a full-time Master's programme taught in France. Exchanges, internships, research projects and PhDs are not eligible; past Charpak Master awardees cannot reapply."
+  }
+ ],
+ "academic_min": "No minimum stated",
+ "above_70": false,
+ "cycle": {
+  "intake": "Autumn 2027 (2027–28)",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed (official 2025 cycle closed 28 Feb 2025; 2026 cycle reported as 30 Mar 2026)",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Apply first to a full-time Master's programme in France (through Campus France 'Études en France' where required).",
+  "When the cycle opens, fill the single online application on the Embassy of France scholarship portal.",
+  "Upload PDF/JPEG files: photo, passport first page, CV (max 2 pages), French admission letter or proof of application, transcripts and degrees, recommendation letter(s), DELF/DALF if any, work or internship proof.",
+  "If shortlisted, attend an online interview (in 2025 these ran 7–25 April).",
+  "Results are emailed (end of April in the 2025 cycle)."
+ ],
+ "programs": [
+  {
+   "institute": "CNAM-ENJMIN (Le Cnam's National School of Video Games and Interactive Media)",
+   "city": "Angoulême",
+   "course": "Master JMIN – Video Games and Digital Interactive Media (tracks: Game Design, Game Art, Sound Design, UX/UR, Game Programming, Project Management)",
+   "duration": "2 years",
+   "language": "French (year 1); Semester 3 in English",
+   "tuition": "€3,950/year for non-EU students + €105 CVEC (2026/27)",
+   "entry": "Bachelor's or equivalent at French Bac+3 level (ENIC-NARIC comparability statement if needed); French B2 proof; creative dossier; written test 27 Mar 2027; interviews 24–28 May 2027",
+   "link": "https://enjmin-en.cnam.fr/applying-to-the-master-jmin-1036413.kjsp",
+   "note": "Applications for 2027 open 16 Dec 2026 to 19 Jan 2027, 3pm (UTC+1). No application fee."
+  },
+  {
+   "institute": "CNAM-ENJMIN",
+   "city": "Angoulême / France",
+   "course": "International Master's in Video Games and Digital Interactive Media (taught in English)",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "€17,000/year (inter-institutional agreement rate)",
+   "entry": "Bachelor's or current enrolment; TOEFL iBT 80 / IELTS 6.5 / TOEIC 785 or online B2 test; creative dossier; online interview",
+   "link": "https://enjmin.cnam.fr/formations/international-master-s-degree-taught-in-english-/how-to-apply/",
+   "note": "Only open through inter-institutional agreements, not individual applications, so it is not a direct option."
+  },
+  {
+   "institute": "Université Grenoble Alpes",
+   "city": "Échirolles (Grenoble)",
+   "course": "Master Audiovisuel, Médias Interactifs Numériques, Jeux – parcours Direction de projets vidéoludiques (DPV)",
+   "duration": "2 years (120 ECTS)",
+   "language": "French and English",
+   "tuition": "Unconfirmed",
+   "entry": "Bachelor's in a compatible field; C1 French for non-French speakers; portfolio of projects and a 2-minute video; apply via MonMaster",
+   "link": "https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/subprogram-parcours-direction-de-projets-videoludiques-dpv/Parcours%20Direction%20de%20projets%20vid%C3%A9oludiques%20%20(DPV).pdf",
+   "note": "Game production and project direction; includes a long internship in the final semester."
+  },
+  {
+   "institute": "Université Lumière Lyon 2 – Gamagora",
+   "city": "Lyon",
+   "course": "Master 2 Informatique / Ingénierie du jeu vidéo (Gamagora)",
+   "duration": "1 year (Master 2 only)",
+   "language": "Unconfirmed (page in French)",
+   "tuition": "National registration fees + CVEC (amount not stated on page)",
+   "entry": "Bac+4 or Bac+5, aimed at computer science graduates; non-EU applicants in Campus France countries apply via Études en France",
+   "link": "https://www.univ-lyon2.fr/master-2-informatique-gamagora?toPdf=true",
+   "note": "Game engineering; a bachelor's alone is unlikely to meet the Bac+4 computer science entry."
+  }
+ ],
+ "fit": "Suits game makers up to age 30 who can learn French: Charpak sets no marks cut-off and shipped games help admission. France's main game Master's (ENJMIN, Grenoble) teach mostly in French at B2–C1, so plan about a year of French first. The stipend helps, but tuition and flights are self-funded.",
+ "sources": [
+  {
+   "label": "Campus France India – Charpak Master's scholarship",
+   "url": "https://inde.campusfrance.org/charpak-master-s-program"
+  },
+  {
+   "label": "Campus France India – Charpak Master (node page)",
+   "url": "https://inde.campusfrance.org/node/88"
+  },
+  {
+   "label": "Buddy4Study – Charpak Master 2026 (secondary, for 2026 deadline)",
+   "url": "https://www.buddy4study.com/scholarship/france-excellence-charpak-masters-program-2026"
+  },
+  {
+   "label": "CNAM-ENJMIN – Master JMIN overview",
+   "url": "https://enjmin.cnam.fr/master-s-degree-in-video-games-and-digital-interactive-media-1036450.kjsp"
+  },
+  {
+   "label": "CNAM-ENJMIN – How to apply to Master JMIN",
+   "url": "https://enjmin-en.cnam.fr/applying-to-the-master-jmin-1036413.kjsp"
+  },
+  {
+   "label": "CNAM-ENJMIN – International Master (English) how to apply",
+   "url": "https://enjmin.cnam.fr/formations/international-master-s-degree-taught-in-english-/how-to-apply/"
+  },
+  {
+   "label": "Université Grenoble Alpes – DPV programme sheet",
+   "url": "https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/subprogram-parcours-direction-de-projets-videoludiques-dpv/Parcours%20Direction%20de%20projets%20vid%C3%A9oludiques%20%20(DPV).pdf"
+  },
+  {
+   "label": "Université Lyon 2 – Master 2 Gamagora",
+   "url": "https://www.univ-lyon2.fr/master-2-informatique-gamagora?toPdf=true"
+  }
+ ],
+ "unconfirmed": [
+  "2027–28 Charpak Master opening and deadline dates are not yet published on official pages (official page still shows the 2025 cycle).",
+  "2026 deadline of 30 March 2026 comes from Buddy4Study, not an official page.",
+  "Whether a distance-learning university/distance degrees are accepted is not addressed.",
+  "Tuition at Université Grenoble Alpes and Lyon 2 Gamagora not stated on the pages read.",
+  "Duration of the ENJMIN English-taught International Master not stated."
+ ]
+}
