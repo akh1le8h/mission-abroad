@@ -1,0 +1,93 @@
+{
+ "id": "mx-csm-animation",
+ "track": "animation",
+ "name": "UAL Central Saint Martins MA Character Animation",
+ "country": "United Kingdom",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "2-year London MA; experience can count in exceptional cases. £20,240 a year, £5,000 off for India.",
+ "level": "MA, 2 years extended full-time (60 weeks)",
+ "funding": "Not fully funded",
+ "funding_note": "Partial only: the UAL India £5,000 Postgraduate Scholarship covers this course, judged from your course application. UAL's £10,000 international scholarship needs a 2:1 degree, so it does not fit this route.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "£20,240 a year for international students, 2027/28 entry (subject to change for 2028/29)"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "UAL India £5,000 Postgraduate Scholarship: fee reduction for offer holders with a home address in India; MA Character Animation is on its course list"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "An honours degree or equivalent; exceptionally, applicants who do not meet this may still be considered on related academic or work experience, the personal statement or a strong reference (no offer guaranteed)"
+  },
+  {
+   "item": "Experience",
+   "detail": "Related work experience used as evidence in the exceptional route"
+  },
+  {
+   "item": "Language",
+   "detail": "IELTS 6.5 overall, at least 5.5 in each skill"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Up to 10 pages including a video task: two observational life drawings and two other creative pieces"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "September 2027",
+  "opens": "Unconfirmed",
+  "deadline": "Round 2: 17 Feb 2027, 1pm GMT (Round 1 closed 1 Dec 2026)",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Prepare a 10-page portfolio with two life drawings, two creative pieces and the video task",
+  "Make the case for your experience in the personal statement and get a strong reference",
+  "Apply through UAL by 17 Feb 2027 (Round 2)",
+  "Keep a home address in India so the £5,000 India scholarship can apply"
+ ],
+ "programs": [
+  {
+   "institute": "University of the Arts London, Central Saint Martins",
+   "city": "London (King's Cross)",
+   "course": "MA Character Animation",
+   "duration": "2 years extended full-time (60 weeks)",
+   "language": "English",
+   "tuition": "£20,240 a year (international, 2027/28)",
+   "entry": "Honours degree, or exceptional cases on related experience",
+   "link": "https://www.arts.ac.uk/csm/courses/postgraduate/ma-character-animation",
+   "note": "Round 2 deadline 17 Feb 2027",
+   "photo_file": "Central Saint Martins College of Arts and Design King's Cross.jpg"
+  }
+ ],
+ "fit": "Suits experienced animators without a degree who can fund themselves: this famous London character animation MA can consider them, but fees total near £40,000, minus £5,000 for Indian residents. No full scholarship was found for this route.",
+ "sources": [
+  {
+   "label": "UAL: MA Character Animation (CSM)",
+   "url": "https://www.arts.ac.uk/csm/courses/postgraduate/ma-character-animation"
+  },
+  {
+   "label": "UAL India £5,000 Postgraduate Scholarship",
+   "url": "https://www.arts.ac.uk/study-at-ual/fees-and-funding/scholarships-search/ual-india-5,000-postgraduate-scholarship"
+  }
+ ],
+ "unconfirmed": [
+  "Fee and deadlines for 2028 entry",
+  "How many India scholarships are given",
+  "Opening date for applications"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": [
+   "Feb",
+   0
+  ]
+ }
+}

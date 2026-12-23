@@ -1,0 +1,89 @@
+{
+ "id": "mx-nfts-games",
+ "track": "games",
+ "name": "NFTS MFA Games Design and Development",
+ "country": "United Kingdom",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "2-year MFA near London; a strong portfolio can replace a degree. £27,600 a year, no international funding.",
+ "level": "Master of Fine Art (MFA), 2 years full-time",
+ "funding": "Not fully funded",
+ "funding_note": "No funding for international students: NFTS says it does not currently have any funding available to support International / EU / EEA students.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "£27,600 a year for international students (January 2027 intake; fees updated each June)"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "None for international students; NFTS points to home-country schemes and its International Funding Guide"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "NFTS will consider applicants without a degree if they have an impressive portfolio, a creative track record or an alternative qualification"
+  },
+  {
+   "item": "Experience",
+   "detail": "Games development experience welcome but not essential"
+  },
+  {
+   "item": "Language",
+   "detail": "English; NFTS links a separate visa and English requirements page (score Unconfirmed)"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Online portfolio (YouTube, shared folder or website): sketches, illustrations, animations, sample games, design documents"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "January 2027 (next: January 2028)",
+  "opens": "Unconfirmed",
+  "deadline": "Late applications accepted for January 2027; 2028 deadline Unconfirmed",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Build an online portfolio with playable games, design documents and art",
+  "Apply on the NFTS course page (applications for January 2027 are in the late stage)",
+  "Watch the page for the January 2028 deadline"
+ ],
+ "programs": [
+  {
+   "institute": "National Film and Television School (NFTS)",
+   "city": "Beaconsfield, UK",
+   "course": "Games Design and Development (MFA)",
+   "duration": "2 years full-time",
+   "language": "English",
+   "tuition": "£27,600 a year (international, Jan 2027)",
+   "entry": "No degree needed with an impressive portfolio, creative track record or alternative qualification",
+   "link": "https://nfts.co.uk/games-design-and-development",
+   "note": "In person at the Beaconsfield main campus",
+   "photo_file": "NFTS TV Studio in 2018.jpg"
+  }
+ ],
+ "fit": "Suits game makers with a strong portfolio but no degree, at one of the UK's most respected game schools. The catch is money: about £55,000 in fees over two years and no NFTS funding for Indians. No full scholarship was found for this route.",
+ "sources": [
+  {
+   "label": "NFTS: Games Design and Development",
+   "url": "https://nfts.co.uk/games-design-and-development"
+  },
+  {
+   "label": "NFTS: Scholarships and Funding",
+   "url": "https://nfts.co.uk/scholarships-and-funding"
+  }
+ ],
+ "unconfirmed": [
+  "Deadline for the January 2028 intake",
+  "English test and score",
+  "Fee for 2028 (updated each June)"
+ ],
+ "plan": {
+  "start": "Jan",
+  "open": null,
+  "close": null
+ }
+}

@@ -272,7 +272,9 @@ def ids(prefix):
     return sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(ROOT, "data", prefix + "*.json")))
 
 def routes(track, kinds):
-    return [s for s in ids("route-") if track in (read(s).get("tracks") or []) and read(s).get("kind") in kinds]
+    studios = json.load(open(os.path.join(ROOT, "data", "route-studios.json"), encoding="utf-8"))
+    return [s for s in ids("route-") if read(s).get("kind") in kinds and
+            (track in (read(s).get("tracks") or []) or (studios.get(s) or {}).get(track))]
 
 def gen(kinds):
     return [s for s in ids("gen-") if read(s).get("kind") in kinds]
@@ -281,19 +283,21 @@ GAME_PICKS = [s for s, _, _ in PICKS]
 GAME_EXTRAS = [s for s, _, _ in EXTRAS if s != "extra-mext-stc"]
 GAME_EXP = [s for s, _, _, _ in EXPERIENCE]
 TRACKS = [
-    dict(id="games", title="Game Design & Dev", prefix=None, masters="nodeg-masters-by-experience", groups=[
+    dict(id="games", title="Game Design & Dev", prefix=None, masters=None, groups=[
         ("Focused", GAME_PICKS),
         ("Experience & training", GAME_EXP + routes("games", ["Traineeship"])),
+        ("Master's on experience", [s for s in ids("mx-") if read(s).get("track") == "games"]),
         ("Work abroad", routes("games", ["Job + visa"])),
         ("Travel grants", routes("games", ["Travel grant"])),
         ("Also worth a look", GAME_EXTRAS)]),
-    dict(id="animation", title="Animation", prefix="anim-", masters="anim-masters-by-experience", groups=[
+    dict(id="animation", title="Animation", prefix="anim-", masters=None, groups=[
         ("Focused", ["extra-reanima", "stipendium-hungaricum", "chevening", "daad-design", "goi-ies", "charpak", "mext", "moe-taiwan", "italy-dsu"]),
         ("Experience & training", ["extra-mext-stc", "nodeg-germany-ausbildung"] + ids("animexp-") +
-         ["nodeg-solitude-fellowship", "nodeg-tokas", "nodeg-delfina-india"] + routes("animation", ["Traineeship"])),
+         ["nodeg-solitude-fellowship", "nodeg-tokas"] + routes("animation", ["Traineeship"])),
+        ("Master's on experience", [s for s in ids("mx-") if read(s).get("track") == "animation"]),
         ("Work abroad", routes("animation", ["Job + visa"])),
         ("Travel grants", routes("animation", ["Travel grant"])),
-        ("Also worth a look", ["extra-digicrea", "extra-csc-china", "extra-commonwealth-masters", "inlaks"])]),
+        ("Also worth a look", ["extra-csc-china", "extra-commonwealth-masters", "inlaks"])]),
     dict(id="mba", title="MBA", prefix="mba-", masters=None, groups=[
         ("Focused", ["chevening", "mba-new-erasmus-mundus", "stipendium-hungaricum", "goi-ies", "charpak", "moe-taiwan", "mext", "italy-dsu"]),
         ("Also worth a look", ["mba-new-daad-epos", "mba-new-adb-jsp", "mba-new-mext-ylp", "extra-csc-china", "extra-commonwealth-masters"])]),
@@ -309,12 +313,80 @@ TRACKS = [
 KIND_FOR = {"extra-mext-stc": "Training", "nodeg-mext-kosen": "Training", "nodeg-germany-ausbildung": "Apprenticeship",
             "nodeg-solitude-fellowship": "Residency", "nodeg-tokas": "Residency", "nodeg-delfina-india": "Residency"}
 
+STUDIOS = read("route-studios")
+HOSTS = read("hosts")
+# Programmes dropped from the Animation track because they aren't animation courses.
+ANIM_DROP = ["Trinity College Dublin", "Politecnico di Torino", "Southern Taiwan University", "RUFA", "Chienkuo",
+             "Hungarian University of Agricu"]
+UNVERIFIED = {"gen-at-whv", "route-animation-sans-frontieres", "animexp-taw-pair"}
+SELF_FUNDED = {"mx-nfts-games", "mx-nfts-animation", "mx-filmakademie", "mx-gobelins"}
+FLAG_FOR = {"inlaks": "in", "nodeg-delfina-india": "gb", "extra-commonwealth-masters": "gb", "gen-unv": "un",
+            "gen-oyw": "jp", "gen-asefyls": "eu", "erasmus-replay": "eu", "extra-reanima": "eu", "extra-digicrea": "eu",
+            "mba-new-erasmus-mundus": "eu", "psy-new-spot": "eu", "psy-new-wopp": "eu", "mba-new-adb-jsp": "jp",
+            "route-animation-sans-frontieres": "eu", "route-wigi-get-in-the-game": "us", "route-xsolla-scholarship": "us",
+            "gen-commonwealth-startup": "gb", "extra-brunei-bdgs": "bn", "extra-csc-china": "cn", "italy-dsu": "it"}
+CODES = [("Hungary", "hu"), ("United Kingdom", "gb"), ("UK", "gb"), ("Italy", "it"), ("Germany", "de"), ("Ireland", "ie"),
+         ("France", "fr"), ("Taiwan", "tw"), ("Japan", "jp"), ("China", "cn"), ("Brunei", "bn"), ("Netherlands", "nl"),
+         ("Sweden", "se"), ("Finland", "fi"), ("Canada", "ca"), ("Australia", "au"), ("Austria", "at"),
+         ("United States", "us"), ("Denmark", "dk"), ("Spain", "es"), ("Portugal", "pt"), ("India", "in"), ("Europe", "eu")]
+
+def flag_for(stem, d):
+    if stem in FLAG_FOR:
+        return FLAG_FOR[stem]
+    c = d.get("country", "") + " " + d.get("region_label", "")
+    for k, v in CODES:
+        if k in c:
+            return v
+    return "un"
+
+def badge_for(stem, d):
+    f = (d.get("funding") or "").lower()
+    if stem in SELF_FUNDED:
+        return "Self-funded"
+    if stem in UNVERIFIED:
+        return "Unverified"
+    if f.startswith("paid"):
+        return "Paid"
+    if f.startswith("fully"):
+        return "Fully Funded"
+    return "Partially Funded"
+
+def fix_programs(progs):
+    out = []
+    for pr in progs:
+        pr = dict(pr)
+        pr["photo"] = photo_for(pr.get("institute", ""), pr.pop("photo_file", None))
+        out.append(deep_inr(pr))
+    return out
+
 def make_for(track, stem, title):
     pre = track["prefix"]
-    # items native to a track (new/route/gen/animexp) never take an overlay
-    if any(stem.startswith(x) for x in ("mba-new-", "psy-new-", "route-", "gen-", "animexp-")):
-        return make(stem, title, None, KIND_FOR.get(stem))
-    return make(stem, title, pre, KIND_FOR.get(stem))
+    tid = track["id"]
+    # items native to a track (new/route/gen/animexp/mx) never take an overlay
+    if any(stem.startswith(x) for x in ("mba-new-", "psy-new-", "route-", "gen-", "animexp-", "mx-")):
+        d = make(stem, title, None, KIND_FOR.get(stem))
+    else:
+        d = make(stem, title, pre, KIND_FOR.get(stem))
+    if not d:
+        return None
+    if stem.startswith("route-") and stem in STUDIOS:
+        studios = STUDIOS[stem].get(tid) or []
+        if not studios:
+            return None
+        d["programs"] = fix_programs(studios)
+    if stem in HOSTS and HOSTS[stem].get(tid):
+        d["programs"] = fix_programs(HOSTS[stem][tid])
+    if tid == "animation":
+        add = os.path.join(ROOT, "data", "animadd-" + stem + ".json")
+        if os.path.exists(add):
+            a = read("animadd-" + stem)
+            d["programs"] += fix_programs(a.get("programs", []))
+            d["sources"] += a.get("sources", [])
+            d["unconfirmed"] += [u for u in a.get("unconfirmed", []) if u]
+        d["programs"] = [p for p in d["programs"] if not any(x in p.get("institute", "") for x in ANIM_DROP)]
+    d["badge"] = badge_for(stem, d)
+    d["flag"] = flag_for(stem, d)
+    return d
 
 out = []
 for t in TRACKS:

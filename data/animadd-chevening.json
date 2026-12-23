@@ -1,0 +1,86 @@
+{
+  "id": "chevening",
+  "programs": [
+    {
+      "institute": "Royal College of Art",
+      "city": "London (White City)",
+      "course": "MA Animation",
+      "duration": "1 year full-time (180 credits)",
+      "language": "English",
+      "tuition": "Unconfirmed",
+      "entry": "Portfolio of up to 3 animation/moving-image projects, 2-min video statement, IELTS 6.5 (6.0 writing)",
+      "link": "https://rca.ac.uk/study/programme-finder/animation-ma/",
+      "note": "Selection on merit via portfolio; programme page seen was for an earlier intake, so check current fees and deadline. RCA also lists a GBP 7,000 international scholarship for some countries.",
+      "photo_file": "Darwin Building Entrance, Royal College of Art, Jay Mews.jpg"
+    },
+    {
+      "institute": "Teesside University",
+      "city": "Middlesbrough",
+      "course": "MA 2D Animation and Stop Motion",
+      "duration": "1 year (Sept start) or 16 months (Jan start)",
+      "language": "English",
+      "tuition": "GBP 17,000 per year (international, 2026-27)",
+      "entry": "UK 2:2 honours in animation or equivalent; other degrees considered with a strong creative portfolio; English requirement",
+      "link": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_2d_animation_and_stop_motion.cfm",
+      "note": "Hand-drawn 2D and stop-motion focus; January and September intakes.",
+      "photo_file": null
+    },
+    {
+      "institute": "Ulster University (Belfast School of Art)",
+      "city": "Belfast",
+      "course": "MA Animation",
+      "duration": "12 months full-time (three semesters, 180 credits)",
+      "language": "English",
+      "tuition": "Unconfirmed",
+      "entry": "At least a 2:2 honours degree or equivalent; portfolio/showreel, proposal and interview; IELTS 6.0 (no band below 5.5)",
+      "link": "https://ulster.ac.uk/courses/202526/animation-37005",
+      "note": "Also runs part-time; the official page seen was for 2025/26 and said fees would be announced.",
+      "photo_file": null
+    },
+    {
+      "institute": "Kingston University (Kingston School of Art)",
+      "city": "Kingston upon Thames, London",
+      "course": "Computer Animation MA",
+      "duration": "12 months full-time (24 months with placement)",
+      "language": "English",
+      "tuition": "GBP 18,300 (2026/27) / GBP 21,500 (2027/28), international full-time",
+      "entry": "Typically 2:2 or higher in animation or a related subject with substantial 3D content; portfolio may be requested; IELTS/TOEFL",
+      "link": "https://kingston.ac.uk/postgraduate-course/computer-animation-ma",
+      "note": "3D character animation focus; January and September starts. Duration read on Prospects (12 months); for scholarships that fund one year only, choose the version without placement.",
+      "photo_file": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "RCA MA Animation",
+      "url": "https://rca.ac.uk/study/programme-finder/animation-ma/"
+    },
+    {
+      "label": "Teesside MA 2D Animation and Stop Motion",
+      "url": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_2d_animation_and_stop_motion.cfm"
+    },
+    {
+      "label": "Ulster MA Animation",
+      "url": "https://ulster.ac.uk/courses/202526/animation-37005"
+    },
+    {
+      "label": "Ulster MA Animation (QS listing, 12 months)",
+      "url": "https://www.topuniversities.com/node/4162506"
+    },
+    {
+      "label": "Kingston Computer Animation MA",
+      "url": "https://kingston.ac.uk/postgraduate-course/computer-animation-ma"
+    },
+    {
+      "label": "Kingston Computer Animation (Prospects, duration)",
+      "url": "https://www.prospects.ac.uk/universities/kingston-university-3802/3d-design-10806/courses/computer-animation-41854"
+    }
+  ],
+  "unconfirmed": [
+    "RCA MA Animation tuition (fee table not shown on the page read)",
+    "Ulster MA Animation 2026/27 international fee",
+    "Edinburgh College of Art Animation is a 21-month MFA, so it does not fit Chevening's 1-year rule (excluded)",
+    "Staffordshire MA Animation: official course page could not be read, not added",
+    "Kingston Animation MA (separate from Computer Animation) duration not stated on its page, not added"
+  ]
+}

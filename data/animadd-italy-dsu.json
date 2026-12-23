@@ -1,0 +1,70 @@
+{
+  "id": "italy-dsu",
+  "programs": [
+    {
+      "institute": "Centro Sperimentale di Cinematografia (Scuola Nazionale di Cinema), Piedmont office",
+      "city": "Turin",
+      "course": "Corso di Animazione (three-year animation course)",
+      "duration": "3 years",
+      "language": "Italian (good Italian and English tested at selection)",
+      "tuition": "EUR 3,000 per year (2025-28 call) + EUR 60 application fee",
+      "entry": "Secondary-school diploma; portfolio (20-30 pages), CV in Italian, motivation letter; propaedeutic seminar; 20 places",
+      "link": "https://www.fondazionecsc.it/en/corso/corso-di-animazione/",
+      "note": "Italy's national film school animation course; foreign candidates allowed. Awards a CSC diploma, not a university degree. The call does not mention regional DSU grants, so DSU eligibility is not confirmed.",
+      "photo_file": null
+    },
+    {
+      "institute": "RUFA - Rome University of Fine Arts",
+      "city": "Rome",
+      "course": "Computer Animation and Visual Effects (Diploma accademico di II livello, Master of Arts)",
+      "duration": "2 years (120 ECTS)",
+      "language": "Italian (B2 Italian required)",
+      "tuition": "EUR 12,800 per year for non-EU students + EUR 1,200 enrolment fee + EUR 140 regional DSU tax",
+      "entry": "First-cycle degree valid in Italy; portfolio; B2 Italian; motivational interview",
+      "link": "https://www.unirufa.it/en/educational-offer/master-of-arts/computer-animation-and-visual-effect/",
+      "note": "Private academy legally recognised by MUR; Master-equivalent II-level diploma. Tuition is high; check whether DiSCo Lazio grants cover living costs here.",
+      "photo_file": null
+    },
+    {
+      "institute": "Politecnico di Torino",
+      "city": "Turin",
+      "course": "Master's degree in Cinema and Digital Media Engineering (LM-32)",
+      "duration": "2 years (Unconfirmed on page read)",
+      "language": "Italian",
+      "tuition": "Unconfirmed",
+      "entry": "Admission requirements evaluated (engineering/computing background expected); uncapped enrolment",
+      "link": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering",
+      "note": "Technical route: 2D/3D computer graphics, computer animation, VR, special effects and post-production. Public university, so EDISU Piemonte DSU applies; needs an engineering-type bachelor's.",
+      "photo_file": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CSC Corso di Animazione",
+      "url": "https://www.fondazionecsc.it/en/corso/corso-di-animazione/"
+    },
+    {
+      "label": "CSC selection call 2025-28",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    },
+    {
+      "label": "RUFA Computer Animation and Visual Effects",
+      "url": "https://www.unirufa.it/en/educational-offer/master-of-arts/computer-animation-and-visual-effect/"
+    },
+    {
+      "label": "RUFA fees brochure (Italian)",
+      "url": "https://unirufa.it/wp-content/uploads/2024/11/RUFA_COMPUTERANIMATIONANDVISUALEFFECTS_ITA-.pdf"
+    },
+    {
+      "label": "Politecnico di Torino Cinema and Digital Media Engineering",
+      "url": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering"
+    }
+  ],
+  "unconfirmed": [
+    "Whether CSC Animazione students can receive regional DSU grants",
+    "Whether DiSCo Lazio grants apply to RUFA students",
+    "Politecnico di Torino duration and non-EU fees",
+    "ABA Roma and ABA Macerata: no animation-named course (animation only as single modules)",
+    "Brera, Venice, Naples, Turin (Albertina) Accademie: no animation II-level diploma found"
+  ]
+}

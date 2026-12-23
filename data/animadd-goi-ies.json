@@ -1,0 +1,28 @@
+{
+  "id": "goi-ies",
+  "programs": [],
+  "sources": [
+    {
+      "label": "IADT MA Animation (gradireland)",
+      "url": "https://gradireland.com/courses/animation-163064"
+    },
+    {
+      "label": "IADT MA 3D Animation (Sheridan pathway)",
+      "url": "https://iadt.ie/?p=18748"
+    },
+    {
+      "label": "DkIT MSc Computer Animation Production",
+      "url": "https://www.dkit.ie/courses/msc-in-computing-in-computer-animation"
+    },
+    {
+      "label": "ATU BA (Hons) Animation add-on",
+      "url": "https://www.atu.ie/courses/bachelor-of-arts-honours-add-on-animation"
+    }
+  ],
+  "unconfirmed": [
+    "No additional full-time animation Master's found in Ireland beyond IADT MA Animation (already listed)",
+    "IADT MA 3D Animation is open only to Sheridan College graduates and 'not offered in its entirety' (excluded)",
+    "DkIT MSc in Computing in Computer Animation Production is part-time and online (not usable on a study visa; excluded)",
+    "ATU Letterkenny BA (Hons) Animation add-on is a 1-year Level 8 top-up for Level 7 holders, not a Master's (excluded)"
+  ]
+}

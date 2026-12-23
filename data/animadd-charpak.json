@@ -1,0 +1,50 @@
+{
+  "id": "charpak",
+  "programs": [
+    {
+      "institute": "Université Toulouse - Jean Jaurès (with ISCID)",
+      "city": "Montauban",
+      "course": "Master Design, parcours Cinéma d'animation",
+      "duration": "2 years (M1 + M2, bac+5)",
+      "language": "French",
+      "tuition": "Unconfirmed",
+      "entry": "Bac+3 (180 ECTS), especially art/design; non-EU applicants apply through Études en France",
+      "link": "https://formations.univ-toulouse.fr/plugins/odf-web/www/_content/subprogram-cdmfr-fruai0311383kds04ma_791m10-fr/MASTER%20Design%20_%20parcours%20Cin%C3%A9ma%20d'animation.pdf",
+      "note": "Public university Master: storyboard, character design, animatics, production and a research thesis, with internships. Public-university fees are low but the exact figure was not on the page.",
+      "photo_file": null
+    },
+    {
+      "institute": "UPHF (Université Polytechnique Hauts-de-France) with PIKTURA (Institut catholique de Lille)",
+      "city": "Lille area (campus Unconfirmed)",
+      "course": "Master Création Numérique, parcours Réalisateur numérique (2D or 3D animation option)",
+      "duration": "2 years",
+      "language": "French (Unconfirmed)",
+      "tuition": "EUR 9,000 tuition + EUR 782 other fees",
+      "entry": "Bac+3 / 180 ECTS; non-related degrees via portfolio and interview; apply via Mon Master or piktura.fr",
+      "link": "https://univ.univ-catholille.fr/en/formation/master-realisateur-numerique-scenarisation-realisation-transmedia-2-options-2d-ou-3d-0",
+      "note": "State Master's degree awarded by UPHF, taught with a private school, so tuition is high; check whether Charpak covers fees at this institution.",
+      "photo_file": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Toulouse Jean Jaurès Master Design Cinéma d'animation (programme PDF)",
+      "url": "https://formations.univ-toulouse.fr/plugins/odf-web/www/_content/subprogram-cdmfr-fruai0311383kds04ma_791m10-fr/MASTER%20Design%20_%20parcours%20Cin%C3%A9ma%20d'animation.pdf"
+    },
+    {
+      "label": "UPHF/PIKTURA Master Réalisateur numérique",
+      "url": "https://univ.univ-catholille.fr/en/formation/master-realisateur-numerique-scenarisation-realisation-transmedia-2-options-2d-ou-3d-0"
+    },
+    {
+      "label": "Campus France guide: video games and animation",
+      "url": "https://taiwan.campusfrance.org/system/files/medias/documents/2024-10/NO.38__%EF%BC%882024.01%EF%BC%89jeux_video_cinema_animation_en.pdf"
+    }
+  ],
+  "unconfirmed": [
+    "Toulouse Jean Jaurès tuition for non-EU students",
+    "Whether Charpak tuition support applies at the UPHF/PIKTURA programme",
+    "La Poudrière (Valence) awards a school certificate, not a Master's (not added)",
+    "ESAD Amiens DNSEP animation (Master-level, public art school): official page not reached, not added",
+    "MoPA, Gobelins professional titles, ESMA, Isart: RNCP titles at private schools, not Master's degrees (not added)"
+  ]
+}

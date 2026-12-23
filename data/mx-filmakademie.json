@@ -1,0 +1,92 @@
+{
+ "id": "mx-filmakademie",
+ "track": "animation",
+ "name": "Filmakademie Baden-Württemberg Animation (Diploma, project studies)",
+ "country": "Germany",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "Ludwigsburg: talent test instead of Abitur, direct entry to English project studies. €1,500 a semester.",
+ "level": "Filmakademie Diploma (not a Master's degree); lateral entry into project studies",
+ "funding": "Not fully funded",
+ "funding_note": "Very low fees rather than a scholarship. The application page lists no scholarships.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "€1,500 per semester for non-EU residents"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "None listed on the application page"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Without a university entrance qualification you can prove specific artistic proficiency in a test; applicants with sufficient qualifications can enter project studies without the basic studies"
+  },
+  {
+   "item": "Experience",
+   "detail": "Evidence of qualification (work, films) needed for direct entry to project studies"
+  },
+  {
+   "item": "Language",
+   "detail": "Project and postgraduate studies mainly in English; basic studies mostly in German"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Required with the application (content Unconfirmed)"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "Unconfirmed",
+  "opens": "January 2027",
+  "deadline": "15 February 2027",
+  "status": "Opens soon"
+ },
+ "how_to_apply": [
+  "Prepare a portfolio and showreel that prove professional-level skill",
+  "Apply for project studies when the portal opens in January 2027",
+  "Submit by 15 February",
+  "Sit the artistic proficiency test if you have no school-leaving qualification accepted in Germany"
+ ],
+ "programs": [
+  {
+   "institute": "Filmakademie Baden-Württemberg, Animationsinstitut",
+   "city": "Ludwigsburg, Germany",
+   "course": "Animation, project studies (lateral entry)",
+   "duration": "About 2.5 years of project studies",
+   "language": "English (project studies)",
+   "tuition": "€1,500 per semester (non-EU)",
+   "entry": "Artistic proficiency test instead of Abitur; direct entry with sufficient qualifications",
+   "link": "https://animationsinstitut.de/en/studies/application",
+   "note": "Ends in the Filmakademie diploma",
+   "photo_file": "Filmakademie Ludwigsburg DSC 3579.JPG"
+  }
+ ],
+ "fit": "Suits talented animators without standard school-leaving qualifications, through an artistic proficiency test, at one of Europe's leading animation schools for about €3,000 a year. It awards a diploma rather than a Master's, living money for Germany is needed, and no scholarship was found.",
+ "sources": [
+  {
+   "label": "Animationsinstitut: Application",
+   "url": "https://animationsinstitut.de/en/studies/application"
+  }
+ ],
+ "unconfirmed": [
+  "Start month of studies",
+  "Portfolio contents for project studies",
+  "Whether the diploma is treated as a Master's equivalent abroad"
+ ],
+ "plan": {
+  "start": "Oct",
+  "open": [
+   "Jan",
+   0
+  ],
+  "close": [
+   "Feb",
+   0
+  ]
+ }
+}

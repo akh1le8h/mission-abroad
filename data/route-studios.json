@@ -1,0 +1,751 @@
+{
+  "route-uk-skilled-worker": {
+    "games": [
+      {
+        "institute": "Creative Assembly (SEGA)",
+        "city": "Horsham",
+        "course": "Programmers, designers, artists, QA; traineeships",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: wants applications 'from all over the world'; 'we work hard to support you through the working visa application process' and provides 'visa and relocation assistance'. Traineeships are open worldwide.",
+        "link": "https://www.creative-assembly.com/careers",
+        "note": "Strongest visa statement among UK game studios checked (official FAQ).",
+        "photo_file": null
+      },
+      {
+        "institute": "Sumo Digital",
+        "city": "Sheffield (HQ) and other UK studios",
+        "course": "Programmers, designers, artists, QA",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Official careers page lists 'relocation packages'. A (now closed) Global Mobility Manager advert listed 'Visa Sponsorship' and 'Relocation Support to the UK' as benefits.",
+        "link": "https://sumo-digital.com/careers",
+        "note": "Visa sponsorship mentioned only in a closed job advert (seen via Hitmarker), not on the careers page itself.",
+        "photo_file": null
+      },
+      {
+        "institute": "Playground Games (Xbox)",
+        "city": "Royal Leamington Spa",
+        "course": "Engineers, designers, artists, producers",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "An official job page says 'Relocation assistance is available if required'. Visa sponsorship not stated.",
+        "link": "https://playground-games.com/careers/oA4LyfwH",
+        "note": "Visa stance not stated; relocation help stated on one listing.",
+        "photo_file": null
+      },
+      {
+        "institute": "Splash Damage",
+        "city": "Bromley (London)",
+        "course": "Programmers, designers, artists, animators",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "A past (closed) job advert offered 'Bespoke VISA and relocation packages for you and your family'. Current benefits page does not mention visas.",
+        "link": "https://careers.splashdamage.com/benefits",
+        "note": "Check each current listing; visa support seen only on a closed advert.",
+        "photo_file": null
+      },
+      {
+        "institute": "Rockstar North (Rockstar Games)",
+        "city": "Edinburgh",
+        "course": "Programmers, artists, designers, animators",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated. A London listing only asks for details of UK work eligibility.",
+        "link": "https://job-boards.greenhouse.io/rockstargames",
+        "note": "Visa stance not stated.",
+        "photo_file": "Rockstar_North_HQ,_Edinburgh,_Scotland.jpg"
+      }
+    ],
+    "animation": [
+      {
+        "institute": "Cinesite",
+        "city": "London",
+        "course": "VFX and feature animation artists, TDs",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: you may apply if you need a visa and should say so; 'you'll need an advanced degree or several years of applicable work experience to be eligible' for most visas.",
+        "link": "https://cinesite.com/?p=4534",
+        "note": "Also has Montréal and Vancouver studios.",
+        "photo_file": null
+      },
+      {
+        "institute": "Framestore",
+        "city": "London",
+        "course": "VFX, animation, art and pipeline roles",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Some listings say: 'we cannot provide VISAs or UK relocation so please only apply if you are already able to work in the UK.' Stance varies by role.",
+        "link": "https://framestore.recruitee.com/internal-jobs",
+        "note": "At least one London role explicitly offers no visa; check each advert.",
+        "photo_file": null
+      },
+      {
+        "institute": "DNEG",
+        "city": "London",
+        "course": "VFX and animation artists, TDs, production",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated on the careers page.",
+        "link": "https://www.dneg.com/careers",
+        "note": "Visa stance not stated. Has studios in London, Vancouver, Montréal, Toronto and India.",
+        "photo_file": null
+      },
+      {
+        "institute": "Aardman",
+        "city": "Bristol",
+        "course": "Animators, riggers, VFX, lighting; trainee and intern roles",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated on the careers page.",
+        "link": "https://aardman.com/careers",
+        "note": "Visa stance not stated.",
+        "photo_file": "Aardman_Animation,_Bristol,_Headquarters.jpg"
+      },
+      {
+        "institute": "Blue Zoo Animation Studio",
+        "city": "London",
+        "course": "3D (Blender) animators, lighting/compositing, designers",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Adverts seen ask that the candidate 'be based in the UK and will require the right to work in the UK'.",
+        "link": "https://huntukvisasponsors.com/company/blue-zoo-productions-ltd-nbi7qw25rybl",
+        "note": "No visa sponsorship offered in adverts seen; official careers page not checked.",
+        "photo_file": null
+      }
+    ]
+  },
+  "route-nl-highly-skilled-migrant": {
+    "games": [
+      {
+        "institute": "Guerrilla (PlayStation Studios)",
+        "city": "Amsterdam",
+        "course": "Programmers, designers, artists, animators, producers",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Relocation page: helps with 'immigration and visa/permits', a Tax Consultant helps apply for the 30% ruling, a tax-free relocation allowance, and two months in a fully paid central Amsterdam apartment.",
+        "link": "https://guerrilla-games.com/join/relocation",
+        "note": "Strongest relocation package found in the Netherlands.",
+        "photo_file": null
+      },
+      {
+        "institute": "Nixxes Software (PlayStation Studios)",
+        "city": "Utrecht",
+        "course": "Programmers (graphics, optimization, online), producers; internships",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.nixxes.com/job/online-programmer",
+        "note": "Visa stance not stated. Listing checked had expired.",
+        "photo_file": null
+      },
+      {
+        "institute": "Triumph Studios (Paradox)",
+        "city": "Delft",
+        "course": "C++ gameplay/engine/tools programmers; design and art internships",
+        "duration": "Permanent",
+        "language": "English (applications in English)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://career.paradoxplaza.com/jobs/5654882-c-gameplay-programmer",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      }
+    ],
+    "animation": [
+      {
+        "institute": "Submarine",
+        "city": "Amsterdam",
+        "course": "2D/3D animators, Blender generalists, pipeline, production; internships",
+        "duration": "Project-based / contract",
+        "language": "English and/or Dutch (internships)",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: non-EU citizens 'may require a visa, a work- and/or residence permit'; for projects over 90 days you need both. Says 'we attract crew from all over the world' and points to the IND site.",
+        "link": "https://submarine.nl/careers/",
+        "note": "Mostly project-based work; sponsorship not explicitly promised.",
+        "photo_file": null
+      },
+      {
+        "institute": "Guerrilla (animation roles)",
+        "city": "Amsterdam",
+        "course": "Gameplay and cinematic animators, animation interns",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Same relocation package as its game roles: immigration and visa/permit help, 30% ruling support, relocation allowance, two months' housing.",
+        "link": "https://guerrilla-games.com/join/relocation",
+        "note": "Game studio, listed here because it hires animators.",
+        "photo_file": null
+      },
+      {
+        "institute": "Ka-Ching Cartoons",
+        "city": "The Hague",
+        "course": "Unconfirmed",
+        "duration": "Unconfirmed",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://see-nl.com/artikel/20210608-catching-up-with-ka-ching-cartoons",
+        "note": "Official careers page not found; link is a profile article. Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Polder Animation",
+        "city": "Amsterdam",
+        "course": "Unconfirmed",
+        "duration": "Unconfirmed",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://dutchculture.nl/en/location/polder-animation?page=1",
+        "note": "Official careers page not found; link is a profile page. Visa stance not stated.",
+        "photo_file": null
+      }
+    ]
+  },
+  "route-de-bluecard-it": {
+    "games": [
+      {
+        "institute": "InnoGames",
+        "city": "Hamburg",
+        "course": "Programmers, game designers, artists; IT apprenticeship",
+        "duration": "Permanent",
+        "language": "English (company language); free German lessons for 12 months",
+        "tuition": "Salary paid",
+        "entry": "Careers page: '30% of our colleagues came to us from outside Germany'; relocation support covers 'Work permit and registration with the local authorities'.",
+        "link": "https://www.innogames.com/career/",
+        "note": "Visas not named, but work-permit help is.",
+        "photo_file": null
+      },
+      {
+        "institute": "Crytek",
+        "city": "Frankfurt",
+        "course": "Programmers, designers, artists, technical animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed; German courses offered",
+        "tuition": "Salary paid",
+        "entry": "Job listing: 'relocation budget and full coverage of flights', 'extensive assistance with visa, work permits', and a furnished company apartment for the first three months.",
+        "link": "https://jobs.lever.co/crytek/f9696ab2-0738-4c5d-bb7f-a09dd1a47624",
+        "note": "Statement taken from one listing (Junior Technical Animator).",
+        "photo_file": null
+      },
+      {
+        "institute": "Wooga",
+        "city": "Berlin",
+        "course": "Game designers, engineers, artists, product roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed; free German classes",
+        "tuition": "Salary paid",
+        "entry": "Benefits page: 'We support relocation for you and your family', 'We will support your VISA application (when applicable)', plus a relocation allowance.",
+        "link": "https://www.wooga.com/jobs/benefits",
+        "note": "Staff from over 50 nations.",
+        "photo_file": null
+      },
+      {
+        "institute": "YAGER",
+        "city": "Berlin",
+        "course": "Directors, designers, artists, engineers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Job listing: 'We offer relocation packages and budgets, provide temporary accommodation, administrative support'. Visas not mentioned.",
+        "link": "https://yager.jobs.personio.de/job/2525486",
+        "note": "Visa stance not stated; relocation stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Ubisoft Blue Byte (Düsseldorf, Mainz, Berlin)",
+        "city": "Düsseldorf / Mainz / Berlin",
+        "course": "Programmers, designers, artists",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://bluebyte.ubisoft.com/en/jobs",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      }
+    ],
+    "animation": []
+  },
+  "route-fi-specialist": {
+    "games": [
+      {
+        "institute": "Remedy Entertainment",
+        "city": "Espoo (Helsinki area)",
+        "course": "Programmers, designers, artists, writers",
+        "duration": "Permanent",
+        "language": "Unconfirmed; optional Finnish classes",
+        "tuition": "Salary paid",
+        "entry": "Careers page: relocation agent, up to 3 weeks' temporary housing when moving from abroad, an annual flight home if relocated, and a spouse programme. Visas/work permits not mentioned.",
+        "link": "https://www.remedygames.com/careers",
+        "note": "Relocation stated; visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Supercell",
+        "city": "Helsinki",
+        "course": "Engineers, game artists, designers, product roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Joining page: Relocation and Global Mobility teams help 'you and your family relocate'; onsite interview travel covered. Visas not mentioned.",
+        "link": "https://supercell.com/en/careers/joining-supercell",
+        "note": "Relocation stated; visa stance not stated.",
+        "photo_file": "Supercell_head_office_in_February_2024.jpg"
+      },
+      {
+        "institute": "Housemarque (PlayStation Studios)",
+        "city": "Helsinki",
+        "course": "Programmers, artists, riggers, designers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Careers page: 'Tailored immigration and relocation package'; 'we'll help you with everything from applying for the work permit', including spouse and kids.",
+        "link": "https://housemarque.com/careers",
+        "note": "Work-permit help explicitly stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Rovio",
+        "city": "Espoo",
+        "course": "Game designers, developers, artists, product roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Rovio article (Aug 2023): relocation services 'extend to assisting with all immigration and visa-related matters for incoming employees'.",
+        "link": "https://www.rovio.com/articles/navigating-relocation-how-rovio-supports-employees-moving-across-the-globe/",
+        "note": "Article describes support for senior hires; 2023 source.",
+        "photo_file": "Rovio_Entertainment_hdqtrs_(2016_–)_Keilaranta_7_Espoo.jpg"
+      },
+      {
+        "institute": "Small Giant Games",
+        "city": "Helsinki",
+        "course": "Game developers, artists, product roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.smallgiantgames.com/careers",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      }
+    ],
+    "animation": [
+      {
+        "institute": "Gigglebug Entertainment",
+        "city": "Helsinki (also Gran Canaria)",
+        "course": "2D/3D animation artists, layout/BG, animatic editors; trainees",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Jobs page: 'Relocating to Finland or to Gran Canaria' with up to 2 weeks' accommodation and 'A person to help you with your permits, taxes, banking'.",
+        "link": "https://gigglebugentertainment.com/jobs/",
+        "note": "Permit help stated; visas not named.",
+        "photo_file": null
+      },
+      {
+        "institute": "Housemarque (animation roles)",
+        "city": "Helsinki",
+        "course": "Technical riggers, gameplay animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Same package as its game roles: immigration and relocation package and work-permit help.",
+        "link": "https://housemarque.com/careers",
+        "note": "Game studio, listed here because it hires riggers and animators.",
+        "photo_file": null
+      },
+      {
+        "institute": "Anima Vitae",
+        "city": "Helsinki",
+        "course": "Unconfirmed",
+        "duration": "Unconfirmed",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.anima.fi",
+        "note": "Moominvalley studio; current hiring status unconfirmed. Visa stance not stated.",
+        "photo_file": null
+      }
+    ]
+  },
+  "route-se-work-permit": {
+    "games": [
+      {
+        "institute": "Massive Entertainment (Ubisoft)",
+        "city": "Malmö",
+        "course": "Programmers, designers, artists, animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed; Swedish classes for movers",
+        "tuition": "Salary paid",
+        "entry": "Living-in-Sweden page: helps with the 'work permit application', relocation guidance, tax and social insurance, and a partner community.",
+        "link": "https://massive.se/career/living-in-sweden",
+        "note": "Work-permit help explicitly stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "DICE (Electronic Arts)",
+        "city": "Stockholm",
+        "course": "Engineers, designers, artists; internships",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Welcome page: 'EA has a Global Mobility team that is responsible for all aspects of relocation, tax, and immigration issues' and 'several relocation packages'.",
+        "link": "https://www.dice.se/valkommen-till-sverige",
+        "note": "Immigration support via EA Global Mobility.",
+        "photo_file": null
+      },
+      {
+        "institute": "Paradox Interactive",
+        "city": "Stockholm",
+        "course": "Programmers, designers, UX, producers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://career.paradoxplaza.com/pages/stockholm-office",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Embark Studios",
+        "city": "Stockholm",
+        "course": "Designers, engineers, artists, producers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://careers.embark-studios.com/pages/culture",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Avalanche Studios Group",
+        "city": "Stockholm / Malmö",
+        "course": "Programmers, designers, artists, animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "One listing (Senior Gameplay Programmer) says 'relocation assistance is not available for this role'. Visas not mentioned.",
+        "link": "https://jobs.lever.co/avalanchestudios",
+        "note": "Visa stance not stated; relocation varies by role.",
+        "photo_file": null
+      }
+    ],
+    "animation": [
+      {
+        "institute": "Goodbye Kansas Studios",
+        "city": "Stockholm (also London)",
+        "course": "VFX, cinematics and animation artists; internships",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://career.goodbyekansas.com",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Massive Entertainment (animation roles)",
+        "city": "Malmö",
+        "course": "Gameplay animators, technical animators/riggers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Studio-wide page: helps with the 'work permit application' and relocation guidance. The animator listing itself doesn't mention it.",
+        "link": "https://massive.se/career/living-in-sweden",
+        "note": "Game studio, listed here because it hires animators.",
+        "photo_file": null
+      },
+      {
+        "institute": "DICE (animation roles)",
+        "city": "Stockholm",
+        "course": "Animators, technical animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "EA Global Mobility handles 'relocation, tax, and immigration issues'.",
+        "link": "https://www.dice.se/valkommen-till-sverige",
+        "note": "Game studio, listed here because it hires animators.",
+        "photo_file": null
+      }
+    ]
+  },
+  "route-ca-global-talent": {
+    "games": [
+      {
+        "institute": "Ubisoft Montréal",
+        "city": "Montréal",
+        "course": "Programmers, designers, artists, animators, producers",
+        "duration": "Permanent",
+        "language": "French or English (depends on role); French classes offered",
+        "tuition": "Salary paid",
+        "entry": "FAQ: 'We have an international mobility team that will assist you with work permits and immigration procedures.' International applicants need at least an undergraduate degree and three years of related experience.",
+        "link": "https://montreal.ubisoft.com/your-career",
+        "note": "Degree + 3 years' experience required for international hires.",
+        "photo_file": "Ubisoft_Montreal.jpg"
+      },
+      {
+        "institute": "Ubisoft Toronto",
+        "city": "Toronto",
+        "course": "Programmers, designers, artists, animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Relocation page: in-house relocation support, 'Immigration support catered to your needs', spousal career support and help with permanent resident application.",
+        "link": "https://toronto.ubisoft.com/relocation",
+        "note": "Has moved staff from over 26 countries.",
+        "photo_file": null
+      },
+      {
+        "institute": "Behaviour Interactive",
+        "city": "Montréal",
+        "course": "Programmers, designers, artists; internships",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Careers page 'Foreign Candidates' section: an Immigration and Mobility team evaluates 'immigration and relocation options', handles the work permit process for your family, airport pickup and temporary housing help.",
+        "link": "https://bhvr.com/?p=20738",
+        "note": "Detailed foreign-candidate process published.",
+        "photo_file": null
+      },
+      {
+        "institute": "Eidos-Montréal",
+        "city": "Montréal",
+        "course": "Programmers, designers, artists",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.eidosmontreal.com/careers",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Relic Entertainment",
+        "city": "Vancouver",
+        "course": "Programmers, designers, artists, producers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated (official page not checked).",
+        "link": "https://relic.com/",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "EA Vancouver (EA SPORTS)",
+        "city": "Burnaby (Vancouver)",
+        "course": "Engineers, artists, designers, producers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated (page could not be loaded).",
+        "link": "https://www.ea.com/en-ca/ea-studios/ea-sports/job-opportunities/locations/vancouver",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      }
+    ],
+    "animation": [
+      {
+        "institute": "Sony Pictures Imageworks",
+        "city": "Vancouver",
+        "course": "VFX and feature animation artists, TDs, production",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated in the listing checked.",
+        "link": "https://job-boards.greenhouse.io/sonypicturesimageworks",
+        "note": "Visa stance not stated. Headquarters is in Vancouver.",
+        "photo_file": null
+      },
+      {
+        "institute": "DNEG (Vancouver, Montréal, Toronto)",
+        "city": "Vancouver / Montréal / Toronto",
+        "course": "VFX and animation artists, TDs",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated on the careers page.",
+        "link": "https://www.dneg.com/careers",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Cinesite (Montréal, Vancouver)",
+        "city": "Montréal / Vancouver",
+        "course": "VFX and feature animation artists",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: you may apply if you need a visa for the chosen location; most visas need an advanced degree or several years of relevant experience.",
+        "link": "https://cinesite.com/?p=4534",
+        "note": "Open to visa-needing applicants per FAQ.",
+        "photo_file": null
+      },
+      {
+        "institute": "Atomic Cartoons",
+        "city": "Vancouver",
+        "course": "2D/3D animators, layout, design, production",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://atomiccartoons.com/careers",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Mercury Filmworks",
+        "city": "Ottawa",
+        "course": "2D animators, background/FX artists, production",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://mercuryfilmworks.com/careers",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Guru Studio",
+        "city": "Toronto",
+        "course": "Animation artists and production",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://gurustudio.com/about/",
+        "note": "Visa stance not stated. Careers page not checked.",
+        "photo_file": null
+      }
+    ]
+  },
+  "route-jp-engineer-humanities": {
+    "games": [
+      {
+        "institute": "PlatinumGames",
+        "city": "Osaka",
+        "course": "Programmers, artists, animators, technical artists",
+        "duration": "Permanent",
+        "language": "Japanese: JLPT N3 minimum, N2 preferred",
+        "tuition": "Salary paid",
+        "entry": "FAQ: 'Visa and relocation support will be provided to qualified applicants on a case-by-case basis.' No remote work; Osaka office only.",
+        "link": "https://www.platinumgames.com/official-blog/jobs/faqs",
+        "note": "Japanese needed; applicants already in Japan get a slight edge.",
+        "photo_file": null
+      },
+      {
+        "institute": "Kojima Productions",
+        "city": "Tokyo",
+        "course": "Development and non-development roles",
+        "duration": "Permanent",
+        "language": "Japanese or English (some roles need Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: overseas applicants can apply, must relocate to Japan; the studio provides visa assistance and housing help after hire.",
+        "link": "https://kojimaproductions.jp/en/careers_faq",
+        "note": "Hires regardless of nationality.",
+        "photo_file": null
+      },
+      {
+        "institute": "Capcom",
+        "city": "Osaka",
+        "course": "Game creators (programmers, designers, artists)",
+        "duration": "Permanent",
+        "language": "Unconfirmed (likely Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.capcom.co.jp/recruit/english",
+        "note": "Visa stance not stated.",
+        "photo_file": "CAPCOM本社.jpg"
+      },
+      {
+        "institute": "Square Enix",
+        "city": "Tokyo / Osaka",
+        "course": "Game development roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed (likely Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://square-enix-games.com/jobs/games",
+        "note": "Visa stance not stated. Japan roles are on a separate Japanese recruit site.",
+        "photo_file": "Square_Enix_HQ_(Shinjuku_Eastside_Square).jpg"
+      },
+      {
+        "institute": "Keywords Studios (Tokyo)",
+        "city": "Tokyo",
+        "course": "Game designers, technical designers, localization/QA",
+        "duration": "Permanent",
+        "language": "Japanese preferred, not required (one listing)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.keywordsstudios.com/en/careers/browse-careers/Wd9-tokyo-pride-2025-game-development-opportunites",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      }
+    ],
+    "animation": [
+      {
+        "institute": "Polygon Pictures",
+        "city": "Tokyo",
+        "course": "3D CG artists, technical artists, production coordinators",
+        "duration": "Permanent",
+        "language": "Japanese or English for artists; JLPT N1 for coordinators",
+        "tuition": "Salary paid",
+        "entry": "Recruit FAQ: hires on skills 'regardless of nationality' as long as work-visa conditions are met (related degree or 10+ years' experience). Remote work limited to people living in Japan.",
+        "link": "https://www.ppi-recruit.com/faq",
+        "note": "About 1 in 10 staff are foreign nationals (CGWORLD listing).",
+        "photo_file": null
+      },
+      {
+        "institute": "MAPPA",
+        "city": "Tokyo (Osaka studio for CG/R&D)",
+        "course": "CG animators, modelers/riggers, FX, background artists, compositors",
+        "duration": "Permanent",
+        "language": "Unconfirmed (likely Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.mappa.co.jp/recruit/",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Marza Animation Planet (SEGA)",
+        "city": "Tokyo",
+        "course": "Look-dev TDs, technical artists, riggers, pipeline engineers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.marza.com/en/careers",
+        "note": "Visa stance not stated.",
+        "photo_file": null
+      },
+      {
+        "institute": "Production I.G",
+        "city": "Musashino (Tokyo)",
+        "course": "Anime and 3DCG staff",
+        "duration": "Permanent",
+        "language": "Unconfirmed (likely Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.production-ig.co.jp/",
+        "note": "Visa stance not stated. No recruit page found; HR contact listed on CGWORLD.",
+        "photo_file": "PRODUCTION_I.G_STUDIO.jpg"
+      }
+    ]
+  }
+}

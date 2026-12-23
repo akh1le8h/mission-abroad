@@ -1,0 +1,34 @@
+{
+  "id": "mext",
+  "programs": [],
+  "sources": [
+    {
+      "label": "Tokyo Polytechnic University Graduate School, Media Art (JPSS)",
+      "url": "https://www.jpss.jp/en/grad/269/776/"
+    },
+    {
+      "label": "Kyoto Seika Graduate School of Manga",
+      "url": "https://www.kyoto-seika.ac.jp/eng/academics/graduate/manga/"
+    },
+    {
+      "label": "Musashino Art University Master's courses",
+      "url": "https://www.musabi.ac.jp/english/course/graduate/master/"
+    },
+    {
+      "label": "Nihon University Graduate School of Art, Image Arts",
+      "url": "https://www.art.nihon-u.ac.jp/english/graduate/imagearts/"
+    },
+    {
+      "label": "Ritsumeikan Graduate School of Image Arts",
+      "url": "https://en.ritsumei.ac.jp/academics/graduate-school-of-image-arts/"
+    }
+  ],
+  "unconfirmed": [
+    "No additional graduate animation programme could be verified on an official page beyond Tokyo University of the Arts and Tama Art University (already listed)",
+    "Tokyo Polytechnic University Graduate School of Arts, Media Art (Master's, JLPT N2, first-year cost JPY 1,798,000 per JPSS): animation not named on the page read",
+    "Kyoto Seika: animation is undergraduate only; graduate Manga programme covers manga practice/theory",
+    "Musashino Art University: no Master's course described as animation",
+    "Nihon University Image Arts and Ritsumeikan Image Arts: animation not mentioned on pages read",
+    "Osaka University of Arts graduate school: no official page found"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "mx-falmouth-game",
+ "track": "games",
+ "name": "Falmouth University Game Design MA",
+ "country": "United Kingdom",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "1-year MA in Cornwall; experience can replace a degree via APL. £19,950, £3,000 off for Indian residents.",
+ "level": "MA, 1 year full-time (on campus)",
+ "funding": "Not fully funded",
+ "funding_note": "Partial only: Postgraduate Country Award of £3,000 (India eligible, automatic) and a £2,000 Creativity in Everything Award for new international postgraduates, both for September 2027 entry; whether they combine is Unconfirmed.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "£19,950 for EU/international students, 2027-28 (acceptance fee of £500 to £2,500 is deducted from tuition)"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "£3,000 Postgraduate Country Award (India listed, automatic once you pay the acceptance fee); £2,000 Creativity in Everything Award (automatic for eligible international postgraduates)"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Typical applicants hold a 2:2 degree or above, or equivalent experience; certified learning, work experience or self-study from the last five years can count through Accreditation of Prior Learning (APL)"
+  },
+  {
+   "item": "Experience",
+   "detail": "Must have been gained within the last five years; applicants relying on experience may pay an application fee"
+  },
+  {
+   "item": "Language",
+   "detail": "IELTS Academic 6.5 overall, at least 6.0 Speaking and 5.5 in Reading, Writing and Listening"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "One link to a digital portfolio or store with about three pieces of work"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "September 2027",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Gather proof of work or self-study from the last five years for APL",
+  "Prepare one portfolio link with about three pieces",
+  "Take IELTS Academic (6.5 overall)",
+  "Apply online through Falmouth's Apply now link"
+ ],
+ "programs": [
+  {
+   "institute": "Falmouth University",
+   "city": "Penryn, Cornwall, UK",
+   "course": "Game Design MA",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "£19,950 (international, 2027-28)",
+   "entry": "2:2 degree or equivalent experience; APL for work or self-study in the last five years",
+   "link": "https://www.falmouth.ac.uk/study/postgraduate/game-design",
+   "note": "On campus at Penryn, not online",
+   "photo_file": "Penryn Campus.jpg"
+  }
+ ],
+ "fit": "Suits game makers whose recent work or self-study can count through APL. It is the shortest, cheapest UK option here, and up to £5,000 in automatic awards may apply, but about £15,000 plus living costs remain. No full scholarship was found.",
+ "sources": [
+  {
+   "label": "Falmouth: Game Design MA",
+   "url": "https://www.falmouth.ac.uk/study/postgraduate/game-design"
+  },
+  {
+   "label": "Falmouth: Postgraduate Country Awards",
+   "url": "https://www.falmouth.ac.uk/study/student-funding/scholarships-international-students/postgraduate-country-awards"
+  },
+  {
+   "label": "Falmouth: Creativity in Everything Award",
+   "url": "https://www.falmouth.ac.uk/study/student-funding/scholarships-international-students/creativity-everything-award"
+  }
+ ],
+ "unconfirmed": [
+  "Application deadline",
+  "Whether the two awards can be combined",
+  "APL application fee amount",
+  "Figures for 2028 entry"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": null
+ }
+}

@@ -83,14 +83,27 @@
     .map((c) => `<i style="background:${c}"></i>`).join("")}</span>`;
   const initials = (t) => String(t || "").replace(/\(.*?\)/g, "").split(/[\s,–-]+/).filter((w) => /^[A-ZÀ-Ý]/.test(w)).slice(0, 3).map((w) => w[0]).join("");
   const firstPhoto = (s) => (s.programs || []).find((p) => p.photo);
+  const BADGE = { "Fully Funded": "b-full", "Partially Funded": "b-part", "Paid": "b-paid", "Unverified": "b-unv", "Self-funded": "b-self" };
+  const BICON = {
+    "b-full": '<path d="M20 6 9 17l-5-5"/>',
+    "b-part": '<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/>',
+    "b-paid": '<rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5h8v2"/>',
+    "b-unv": '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"/>',
+    "b-self": '<circle cx="12" cy="12" r="9"/><path d="M8 12h8"/>',
+  };
+  const overlay = (s, withFlag) => {
+    const b = BADGE[s.badge] || "b-part";
+    return `${withFlag !== false ? `<img class="flag" src="https://flagcdn.com/w80/${esc(s.flag || "un")}.png" alt="${esc(s.country || "")}" width="28" height="21" loading="lazy">` : ""}<span class="badge ${b}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${BICON[b]}</svg>${esc(s.badge || "")}</span>`;
+  };
   const photo = (s, p, cls) => {
     const c = (s.colors || []).filter((x) => /^#[0-9a-f]{6}$/i.test(x));
     const bg = `--c1:${c[0] || "#3a35e0"};--c2:${c[c.length - 1] || "#111318"}`;
     const ph = p && p.photo;
-    if (!ph || !safeUrl(ph.src)) return `<figure class="ph noimg ${cls}" style="${bg}"><span>${esc(initials(p ? p.institute : s.short))}</span></figure>`;
+    const ov = cls === "cover" || cls === "banner" ? overlay(s) : "";
+    if (!ph || !safeUrl(ph.src)) return `<figure class="ph noimg ${cls}" style="${bg}"><span>${esc(initials(p ? p.institute : s.short))}</span>${ov}</figure>`;
     return `<figure class="ph ${cls}" style="${bg}"><span>${esc(initials(p.institute))}</span>
       <img src="${safeUrl(ph.src)}" alt="${esc(p.institute)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()">
-      ${cls === "cover" ? "" : `<a class="credit" href="${safeUrl(ph.page)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>`}</figure>`;
+      ${ov}${cls === "cover" ? "" : `<a class="credit" href="${safeUrl(ph.page)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>`}</figure>`;
   };
   const fundCls = (f) => (/fully|paid/i.test(f) ? "full" : /mostly/i.test(f) ? "mostly" : "partly");
 
@@ -132,7 +145,6 @@
     const tLabel = t ? (TRACK.find((x) => x[0] === t) || [])[1] : "";
     return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}" style="animation-delay:${i * 70}ms">
       ${photo(s, firstPhoto(s), "cover")}
-      ${strip(s)}
       <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
       <h3>${esc(s.short)}</h3>
       <p>${esc(s.card_line)}</p>
@@ -172,9 +184,9 @@
         const c = windowFor(s, year).close;
         if (c.exact) {
           const l = daysLeft(c.iso);
-          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}">${strip(s)}<div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
+          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}"><img class="dl-flag" src="https://flagcdn.com/w40/${esc(s.flag || "un")}.png" alt="" width="20" height="15" loading="lazy"><div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
         }
-        return `<a class="dl approx-tile" href="#/${esc(TR.id)}/${esc(s.id)}">${strip(s)}<div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
+        return `<a class="dl approx-tile" href="#/${esc(TR.id)}/${esc(s.id)}"><img class="dl-flag" src="https://flagcdn.com/w40/${esc(s.flag || "un")}.png" alt="" width="20" height="15" loading="lazy"><div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
       }).join("")}</div>` : ""}
       <div class="filters" role="group" aria-label="Filter">${FILTERS.map(([k, label, fn]) =>
         `<button class="chip" data-f="${k}" aria-pressed="${filter === k}">${label}<span class="n">${DATA.filter(fn).length}</span></button>`).join("")}</div>
@@ -243,7 +255,6 @@
       <div class="d-top"><a class="back" href="#/${esc(TR.id)}">${icon.back}${esc(TR.title)}</a>${yearPicker()}</div>
       ${photo(s, firstPhoto(s), "banner")}
       <header class="d-head">
-        ${strip(s)}
         <span class="region">${esc(s.region_label || s.country)} · ${esc(s.level)}</span>
         <h1>${esc(s.name)}</h1>
         <p class="lead">${esc(s.card_line)}</p>
@@ -333,7 +344,7 @@
         const p = lead && (lead.programs || []).find((x) => x.photo);
         const full = items.filter((s) => /fully|paid/i.test(s.funding)).length;
         return `<a class="track t-${esc(t.id)}" href="#/${esc(t.id)}" style="animation-delay:${i * 70}ms">
-          ${lead ? photo(lead, p, "cover") : ""}
+          ${lead ? photo(lead, p, "cover tile") : ""}
           <div class="track-body">
             <span class="track-icon">${ticon(t.id, 22)}</span>
             <h3>${esc(t.title)}</h3>

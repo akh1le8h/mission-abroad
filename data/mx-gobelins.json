@@ -1,0 +1,96 @@
+{
+ "id": "mx-gobelins",
+ "track": "animation",
+ "name": "GOBELINS Paris Master in Character Animation and Animated Filmmaking",
+ "country": "France",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "2-year English master in Paris: a bachelor's or 3 years' animation work. €15,000 a year (latest seen).",
+ "level": "2-year master's programme (Master of Arts), taught in English",
+ "funding": "Not fully funded",
+ "funding_note": "GOBELINS lists scholarships, but most need French tax residence (CROUS, Social Fund need 2 years) or a specific nationality; partner scholarships are awarded after admission on excellence or social criteria. No full scholarship open to Indians was found.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "€15,000 a year for non-European citizens (figure on the page for the Sep 2024 to Jun 2026 intake; current fee Unconfirmed)"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "Partner scholarships after admission (e.g. Netflix, Universal Music France, BMW); Odon Vallet €5,200 needs Académie de Paris students aged 18-26; CROUS and the Social Fund need 2 years' French tax residence"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Bachelor in animation or animated filmmaking and/or 3 years of professional experience in the field"
+  },
+  {
+   "item": "Experience",
+   "detail": "3 years of professional animation experience if you have no bachelor's; no age limit (per the earlier check)"
+  },
+  {
+   "item": "Language",
+   "detail": "Solid command of English"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Demo reel, motivation video and an interview in English (per the earlier check)"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "September (next intake year Unconfirmed)",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Build 3 years of paid studio animation experience with contracts or letters to prove it",
+  "Prepare a demo reel and a motivation video in English",
+  "Watch GOBELINS' page for the next registration window (last one seen ran November to February)",
+  "Interview in English if shortlisted"
+ ],
+ "programs": [
+  {
+   "institute": "GOBELINS Paris",
+   "city": "Paris",
+   "course": "Master in Character Animation and Animated Filmmaking",
+   "duration": "2 years",
+   "language": "English",
+   "tuition": "€15,000 a year (non-European, latest figure seen)",
+   "entry": "Bachelor in animation and/or 3 years of professional experience in the field",
+   "link": "https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking",
+   "note": "The official page still shows the 2024 intake; next intake dates and fee Unconfirmed",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits animators with three years of professional animation work, which Gobelins accepts in place of a bachelor's, so it is a later step after studio work. Fees are self-funded, most GOBELINS aid needs French residence, and no full scholarship was found.",
+ "sources": [
+  {
+   "label": "GOBELINS: Master in Character Animation and Animated Filmmaking",
+   "url": "https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking"
+  },
+  {
+   "label": "GOBELINS: Scholarships for non-European students",
+   "url": "https://gobelins-school.com/welcome-gobelins/how-finance-your-studies/scholarships-non-european-students"
+  }
+ ],
+ "unconfirmed": [
+  "Next intake year and application dates (page shows Nov 2023 to Feb 2024 for the 2024 intake)",
+  "Current tuition fee",
+  "Whether the program runs every year"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": [
+   "Nov",
+   -1
+  ],
+  "close": [
+   "Feb",
+   0
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "mx-nfts-animation",
+ "track": "animation",
+ "name": "NFTS MFA Directing Animation",
+ "country": "United Kingdom",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "2-year MFA near London; an impressive animation portfolio can replace a degree. £27,600 a year.",
+ "level": "Master of Fine Art (MFA), 2 years full-time",
+ "funding": "Not fully funded",
+ "funding_note": "No funding for international students: NFTS says it does not currently have any funding available to support International / EU / EEA students.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "£27,600 a year for international students (January 2027 intake)"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "None for international students; NFTS funding is for UK citizens meeting residency rules"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "NFTS will consider applicants who do not have a degree if they have an impressive portfolio"
+  },
+  {
+   "item": "Experience",
+   "detail": "No minimum stated; the portfolio is the main evidence"
+  },
+  {
+   "item": "Language",
+   "detail": "English; NFTS links a separate visa and English requirements page (score Unconfirmed)"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Animation or moving-image work, maximum running time 20 minutes"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "January 2027 (next: January 2028)",
+  "opens": "Unconfirmed",
+  "deadline": "Applications closed for 2027 entry; 2028 deadline Unconfirmed",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Build a reel of animation or moving-image work, up to 20 minutes",
+  "Watch the NFTS course page for the January 2028 round",
+  "Apply online before the deadline shown at the top of the course page"
+ ],
+ "programs": [
+  {
+   "institute": "National Film and Television School (NFTS)",
+   "city": "Beaconsfield, UK",
+   "course": "Directing Animation (MFA)",
+   "duration": "2 years full-time",
+   "language": "English",
+   "tuition": "£27,600 a year (international, Jan 2027)",
+   "entry": "No degree needed with an impressive portfolio",
+   "link": "https://nfts.co.uk/our-courses/masters/directing-animation",
+   "note": "In person at the Beaconsfield main campus",
+   "photo_file": "NFTS TV Studio in 2018.jpg"
+  }
+ ],
+ "fit": "Suits animation directors with a strong portfolio, since this top school openly takes applicants without a degree. The 2027 round is closed and there is no NFTS money for Indians, so about £55,000 in fees would be self-funded. No full scholarship was found.",
+ "sources": [
+  {
+   "label": "NFTS: Directing Animation",
+   "url": "https://nfts.co.uk/our-courses/masters/directing-animation"
+  },
+  {
+   "label": "NFTS: Scholarships and Funding",
+   "url": "https://nfts.co.uk/scholarships-and-funding"
+  }
+ ],
+ "unconfirmed": [
+  "Deadline for the January 2028 intake",
+  "English test and score",
+  "Fee for 2028"
+ ],
+ "plan": {
+  "start": "Jan",
+  "open": null,
+  "close": null
+ }
+}

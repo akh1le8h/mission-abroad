@@ -1,0 +1,53 @@
+{
+  "id": "stipendium-hungaricum",
+  "programs": [
+    {
+      "institute": "Budapest Metropolitan University (METU), Faculty of Art and Creative Industries",
+      "city": "Budapest",
+      "course": "Animation BA (Animation Designer)",
+      "duration": "6 semesters",
+      "language": "English",
+      "tuition": "Covered by Stipendium Hungaricum (listed as available)",
+      "entry": "Unconfirmed",
+      "link": "https://tempus.tpf.hu/studyfinder/index/show/468",
+      "note": "Bachelor's level only, so it means a second bachelor's; no preparatory year offered under the scholarship.",
+      "photo_file": null
+    },
+    {
+      "institute": "Hungarian University of Agriculture and Life Sciences (MATE), Kaposvár campus",
+      "city": "Kaposvár",
+      "course": "BA Film and Media Studies",
+      "duration": "6 semesters",
+      "language": "English",
+      "tuition": "Covered by Stipendium Hungaricum (listed on the SH portal)",
+      "entry": "Unconfirmed",
+      "link": "https://apply.stipendiumhungaricum.hu/courses/course/2978",
+      "note": "General film BA that includes animation, 3D and multimedia; specialisations in documentary, directing or cinematography. Bachelor's level.",
+      "photo_file": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Tempus Study Finder: METU Animation BA",
+      "url": "https://tempus.tpf.hu/studyfinder/index/show/468"
+    },
+    {
+      "label": "Stipendium Hungaricum: BA Film and Media Studies (Kaposvár)",
+      "url": "https://apply.stipendiumhungaricum.hu/courses/course/2978"
+    },
+    {
+      "label": "Tempus Study Finder: MOME Animation MA",
+      "url": "https://tempus.tpf.hu/studyfinder/index/show/493"
+    },
+    {
+      "label": "MOME animation area",
+      "url": "https://mome.hu/en/terulet/animacio"
+    }
+  ],
+  "unconfirmed": [
+    "MOME Animation MA in English remains the only animation Master's found on the SH list",
+    "MOME Animation BA is taught in Hungarian (not added)",
+    "METU and MATE entry requirements",
+    "Hungarian University of Fine Arts and University of Pécs: no SH animation programme found"
+  ]
+}

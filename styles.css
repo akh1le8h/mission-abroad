@@ -384,3 +384,17 @@ body { background: radial-gradient(1200px 600px at 85% -10%, #eceafe 0%, transpa
 .prog, .panel, .mx { border-color: transparent; box-shadow: var(--shadow); }
 .panel.fit { box-shadow: inset 0 0 0 1.5px var(--accent), var(--shadow); }
 .ph.banner { box-shadow: var(--shadow); }
+
+/* flag + funding badge over images */
+.ph > .flag { position: absolute; top: 12px; left: 12px; z-index: 2; width: 28px; height: auto; border-radius: 4px; box-shadow: 0 0 0 1px rgba(0,0,0,.12), 0 2px 6px rgba(0,0,0,.25); }
+.ph > .badge { position: absolute; top: 12px; right: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px 5px 9px; border-radius: 999px; font-size: .76rem; font-weight: 700; letter-spacing: .01em; color: #fff; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 2px 10px rgba(0,0,0,.18); }
+.badge.b-full { background: rgba(19, 122, 67, .92); }
+.badge.b-part { background: rgba(138, 90, 0, .92); }
+.badge.b-paid { background: rgba(58, 53, 224, .92); }
+.badge.b-unv { background: rgba(98, 104, 118, .92); }
+.badge.b-self { background: rgba(17, 19, 24, .82); }
+.ph.banner > .flag { top: 16px; left: 16px; width: 36px; }
+.ph.banner > .badge { top: 16px; right: 16px; font-size: .84rem; padding: 6px 13px 6px 11px; }
+.card > .strip, .d-head > .strip { display: none; }
+.dl { padding-left: 18px; }
+.dl-flag { position: absolute; top: 10px; right: 10px; width: 20px; height: auto; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.1); }

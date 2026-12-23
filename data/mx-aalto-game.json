@@ -1,0 +1,100 @@
+{
+ "id": "mx-aalto-game",
+ "track": "games",
+ "name": "Aalto University Game Design and Development MA",
+ "country": "Finland",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "2-year MA near Helsinki; admits on skills and work experience. €20,000 a year, rare full fee waivers.",
+ "level": "Master of Arts (Art and Design), 2 years, 120 ECTS",
+ "funding": "Not fully funded",
+ "funding_note": "Aalto offers a small number of Excellence Scholarships that waive the full tuition fee (not living costs); whether applicants on other eligibility can get one is Unconfirmed.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "€20,000 a year for non-EU/EEA citizens"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "Aalto Excellence Scholarship: full tuition fee waiver for a small number of top applicants, decided with admission; living costs not covered"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Other eligibility: applicants without a higher education degree may apply on sufficient knowledge and skills gained through other studies and/or work experience, shown by a CV and study and work certificates. Not usable if you hold or will hold a bachelor's by Aalto's cut-off (31 July of the start year in the latest rule seen)"
+  },
+  {
+   "item": "Experience",
+   "detail": "Programme welcomes experience in game development or other applicable skills"
+  },
+  {
+   "item": "Language",
+   "detail": "Fluent English (oral and written); proof of language proficiency required"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "PDF of up to 5 games or projects across up to 7 pages; shortlisted applicants do a preliminary exercise before interview"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "Autumn 2027",
+  "opens": "7 Dec 2026",
+  "deadline": "5 Jan 2027",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Collect certificates for every study and job you list (only certified items count)",
+  "Make the portfolio PDF: up to 5 games or projects, 7 pages",
+  "Apply in Aalto's online form between 7 Dec 2026 and 5 Jan 2027",
+  "Complete the preliminary exercise if shortlisted, then interview"
+ ],
+ "programs": [
+  {
+   "institute": "Aalto University, School of Arts, Design and Architecture",
+   "city": "Espoo, Finland",
+   "course": "Game Design and Development, Master of Arts",
+   "duration": "2 years, 120 ECTS",
+   "language": "English",
+   "tuition": "€20,000 a year (non-EU/EEA)",
+   "entry": "Relevant bachelor's, or other eligibility on skills and work experience",
+   "link": "https://www.aalto.fi/en/study-options/game-design-and-development-master-of-arts-art-and-design",
+   "note": "Application round for autumn 2027 is open until 5 Jan 2027",
+   "photo_file": "Aalto University Undergraduate Centre, Otaniemi, Espoo (January 2020).jpg"
+  }
+ ],
+ "fit": "Suits game makers without a degree, through a formal other-eligibility route at a strong, industry-linked school that is open now. Those who will hold a bachelor's by the cut-off apply the normal way. A full fee waiver exists but is rare and does not cover living costs.",
+ "sources": [
+  {
+   "label": "Aalto: Game Design and Development MA",
+   "url": "https://www.aalto.fi/en/study-options/game-design-and-development-master-of-arts-art-and-design"
+  },
+  {
+   "label": "Aalto: Other eligibility, art and design",
+   "url": "https://www.aalto.fi/en/admission-services/other-eligibility-for-higher-education-field-of-art-and-design"
+  },
+  {
+   "label": "Aalto: Scholarships and tuition fees",
+   "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees"
+  }
+ ],
+ "unconfirmed": [
+  "Bachelor's cut-off date and document deadline for the 2027 round",
+  "Whether other-eligibility applicants can receive the Excellence Scholarship",
+  "Dates of the autumn 2028 round"
+ ],
+ "plan": {
+  "start": "Aug",
+  "open": [
+   "Dec",
+   -1
+  ],
+  "close": [
+   "Jan",
+   0
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "moe-taiwan",
+  "programs": [
+    {
+      "institute": "National University of Tainan, Department of Visual Arts and Design",
+      "city": "Tainan",
+      "course": "Master Program of Design (formerly Master Program of Animation and Multimedia Design)",
+      "duration": "Unconfirmed",
+      "language": "Chinese (Mandarin) (Unconfirmed)",
+      "tuition": "Unconfirmed",
+      "entry": "Unconfirmed",
+      "link": "https://phpweb.nutn.edu.tw/www.fineart/WP/?p=931",
+      "note": "Former Graduate Institute of Animation and Multimedia Design, merged in 2020 and renamed Master Program of Design in 2023; the department still posts study rules for an animation media design master's class. Confirm the current animation focus with the department.",
+      "photo_file": null
+    },
+    {
+      "institute": "Chienkuo Technology University",
+      "city": "Changhua",
+      "course": "Graduate School of Media and Games Design (Department of Digital Media Design)",
+      "duration": "Unconfirmed",
+      "language": "Mostly Chinese (under 50% English)",
+      "tuition": "Unconfirmed",
+      "entry": "Unconfirmed",
+      "link": "https://old.studyintaiwan.org/university/program/3479",
+      "note": "Industrial animation design is one of three focus areas, alongside interactive media and audio-visual/special effects. Private university.",
+      "photo_file": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "NUTN Department of Visual Arts and Design history",
+      "url": "https://phpweb.nutn.edu.tw/www.fineart/WP/?p=931"
+    },
+    {
+      "label": "Study in Taiwan: Chienkuo Technology University programme",
+      "url": "https://old.studyintaiwan.org/university/program/3479"
+    },
+    {
+      "label": "NTUA Department of Multimedia Animation Art master class",
+      "url": "https://maa.ntua.edu.tw/en/about-us"
+    }
+  ],
+  "unconfirmed": [
+    "TNUA Graduate School of Animation MFA: no official page found; TNUA's 2026 international call lists only the SAC International MA",
+    "NTUA Multimedia Animation Art master class is likely the 'National Taiwan University of Arts Animation MA' already listed (not repeated)",
+    "NUTN and Chienkuo duration, fees and language",
+    "National Formosa University Master's in Digital Content Creative Industries: animation focus not stated (not added)",
+    "Tainan University of Technology: no animation Master's (not added)"
+  ]
+}

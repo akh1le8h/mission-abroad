@@ -191,7 +191,9 @@ window.TRACKS = [
       "colors": [
        "#003399",
        "#FFCC00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "eu"
      },
      {
       "id": "stipendium-hungaricum",
@@ -395,7 +397,9 @@ window.TRACKS = [
        "#CE2939",
        "#FFFFFF",
        "#477050"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "hu"
      },
      {
       "id": "chevening",
@@ -651,7 +655,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
      },
      {
       "id": "italy-dsu",
@@ -867,7 +873,9 @@ window.TRACKS = [
        "#009246",
        "#FFFFFF",
        "#CE2B37"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "it"
      },
      {
       "id": "daad-design",
@@ -1099,7 +1107,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "de"
      },
      {
       "id": "goi-ies",
@@ -1331,7 +1341,9 @@ window.TRACKS = [
        "#169B62",
        "#FFFFFF",
        "#FF883E"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "ie"
      },
      {
       "id": "charpak",
@@ -1531,7 +1543,9 @@ window.TRACKS = [
        "#0055A4",
        "#FFFFFF",
        "#EF4135"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "fr"
      },
      {
       "id": "moe-taiwan",
@@ -1729,7 +1743,9 @@ window.TRACKS = [
       "colors": [
        "#FE0000",
        "#000095"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "tw"
      },
      {
       "id": "inlaks",
@@ -1946,7 +1962,9 @@ window.TRACKS = [
        "#FF9933",
        "#FFFFFF",
        "#138808"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "in"
      },
      {
       "id": "mext",
@@ -2149,7 +2167,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      }
     ]
    },
@@ -2315,7 +2335,9 @@ window.TRACKS = [
        "#FFFFFF",
        "#BC002D"
       ],
-      "kind": "Training"
+      "kind": "Training",
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "nodeg-mext-kosen",
@@ -2384,15 +2406,67 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "A KOSEN (National Institute of Technology) chosen by MEXT",
-        "city": "Japan (placed by MEXT)",
-        "course": "Field (C): Information, Communication and Network Engineering",
-        "duration": "4 years incl. 1-year Japanese prep",
+        "institute": "National Institute of Technology (KOSEN), Kisarazu College",
+        "city": "Kisarazu, Chiba",
+        "course": "Information and Computer Engineering",
+        "duration": "3 years (KOSEN years 3-5) after the 1-year prep",
         "language": "Japanese",
-        "tuition": "Waived",
-        "entry": "65% in Grade 10, born on/after 2 Apr 2002 (2027 round)",
-        "link": "https://www.in.emb-japan.go.jp/Education/Technology_Student.html",
-        "note": "Not a game course; a bachelor's needs a further 2-year advanced course and the NIAD-QE exam",
+        "tuition": "Waived under MEXT",
+        "entry": "Placed by MEXT after a 1-year Japanese prep at JASSO's Tokyo Japanese Language Education Center; India 2027 round: 65% in Grade 10, born on/after 2 Apr 2002",
+        "link": "https://www.kisarazu.ac.jp/en/regular-course/information/",
+        "note": "Listed among KOSEN departments open to international 3rd-year transfer (2027 guidelines). Has a cybersecurity programme (K-SEC). MEXT decides the college; no official page lists which KOSENs take MEXT scholars, so placement here is not guaranteed.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kisarazu_National_College_of_Technology.JPG?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Kisarazu_National_College_of_Technology.JPG",
+         "caption": ""
+        }
+       },
+       {
+        "institute": "National Institute of Technology (KOSEN), Gunma College",
+        "city": "Maebashi, Gunma",
+        "course": "Information and Computer Engineering (電子情報工学科)",
+        "duration": "3 years (KOSEN years 3-5) after the 1-year prep",
+        "language": "Japanese",
+        "tuition": "Waived under MEXT",
+        "entry": "Placed by MEXT after a 1-year Japanese prep at JASSO's Tokyo Japanese Language Education Center; India 2027 round: 65% in Grade 10, born on/after 2 Apr 2002",
+        "link": "https://www.gunma-ct.ac.jp/",
+        "note": "Computer design, information processing and ICT. Gunma also has Electronic Media Technology (電子メディア工学科), which is electronics-based, not media production. MEXT decides the college; no official page lists which KOSENs take MEXT scholars, so placement here is not guaranteed.",
+        "photo": null
+       },
+       {
+        "institute": "National Institute of Technology, Okinawa College",
+        "city": "Nago, Okinawa",
+        "course": "Media Information Engineering",
+        "duration": "3 years (KOSEN years 3-5) after the 1-year prep",
+        "language": "Japanese",
+        "tuition": "Waived under MEXT",
+        "entry": "Placed by MEXT after a 1-year Japanese prep at JASSO's Tokyo Japanese Language Education Center; India 2027 round: 65% in Grade 10, born on/after 2 Apr 2002",
+        "link": "https://www.okinawa-ct.ac.jp/en/faculty/mitech/",
+        "note": "Multimedia representation, digital processing of media and multimedia computer systems; games and CG are not named. MEXT decides the college; no official page lists which KOSENs take MEXT scholars, so placement here is not guaranteed.",
+        "photo": null
+       },
+       {
+        "institute": "National Institute of Technology (KOSEN), Nara College",
+        "city": "Nara Prefecture",
+        "course": "Information Engineering",
+        "duration": "3 years (KOSEN years 3-5) after the 1-year prep",
+        "language": "Japanese",
+        "tuition": "Waived under MEXT",
+        "entry": "Placed by MEXT after a 1-year Japanese prep at JASSO's Tokyo Japanese Language Education Center; India 2027 round: 65% in Grade 10, born on/after 2 Apr 2002",
+        "link": "https://www.nara-k.ac.jp/guide/english/info-e.html",
+        "note": "Programming from year 2, scripting languages in year 3, networks in year 4; graphics not mentioned. MEXT decides the college; no official page lists which KOSENs take MEXT scholars, so placement here is not guaranteed.",
+        "photo": null
+       },
+       {
+        "institute": "National Institute of Technology (KOSEN), Tokyo College",
+        "city": "Tokyo",
+        "course": "情報工学科 (Information Engineering; official English name Unconfirmed)",
+        "duration": "3 years (KOSEN years 3-5) after the 1-year prep",
+        "language": "Japanese",
+        "tuition": "Waived under MEXT",
+        "entry": "Placed by MEXT after a 1-year Japanese prep at JASSO's Tokyo Japanese Language Education Center; India 2027 round: 65% in Grade 10, born on/after 2 Apr 2002",
+        "link": "https://www.kosen-k.go.jp/wp/wp-content/uploads/2026/07/2027KOSEN_yoko.pdf",
+        "note": "Named in KOSEN's 2027 international transfer guidelines; the college's own page was not checked. MEXT decides the college; no official page lists which KOSENs take MEXT scholars, so placement here is not guaranteed.",
         "photo": null
        }
       ],
@@ -2432,7 +2506,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "nodeg-germany-ausbildung",
@@ -2497,15 +2573,27 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "Any training company + vocational school (e.g. OSZ Kommunikation, Information- und Medientechnik, Berlin)",
-        "city": "Germany",
-        "course": "Gestalter/in für immersive Medien (Designer for Immersive Media)",
-        "duration": "3 years",
-        "language": "German",
-        "tuition": "None",
-        "entry": "Training contract, German B1",
-        "link": "https://www.ihk.de/berlin/ausbildung/ausbildungsberufe-von-a-bis-z/gestaltung-immersive-medien-5688836",
-        "note": "Covers 3D models, animation, virtual environments, AR/VR/XR; games are not named",
+        "institute": "InnoGames GmbH",
+        "city": "Hamburg",
+        "course": "Fachinformatiker/in Anwendungsentwicklung in der Spieleentwicklung (game development)",
+        "duration": "3 training years (pay listed for years 1-3); starts August 2027",
+        "language": "German at vocational school; English is the company language",
+        "tuition": "None; pay €1,270 (≈₹1.26 lakh) / €1,500 (≈₹1.49 lakh) / €1,715 (≈₹1.7 lakh) gross a month in years 1 / 2 / 3",
+        "entry": "Abitur or Fachhochschulreife (held or expected), German at least B2",
+        "link": "https://jobs.eu.lever.co/innogames/da6bb865-0cf5-4931-8991-55f9a06c3045",
+        "note": "The 2027 place is listed on InnoGames' careers page; no deadline given. The ad says nothing about international applicants or visas; the careers page offers staff work-permit help and German lessons. Vocational school not named.",
+        "photo": null
+       },
+       {
+        "institute": "Gameforge AG",
+        "city": "Karlsruhe",
+        "course": "Fachinformatiker/in Anwendungsentwicklung",
+        "duration": "3 years; starts September 2027",
+        "language": "German (very good German required); English is the company language",
+        "tuition": "None; training pay Unconfirmed",
+        "entry": "At least Mittlere Reife or comparable, very good German, good English",
+        "link": "https://jobs.accel.com/companies/gameforge-2-7382c69c-2df5-4d07-9b7b-54b1556c37f9/jobs/90731503-ausbildung-2027-fachinformatiker-anwendungsentwicklung",
+        "note": "Vocational school: Heinrich-Hertz-Schule. The 2027 ad closed on 15 Sep 2026 (no longer accepting); Gameforge offered one place for 2026. Nothing stated about international applicants or visas. Link is a job-board copy of Gameforge's ad.",
         "photo": null
        }
       ],
@@ -2541,7 +2629,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "de"
      },
      {
       "id": "nodeg-solitude-fellowship",
@@ -2653,7 +2743,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "de"
      },
      {
       "id": "nodeg-tokas",
@@ -2770,7 +2862,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "nodeg-delfina-india",
@@ -2881,7 +2975,454 @@ window.TRACKS = [
        "#012169",
        "#FF9933",
        "#138808"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
+     }
+    ]
+   },
+   {
+    "title": "Master's on experience",
+    "items": [
+     {
+      "id": "mx-aalto-game",
+      "track": "games",
+      "name": "Aalto University Game Design and Development MA",
+      "country": "Finland",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "2-year MA near Helsinki; admits on skills and work experience. €20,000 (≈₹19.8 lakh) a year, rare full fee waivers.",
+      "level": "Master of Arts (Art and Design), 2 years, 120 ECTS",
+      "funding": "Not fully funded",
+      "funding_note": "Aalto offers a small number of Excellence Scholarships that waive the full tuition fee (not living costs); whether applicants on other eligibility can get one is Unconfirmed.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "€20,000 (≈₹19.8 lakh) a year for non-EU/EEA citizens"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "Aalto Excellence Scholarship: full tuition fee waiver for a small number of top applicants, decided with admission; living costs not covered"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "Other eligibility: applicants without a higher education degree may apply on sufficient knowledge and skills gained through other studies and/or work experience, shown by a CV and study and work certificates. Not usable if you hold or will hold a bachelor's by Aalto's cut-off (31 July of the start year in the latest rule seen)"
+       },
+       {
+        "item": "Experience",
+        "detail": "Programme welcomes experience in game development or other applicable skills"
+       },
+       {
+        "item": "Language",
+        "detail": "Fluent English (oral and written); proof of language proficiency required"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "PDF of up to 5 games or projects across up to 7 pages; shortlisted applicants do a preliminary exercise before interview"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "Autumn 2027",
+       "opens": "7 Dec 2026",
+       "deadline": "5 Jan 2027",
+       "status": "Open now"
+      },
+      "how_to_apply": [
+       "Collect certificates for every study and job you list (only certified items count)",
+       "Make the portfolio PDF: up to 5 games or projects, 7 pages",
+       "Apply in Aalto's online form between 7 Dec 2026 and 5 Jan 2027",
+       "Complete the preliminary exercise if shortlisted, then interview"
+      ],
+      "programs": [
+       {
+        "institute": "Aalto University, School of Arts, Design and Architecture",
+        "city": "Espoo, Finland",
+        "course": "Game Design and Development, Master of Arts",
+        "duration": "2 years, 120 ECTS",
+        "language": "English",
+        "tuition": "€20,000 (≈₹19.8 lakh) a year (non-EU/EEA)",
+        "entry": "Relevant bachelor's, or other eligibility on skills and work experience",
+        "link": "https://www.aalto.fi/en/study-options/game-design-and-development-master-of-arts-art-and-design",
+        "note": "Application round for autumn 2027 is open until 5 Jan 2027",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits game makers without a degree, through a formal other-eligibility route at a strong, industry-linked school that is open now. Those who will hold a bachelor's by the cut-off apply the normal way. A full fee waiver exists but is rare and does not cover living costs.",
+      "sources": [
+       {
+        "label": "Aalto: Game Design and Development MA",
+        "url": "https://www.aalto.fi/en/study-options/game-design-and-development-master-of-arts-art-and-design"
+       },
+       {
+        "label": "Aalto: Other eligibility, art and design",
+        "url": "https://www.aalto.fi/en/admission-services/other-eligibility-for-higher-education-field-of-art-and-design"
+       },
+       {
+        "label": "Aalto: Scholarships and tuition fees",
+        "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees"
+       }
+      ],
+      "unconfirmed": [
+       "Bachelor's cut-off date and document deadline for the 2027 round",
+       "Whether other-eligibility applicants can receive the Excellence Scholarship",
+       "Dates of the autumn 2028 round"
+      ],
+      "plan": {
+       "start": "Aug",
+       "open": [
+        "Dec",
+        -1
+       ],
+       "close": [
+        "Jan",
+        0
+       ],
+       "known": {}
+      },
+      "short": "Aalto University Game Design and Develop",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#FFFFFF",
+       "#002F6C"
+      ],
+      "badge": "Partially Funded",
+      "flag": "fi"
+     },
+     {
+      "id": "mx-falmouth-game",
+      "track": "games",
+      "name": "Falmouth University Game Design MA",
+      "country": "United Kingdom",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "1-year MA in Cornwall; experience can replace a degree via APL. £19,950, (≈₹23.6 lakh) £3,000 (≈₹3.56 lakh) off for Indian residents.",
+      "level": "MA, 1 year full-time (on campus)",
+      "funding": "Not fully funded",
+      "funding_note": "Partial only: Postgraduate Country Award of £3,000 (≈₹3.56 lakh) (India eligible, automatic) and a £2,000 (≈₹2.37 lakh) Creativity in Everything Award for new international postgraduates, both for September 2027 entry; whether they combine is Unconfirmed.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "£19,950 (≈₹23.6 lakh) for EU/international students, 2027-28 (acceptance fee of £500 to £2,500 (≈₹59,300–₹2.96 lakh) is deducted from tuition)"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "£3,000 (≈₹3.56 lakh) Postgraduate Country Award (India listed, automatic once you pay the acceptance fee); £2,000 (≈₹2.37 lakh) Creativity in Everything Award (automatic for eligible international postgraduates)"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "Typical applicants hold a 2:2 degree or above, or equivalent experience; certified learning, work experience or self-study from the last five years can count through Accreditation of Prior Learning (APL)"
+       },
+       {
+        "item": "Experience",
+        "detail": "Must have been gained within the last five years; applicants relying on experience may pay an application fee"
+       },
+       {
+        "item": "Language",
+        "detail": "IELTS Academic 6.5 overall, at least 6.0 Speaking and 5.5 in Reading, Writing and Listening"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "One link to a digital portfolio or store with about three pieces of work"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "September 2027",
+       "opens": "Unconfirmed",
+       "deadline": "Unconfirmed",
+       "status": "Unconfirmed"
+      },
+      "how_to_apply": [
+       "Gather proof of work or self-study from the last five years for APL",
+       "Prepare one portfolio link with about three pieces",
+       "Take IELTS Academic (6.5 overall)",
+       "Apply online through Falmouth's Apply now link"
+      ],
+      "programs": [
+       {
+        "institute": "Falmouth University",
+        "city": "Penryn, Cornwall, UK",
+        "course": "Game Design MA",
+        "duration": "1 year full-time",
+        "language": "English",
+        "tuition": "£19,950 (≈₹23.6 lakh) (international, 2027-28)",
+        "entry": "2:2 degree or equivalent experience; APL for work or self-study in the last five years",
+        "link": "https://www.falmouth.ac.uk/study/postgraduate/game-design",
+        "note": "On campus at Penryn, not online",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Penryn_Campus.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Penryn_Campus.jpg",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits game makers whose recent work or self-study can count through APL. It is the shortest, cheapest UK option here, and up to £5,000 (≈₹5.93 lakh) in automatic awards may apply, but about £15,000 (≈₹17.8 lakh) plus living costs remain. No full scholarship was found.",
+      "sources": [
+       {
+        "label": "Falmouth: Game Design MA",
+        "url": "https://www.falmouth.ac.uk/study/postgraduate/game-design"
+       },
+       {
+        "label": "Falmouth: Postgraduate Country Awards",
+        "url": "https://www.falmouth.ac.uk/study/student-funding/scholarships-international-students/postgraduate-country-awards"
+       },
+       {
+        "label": "Falmouth: Creativity in Everything Award",
+        "url": "https://www.falmouth.ac.uk/study/student-funding/scholarships-international-students/creativity-everything-award"
+       }
+      ],
+      "unconfirmed": [
+       "Application deadline",
+       "Whether the two awards can be combined",
+       "APL application fee amount",
+       "Figures for 2028 entry"
+      ],
+      "plan": {
+       "start": "Sep",
+       "open": null,
+       "close": null,
+       "known": {}
+      },
+      "short": "Falmouth University Game Design MA",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#012169",
+       "#FFFFFF",
+       "#C8102E"
+      ],
+      "badge": "Partially Funded",
+      "flag": "gb"
+     },
+     {
+      "id": "mx-nfts-games",
+      "track": "games",
+      "name": "NFTS MFA Games Design and Development",
+      "country": "United Kingdom",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "2-year MFA near London; a strong portfolio can replace a degree. £27,600 (≈₹32.7 lakh) a year, no international funding.",
+      "level": "Master of Fine Art (MFA), 2 years full-time",
+      "funding": "Not fully funded",
+      "funding_note": "No funding for international students: NFTS says it does not currently have any funding available to support International / EU / EEA students.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "£27,600 (≈₹32.7 lakh) a year for international students (January 2027 intake; fees updated each June)"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "None for international students; NFTS points to home-country schemes and its International Funding Guide"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "NFTS will consider applicants without a degree if they have an impressive portfolio, a creative track record or an alternative qualification"
+       },
+       {
+        "item": "Experience",
+        "detail": "Games development experience welcome but not essential"
+       },
+       {
+        "item": "Language",
+        "detail": "English; NFTS links a separate visa and English requirements page (score Unconfirmed)"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "Online portfolio (YouTube, shared folder or website): sketches, illustrations, animations, sample games, design documents"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "January 2027 (next: January 2028)",
+       "opens": "Unconfirmed",
+       "deadline": "Late applications accepted for January 2027; 2028 deadline Unconfirmed",
+       "status": "Open now"
+      },
+      "how_to_apply": [
+       "Build an online portfolio with playable games, design documents and art",
+       "Apply on the NFTS course page (applications for January 2027 are in the late stage)",
+       "Watch the page for the January 2028 deadline"
+      ],
+      "programs": [
+       {
+        "institute": "National Film and Television School (NFTS)",
+        "city": "Beaconsfield, UK",
+        "course": "Games Design and Development (MFA)",
+        "duration": "2 years full-time",
+        "language": "English",
+        "tuition": "£27,600 (≈₹32.7 lakh) a year (international, Jan 2027)",
+        "entry": "No degree needed with an impressive portfolio, creative track record or alternative qualification",
+        "link": "https://nfts.co.uk/games-design-and-development",
+        "note": "In person at the Beaconsfield main campus",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NFTS_TV_Studio_in_2018.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:NFTS_TV_Studio_in_2018.jpg",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits game makers with a strong portfolio but no degree, at one of the UK's most respected game schools. The catch is money: about £55,000 (≈₹65.2 lakh) in fees over two years and no NFTS funding for Indians. No full scholarship was found for this route.",
+      "sources": [
+       {
+        "label": "NFTS: Games Design and Development",
+        "url": "https://nfts.co.uk/games-design-and-development"
+       },
+       {
+        "label": "NFTS: Scholarships and Funding",
+        "url": "https://nfts.co.uk/scholarships-and-funding"
+       }
+      ],
+      "unconfirmed": [
+       "Deadline for the January 2028 intake",
+       "English test and score",
+       "Fee for 2028 (updated each June)"
+      ],
+      "plan": {
+       "start": "Jan",
+       "open": null,
+       "close": null,
+       "known": {}
+      },
+      "short": "NFTS MFA Games Design and Development",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#012169",
+       "#FFFFFF",
+       "#C8102E"
+      ],
+      "badge": "Self-funded",
+      "flag": "gb"
+     },
+     {
+      "id": "mx-ual-lcc-games",
+      "track": "games",
+      "name": "UAL London College of Communication MA Games Design",
+      "country": "United Kingdom",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "12-month London MA; industry experience can count in exceptional cases. £31,510, (≈₹37.4 lakh) £5,000 (≈₹5.93 lakh) off for India.",
+      "level": "MA, 12 months full-time from 2027/28",
+      "funding": "Not fully funded",
+      "funding_note": "Partial only: the UAL India £5,000 (≈₹5.93 lakh) Postgraduate Scholarship covers this course, judged from your course application. UAL's £10,000 (≈₹11.9 lakh) international scholarship needs a 2:1 degree, so it does not fit this route.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "£31,510 (≈₹37.4 lakh) for international students, 2027/28 entry (subject to change for 2028/29)"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "UAL India £5,000 (≈₹5.93 lakh) Postgraduate Scholarship: fee reduction for offer holders with a home address in India; MA Games Design is on its course list"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "Normally an honours-degree level education; applicants who do not meet this may still be considered in exceptional cases (APEL) based on related experience, personal statement and references; relevant industry experience is considered"
+       },
+       {
+        "item": "Experience",
+        "detail": "Coding experience required (can be fairly basic)"
+       },
+       {
+        "item": "Language",
+        "detail": "IELTS 6.5 overall, at least 5.5 in each skill"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "Up to 10 pages including a video task, work from at least 5 projects"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "September 2027",
+       "opens": "Unconfirmed",
+       "deadline": "Round 2: 17 Feb 2027, 1pm GMT (Round 1 closed 1 Dec 2026)",
+       "status": "Open now"
+      },
+      "how_to_apply": [
+       "Prepare a 10-page portfolio from at least 5 projects plus the video task",
+       "Write a personal statement that makes the case for your industry experience",
+       "Apply through UAL by 17 Feb 2027 (Round 2)",
+       "Keep a home address in India so the £5,000 (≈₹5.93 lakh) India scholarship can apply"
+      ],
+      "programs": [
+       {
+        "institute": "University of the Arts London, London College of Communication",
+        "city": "London (Elephant & Castle)",
+        "course": "MA Games Design",
+        "duration": "12 months full-time (2027/28 onwards)",
+        "language": "English",
+        "tuition": "£31,510 (≈₹37.4 lakh) (international, 2027/28)",
+        "entry": "Honours-degree level, or exceptional cases on related or industry experience (APEL)",
+        "link": "https://arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc",
+        "note": "Course moves to a new building across the road at Elephant & Castle",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/University_of_the_Arts_at_the_Elephant_and_Castle_%28geograph_4476299%29.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:University_of_the_Arts_at_the_Elephant_and_Castle_%28geograph_4476299%29.jpg",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits experienced game professionals without a degree who can fund a London MA; industry experience is considered only in exceptional cases. It is the priciest option here, and the India £5,000 (≈₹5.93 lakh) scholarship softens it only slightly. No full scholarship was found for applicants without a degree.",
+      "sources": [
+       {
+        "label": "UAL: MA Games Design (LCC)",
+        "url": "https://arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc"
+       },
+       {
+        "label": "UAL India £5,000 Postgraduate Scholarship",
+        "url": "https://www.arts.ac.uk/study-at-ual/fees-and-funding/scholarships-search/ual-india-5,000-postgraduate-scholarship"
+       },
+       {
+        "label": "UAL International Postgraduate £10,000 Scholarships",
+        "url": "https://www.arts.ac.uk/study-at-ual/fees-and-funding/scholarships-search/ual-international-postgraduate-10,000-scholarships"
+       }
+      ],
+      "unconfirmed": [
+       "Fee and deadlines for 2028 entry",
+       "How many India scholarships are given",
+       "Opening date for applications"
+      ],
+      "plan": {
+       "start": "Sep",
+       "open": null,
+       "close": [
+        "Feb",
+        0
+       ],
+       "known": {}
+      },
+      "short": "UAL London College of Communication MA G",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#012169",
+       "#FFFFFF",
+       "#C8102E"
+      ],
+      "badge": "Partially Funded",
+      "flag": "gb"
      }
     ]
    },
@@ -2950,27 +3491,79 @@ window.TRACKS = [
       ],
       "programs": [
        {
+        "institute": "Ubisoft Montréal",
+        "city": "Montréal",
+        "course": "Programmers, designers, artists, animators, producers",
+        "duration": "Permanent",
+        "language": "French or English (depends on role); French classes offered",
+        "tuition": "Salary paid",
+        "entry": "FAQ: 'We have an international mobility team that will assist you with work permits and immigration procedures.' International applicants need at least an undergraduate degree and three years of related experience.",
+        "link": "https://montreal.ubisoft.com/your-career",
+        "note": "Degree + 3 years' experience required for international hires.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ubisoft_Montreal.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Ubisoft_Montreal.jpg",
+         "caption": ""
+        }
+       },
+       {
         "institute": "Ubisoft Toronto",
         "city": "Toronto",
-        "course": "Game dev roles",
+        "course": "Programmers, designers, artists, animators",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Relocation page: in-house relocation support, 'Immigration support catered to your needs', spousal career support and help with permanent resident application.",
         "link": "https://toronto.ubisoft.com/relocation",
-        "note": "Global Mobility team: relocation, immigration help and support with permanent residence",
+        "note": "Has moved staff from over 26 countries.",
         "photo": null
        },
        {
-        "institute": "Cinesite",
-        "city": "Montréal / Vancouver",
-        "course": "Animation and VFX roles",
-        "duration": "Permanent/contract",
-        "language": "English/French",
-        "tuition": "Paid job",
-        "entry": "Showreel",
-        "link": "https://cinesite.com/?p=4534",
-        "note": "Applicants needing a visa can apply; not all jobs are eligible",
+        "institute": "Behaviour Interactive",
+        "city": "Montréal",
+        "course": "Programmers, designers, artists; internships",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Careers page 'Foreign Candidates' section: an Immigration and Mobility team evaluates 'immigration and relocation options', handles the work permit process for your family, airport pickup and temporary housing help.",
+        "link": "https://bhvr.com/?p=20738",
+        "note": "Detailed foreign-candidate process published.",
+        "photo": null
+       },
+       {
+        "institute": "Eidos-Montréal",
+        "city": "Montréal",
+        "course": "Programmers, designers, artists",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.eidosmontreal.com/careers",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Relic Entertainment",
+        "city": "Vancouver",
+        "course": "Programmers, designers, artists, producers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated (official page not checked).",
+        "link": "https://relic.com/",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "EA Vancouver (EA SPORTS)",
+        "city": "Burnaby (Vancouver)",
+        "course": "Engineers, artists, designers, producers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated (page could not be loaded).",
+        "link": "https://www.ea.com/en-ca/ea-studios/ea-sports/job-opportunities/locations/vancouver",
+        "note": "Visa stance not stated.",
         "photo": null
        }
       ],
@@ -3007,7 +3600,9 @@ window.TRACKS = [
        "#FF0000",
        "#FFFFFF",
        "#FF0000"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "ca"
      },
      {
       "id": "route-de-bluecard-it",
@@ -3072,13 +3667,61 @@ window.TRACKS = [
        {
         "institute": "InnoGames",
         "city": "Hamburg",
-        "course": "Game dev roles",
+        "course": "Programmers, game designers, artists; IT apprenticeship",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
+        "language": "English (company language); free German lessons for 12 months",
+        "tuition": "Salary paid",
+        "entry": "Careers page: '30% of our colleagues came to us from outside Germany'; relocation support covers 'Work permit and registration with the local authorities'.",
         "link": "https://www.innogames.com/career/",
-        "note": "Relocation support includes the work permit and registration; German lessons for 12 months",
+        "note": "Visas not named, but work-permit help is.",
+        "photo": null
+       },
+       {
+        "institute": "Crytek",
+        "city": "Frankfurt",
+        "course": "Programmers, designers, artists, technical animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed; German courses offered",
+        "tuition": "Salary paid",
+        "entry": "Job listing: 'relocation budget and full coverage of flights', 'extensive assistance with visa, work permits', and a furnished company apartment for the first three months.",
+        "link": "https://jobs.lever.co/crytek/f9696ab2-0738-4c5d-bb7f-a09dd1a47624",
+        "note": "Statement taken from one listing (Junior Technical Animator).",
+        "photo": null
+       },
+       {
+        "institute": "Wooga",
+        "city": "Berlin",
+        "course": "Game designers, engineers, artists, product roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed; free German classes",
+        "tuition": "Salary paid",
+        "entry": "Benefits page: 'We support relocation for you and your family', 'We will support your VISA application (when applicable)', plus a relocation allowance.",
+        "link": "https://www.wooga.com/jobs/benefits",
+        "note": "Staff from over 50 nations.",
+        "photo": null
+       },
+       {
+        "institute": "YAGER",
+        "city": "Berlin",
+        "course": "Directors, designers, artists, engineers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Job listing: 'We offer relocation packages and budgets, provide temporary accommodation, administrative support'. Visas not mentioned.",
+        "link": "https://yager.jobs.personio.de/job/2525486",
+        "note": "Visa stance not stated; relocation stated.",
+        "photo": null
+       },
+       {
+        "institute": "Ubisoft Blue Byte (Düsseldorf, Mainz, Berlin)",
+        "city": "Düsseldorf / Mainz / Berlin",
+        "course": "Programmers, designers, artists",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://bluebyte.ubisoft.com/en/jobs",
+        "note": "Visa stance not stated.",
         "photo": null
        }
       ],
@@ -3115,7 +3758,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "de"
      },
      {
       "id": "route-fi-specialist",
@@ -3179,26 +3824,70 @@ window.TRACKS = [
       "programs": [
        {
         "institute": "Remedy Entertainment",
-        "city": "Espoo",
-        "course": "Game dev roles",
+        "city": "Espoo (Helsinki area)",
+        "course": "Programmers, designers, artists, writers",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
+        "language": "Unconfirmed; optional Finnish classes",
+        "tuition": "Salary paid",
+        "entry": "Careers page: relocation agent, up to 3 weeks' temporary housing when moving from abroad, an annual flight home if relocated, and a spouse programme. Visas/work permits not mentioned.",
         "link": "https://www.remedygames.com/careers",
-        "note": "Relocation agent and up to 3 weeks' temporary housing; visa help not stated",
+        "note": "Relocation stated; visa stance not stated.",
         "photo": null
        },
        {
         "institute": "Supercell",
         "city": "Helsinki",
-        "course": "Game dev roles",
+        "course": "Engineers, game artists, designers, product roles",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Joining page: Relocation and Global Mobility teams help 'you and your family relocate'; onsite interview travel covered. Visas not mentioned.",
         "link": "https://supercell.com/en/careers/joining-supercell",
-        "note": "Global Mobility team relocates you and family; visa help not stated",
+        "note": "Relocation stated; visa stance not stated.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Supercell_head_office_in_February_2024.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Supercell_head_office_in_February_2024.jpg",
+         "caption": ""
+        }
+       },
+       {
+        "institute": "Housemarque (PlayStation Studios)",
+        "city": "Helsinki",
+        "course": "Programmers, artists, riggers, designers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Careers page: 'Tailored immigration and relocation package'; 'we'll help you with everything from applying for the work permit', including spouse and kids.",
+        "link": "https://housemarque.com/careers",
+        "note": "Work-permit help explicitly stated.",
+        "photo": null
+       },
+       {
+        "institute": "Rovio",
+        "city": "Espoo",
+        "course": "Game designers, developers, artists, product roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Rovio article (Aug 2023): relocation services 'extend to assisting with all immigration and visa-related matters for incoming employees'.",
+        "link": "https://www.rovio.com/articles/navigating-relocation-how-rovio-supports-employees-moving-across-the-globe/",
+        "note": "Article describes support for senior hires; 2023 source.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rovio_Entertainment_hdqtrs_%282016_%E2%80%93%29_Keilaranta_7_Espoo.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Rovio_Entertainment_hdqtrs_%282016_%E2%80%93%29_Keilaranta_7_Espoo.jpg",
+         "caption": ""
+        }
+       },
+       {
+        "institute": "Small Giant Games",
+        "city": "Helsinki",
+        "course": "Game developers, artists, product roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.smallgiantgames.com/careers",
+        "note": "Visa stance not stated.",
         "photo": null
        }
       ],
@@ -3234,7 +3923,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#002F6C"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "fi"
      },
      {
       "id": "route-jp-engineer-humanities",
@@ -3300,25 +3991,69 @@ window.TRACKS = [
        {
         "institute": "PlatinumGames",
         "city": "Osaka",
-        "course": "Game dev roles",
+        "course": "Programmers, artists, animators, technical artists",
         "duration": "Permanent",
-        "language": "Japanese",
-        "tuition": "Paid job",
-        "entry": "Portfolio; JLPT N3+ advised",
+        "language": "Japanese: JLPT N3 minimum, N2 preferred",
+        "tuition": "Salary paid",
+        "entry": "FAQ: 'Visa and relocation support will be provided to qualified applicants on a case-by-case basis.' No remote work; Osaka office only.",
         "link": "https://www.platinumgames.com/official-blog/jobs/faqs",
-        "note": "Visa and relocation support case by case; no remote work",
+        "note": "Japanese needed; applicants already in Japan get a slight edge.",
         "photo": null
        },
        {
-        "institute": "Wizcorp (Keywords Studios)",
+        "institute": "Kojima Productions",
         "city": "Tokyo",
-        "course": "Experienced engineers and tech artists",
+        "course": "Development and non-development roles",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Experience",
-        "link": "https://www.keywordsstudios.com/en/keywords-studios-relocate-to-apac",
-        "note": "Visa sponsorship and Japanese lessons",
+        "language": "Japanese or English (some roles need Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: overseas applicants can apply, must relocate to Japan; the studio provides visa assistance and housing help after hire.",
+        "link": "https://kojimaproductions.jp/en/careers_faq",
+        "note": "Hires regardless of nationality.",
+        "photo": null
+       },
+       {
+        "institute": "Capcom",
+        "city": "Osaka",
+        "course": "Game creators (programmers, designers, artists)",
+        "duration": "Permanent",
+        "language": "Unconfirmed (likely Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.capcom.co.jp/recruit/english",
+        "note": "Visa stance not stated.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CAPCOM%E6%9C%AC%E7%A4%BE.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:CAPCOM%E6%9C%AC%E7%A4%BE.jpg",
+         "caption": ""
+        }
+       },
+       {
+        "institute": "Square Enix",
+        "city": "Tokyo / Osaka",
+        "course": "Game development roles",
+        "duration": "Permanent",
+        "language": "Unconfirmed (likely Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://square-enix-games.com/jobs/games",
+        "note": "Visa stance not stated. Japan roles are on a separate Japanese recruit site.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Square_Enix_HQ_%28Shinjuku_Eastside_Square%29.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Square_Enix_HQ_%28Shinjuku_Eastside_Square%29.jpg",
+         "caption": ""
+        }
+       },
+       {
+        "institute": "Keywords Studios (Tokyo)",
+        "city": "Tokyo",
+        "course": "Game designers, technical designers, localization/QA",
+        "duration": "Permanent",
+        "language": "Japanese preferred, not required (one listing)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.keywordsstudios.com/en/careers/browse-careers/Wd9-tokyo-pride-2025-game-development-opportunites",
+        "note": "Visa stance not stated.",
         "photo": null
        }
       ],
@@ -3353,7 +4088,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "jp"
      },
      {
       "id": "route-nl-highly-skilled-migrant",
@@ -3421,15 +4158,39 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "Guerrilla Games",
+        "institute": "Guerrilla (PlayStation Studios)",
         "city": "Amsterdam",
-        "course": "Game dev roles",
+        "course": "Programmers, designers, artists, animators, producers",
         "duration": "Permanent",
         "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
+        "tuition": "Salary paid",
+        "entry": "Relocation page: helps with 'immigration and visa/permits', a Tax Consultant helps apply for the 30% ruling, a tax-free relocation allowance, and two months in a fully paid central Amsterdam apartment.",
         "link": "https://guerrilla-games.com/join/relocation",
-        "note": "Relocation consultant handles visa/permits; 2 months' paid apartment; relocation allowance; help applying for the 30% tax ruling",
+        "note": "Strongest relocation package found in the Netherlands.",
+        "photo": null
+       },
+       {
+        "institute": "Nixxes Software (PlayStation Studios)",
+        "city": "Utrecht",
+        "course": "Programmers (graphics, optimization, online), producers; internships",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.nixxes.com/job/online-programmer",
+        "note": "Visa stance not stated. Listing checked had expired.",
+        "photo": null
+       },
+       {
+        "institute": "Triumph Studios (Paradox)",
+        "city": "Delft",
+        "course": "C++ gameplay/engine/tools programmers; design and art internships",
+        "duration": "Permanent",
+        "language": "English (applications in English)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://career.paradoxplaza.com/jobs/5654882-c-gameplay-programmer",
+        "note": "Visa stance not stated.",
         "photo": null
        }
       ],
@@ -3465,7 +4226,9 @@ window.TRACKS = [
        "#AE1C28",
        "#FFFFFF",
        "#21468B"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "nl"
      },
      {
       "id": "route-se-work-permit",
@@ -3531,13 +4294,61 @@ window.TRACKS = [
        {
         "institute": "Massive Entertainment (Ubisoft)",
         "city": "Malmö",
-        "course": "Game dev roles",
+        "course": "Programmers, designers, artists, animators",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
+        "language": "Unconfirmed; Swedish classes for movers",
+        "tuition": "Salary paid",
+        "entry": "Living-in-Sweden page: helps with the 'work permit application', relocation guidance, tax and social insurance, and a partner community.",
         "link": "https://massive.se/career/living-in-sweden",
-        "note": "Helps with the work permit application, relocation, tax and Swedish classes",
+        "note": "Work-permit help explicitly stated.",
+        "photo": null
+       },
+       {
+        "institute": "DICE (Electronic Arts)",
+        "city": "Stockholm",
+        "course": "Engineers, designers, artists; internships",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Welcome page: 'EA has a Global Mobility team that is responsible for all aspects of relocation, tax, and immigration issues' and 'several relocation packages'.",
+        "link": "https://www.dice.se/valkommen-till-sverige",
+        "note": "Immigration support via EA Global Mobility.",
+        "photo": null
+       },
+       {
+        "institute": "Paradox Interactive",
+        "city": "Stockholm",
+        "course": "Programmers, designers, UX, producers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://career.paradoxplaza.com/pages/stockholm-office",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Embark Studios",
+        "city": "Stockholm",
+        "course": "Designers, engineers, artists, producers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://careers.embark-studios.com/pages/culture",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Avalanche Studios Group",
+        "city": "Stockholm / Malmö",
+        "course": "Programmers, designers, artists, animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "One listing (Senior Gameplay Programmer) says 'relocation assistance is not available for this role'. Visas not mentioned.",
+        "link": "https://jobs.lever.co/avalanchestudios",
+        "note": "Visa stance not stated; relocation varies by role.",
         "photo": null
        }
       ],
@@ -3570,7 +4381,9 @@ window.TRACKS = [
       "colors": [
        "#006AA7",
        "#FECC00"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "se"
      },
      {
       "id": "route-uk-skilled-worker",
@@ -3639,28 +4452,68 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "Sumo Digital",
-        "city": "Sheffield and other UK studios",
-        "course": "Game dev roles",
+        "institute": "Creative Assembly (SEGA)",
+        "city": "Horsham",
+        "course": "Programmers, designers, artists, QA; traineeships",
         "duration": "Permanent",
         "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
-        "link": "https://sumo-digital.com/careers?page=4",
-        "note": "Careers page offers relocation packages; visa sponsorship not stated",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: wants applications 'from all over the world'; 'we work hard to support you through the working visa application process' and provides 'visa and relocation assistance'. Traineeships are open worldwide.",
+        "link": "https://www.creative-assembly.com/careers",
+        "note": "Strongest visa statement among UK game studios checked (official FAQ).",
         "photo": null
        },
        {
-        "institute": "Cinesite",
-        "city": "London",
-        "course": "Animation and VFX roles",
-        "duration": "Permanent/contract",
+        "institute": "Sumo Digital",
+        "city": "Sheffield (HQ) and other UK studios",
+        "course": "Programmers, designers, artists, QA",
+        "duration": "Permanent",
         "language": "English",
-        "tuition": "Paid job",
-        "entry": "Showreel",
-        "link": "https://cinesite.com/?p=4534",
-        "note": "FAQ says applicants needing a visa can apply, but not all jobs are eligible and most need a degree or several years' experience",
+        "tuition": "Salary paid",
+        "entry": "Official careers page lists 'relocation packages'. A (now closed) Global Mobility Manager advert listed 'Visa Sponsorship' and 'Relocation Support to the UK' as benefits.",
+        "link": "https://sumo-digital.com/careers",
+        "note": "Visa sponsorship mentioned only in a closed job advert (seen via Hitmarker), not on the careers page itself.",
         "photo": null
+       },
+       {
+        "institute": "Playground Games (Xbox)",
+        "city": "Royal Leamington Spa",
+        "course": "Engineers, designers, artists, producers",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "An official job page says 'Relocation assistance is available if required'. Visa sponsorship not stated.",
+        "link": "https://playground-games.com/careers/oA4LyfwH",
+        "note": "Visa stance not stated; relocation help stated on one listing.",
+        "photo": null
+       },
+       {
+        "institute": "Splash Damage",
+        "city": "Bromley (London)",
+        "course": "Programmers, designers, artists, animators",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "A past (closed) job advert offered 'Bespoke VISA and relocation packages for you and your family'. Current benefits page does not mention visas.",
+        "link": "https://careers.splashdamage.com/benefits",
+        "note": "Check each current listing; visa support seen only on a closed advert.",
+        "photo": null
+       },
+       {
+        "institute": "Rockstar North (Rockstar Games)",
+        "city": "Edinburgh",
+        "course": "Programmers, artists, designers, animators",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated. A London listing only asks for details of UK work eligibility.",
+        "link": "https://job-boards.greenhouse.io/rockstargames",
+        "note": "Visa stance not stated.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rockstar_North_HQ%2C_Edinburgh%2C_Scotland.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Rockstar_North_HQ%2C_Edinburgh%2C_Scotland.jpg",
+         "caption": ""
+        }
        }
       ],
       "fit": "Suits developers and artists with shipped titles and a few years in industry. The visa doesn't ask for a degree, but junior roles checked at Frontier and Framestore said no sponsorship, and the £41,700 (≈₹49.4 lakh) floor is high for a first job.",
@@ -3708,7 +4561,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "gb"
      }
     ]
    },
@@ -3824,7 +4679,9 @@ window.TRACKS = [
        "#B22234",
        "#FFFFFF",
        "#3C3B6E"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "us"
      },
      {
       "id": "route-wigi-get-in-the-game",
@@ -3940,7 +4797,9 @@ window.TRACKS = [
        "#B22234",
        "#FFFFFF",
        "#3C3B6E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "us"
      },
      {
       "id": "route-xsolla-scholarship",
@@ -4069,7 +4928,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "us"
      }
     ]
    },
@@ -4240,7 +5101,9 @@ window.TRACKS = [
       "colors": [
        "#003399",
        "#FFCC00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "eu"
      },
      {
       "id": "extra-digicrea",
@@ -4412,7 +5275,9 @@ window.TRACKS = [
       "colors": [
        "#003399",
        "#FFCC00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "eu"
      },
      {
       "id": "extra-csc-china",
@@ -4582,7 +5447,9 @@ window.TRACKS = [
       "colors": [
        "#EE1C25",
        "#FFDE00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "cn"
      },
      {
       "id": "extra-brunei-bdgs",
@@ -4737,7 +5604,9 @@ window.TRACKS = [
        "#F7E017",
        "#FFFFFF",
        "#000000"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "bn"
      },
      {
       "id": "extra-commonwealth-masters",
@@ -4885,37 +5754,14 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
      }
     ]
    }
   ],
-  "masters": [
-   {
-    "institute": "National Film and Television School (NFTS)",
-    "course": "Games Design and Development (MFA, 2 years)",
-    "city": "UK (campus town Unconfirmed)",
-    "rule": "Will consider applicants who do not have a degree if they have an impressive portfolio, a creative track record or an alternative qualification; games development experience welcome but not essential.",
-    "link": "https://nfts.co.uk/games-design-and-development",
-    "funding_without_degree": "NFTS says its funding is for UK citizens meeting residency rules and points international applicants to its funding guide; no international scholarship is listed. International fee £27,600 (≈₹32.7 lakh) a year (Jan 2027 intake). Chevening needs an undergraduate degree, so it cannot pay for this."
-   },
-   {
-    "institute": "Falmouth University",
-    "course": "Game Design MA (1 year, Penryn)",
-    "city": "Penryn, UK",
-    "rule": "Typical applicants hold a 2:2 degree or above, or equivalent experience; learning from work or self-study in the last five years can count through Accreditation of Prior Learning (APL). One portfolio link with about three pieces of work.",
-    "link": "https://www.falmouth.ac.uk/study/postgraduate/game-design",
-    "funding_without_degree": "No international scholarship named on the course page, only a general postgraduate funding page. International fee £19,950 (≈₹23.6 lakh) (2026-27 and 2027-28). No official source found of a full scholarship for applicants admitted without a degree."
-   },
-   {
-    "institute": "Aalto University",
-    "course": "Game Design and Development, Master of Arts (Art and Design)",
-    "city": "Espoo, Finland",
-    "rule": "'Other eligibility' for Master of Arts programmes: applicants without a higher education degree can apply on 'sufficient knowledge and skills, gained by means of other studies and/or work experience', backed by a CV plus study and work certificates. Not usable if you hold or will hold a bachelor's by 31 July 2027. Autumn 2027 applications 7 Dec 2026–5 Jan 2027, documents by 12 Jan 2027.",
-    "link": "https://www.aalto.fi/en/admission-services/other-eligibility-for-higher-education-field-of-art-and-design",
-    "funding_without_degree": "Unconfirmed: the programme page could not be read, so tuition, scholarships and whether they apply to this route were not checked."
-   }
-  ]
+  "masters": []
  },
  {
   "id": "animation",
@@ -5099,7 +5945,9 @@ window.TRACKS = [
       "colors": [
        "#003399",
        "#FFCC00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "eu"
      },
      {
       "id": "stipendium-hungaricum",
@@ -5199,6 +6047,18 @@ window.TRACKS = [
          "page": "https://commons.wikimedia.org/wiki/File:MOME_Base%2C_W%2C_2025_Vir%C3%A1nyos.jpg",
          "caption": ""
         }
+       },
+       {
+        "institute": "Budapest Metropolitan University (METU), Faculty of Art and Creative Industries",
+        "city": "Budapest",
+        "course": "Animation BA (Animation Designer)",
+        "duration": "6 semesters",
+        "language": "English",
+        "tuition": "Covered by Stipendium Hungaricum (listed as available)",
+        "entry": "Unconfirmed",
+        "link": "https://tempus.tpf.hu/studyfinder/index/show/468",
+        "note": "Bachelor's level only, so it means a second bachelor's; no preparatory year offered under the scholarship.",
+        "photo": null
        }
       ],
       "fit": "Suits graduates of any field with a portfolio mixing animation, concept art and game work; no grade minimum is stated. The stipend is small, and this is the only animation Master's on the list, so one rejection ends the route for that year.",
@@ -5238,6 +6098,22 @@ window.TRACKS = [
        {
         "label": "Study in Hungary – MOME Animation MA",
         "url": "https://tempus.tpf.hu/studyfinder/index/show/493"
+       },
+       {
+        "label": "Tempus Study Finder: METU Animation BA",
+        "url": "https://tempus.tpf.hu/studyfinder/index/show/468"
+       },
+       {
+        "label": "Stipendium Hungaricum: BA Film and Media Studies (Kaposvár)",
+        "url": "https://apply.stipendiumhungaricum.hu/courses/course/2978"
+       },
+       {
+        "label": "Tempus Study Finder: MOME Animation MA",
+        "url": "https://tempus.tpf.hu/studyfinder/index/show/493"
+       },
+       {
+        "label": "MOME animation area",
+        "url": "https://mome.hu/en/terulet/animacio"
        }
       ],
       "unconfirmed": [
@@ -5247,7 +6123,11 @@ window.TRACKS = [
        "MOME's 2027 admission round dates beyond the 15 January 2027 Stipendium Hungaricum deadline.",
        "2027/28 portfolio format (to be posted by MOME from 30 Oct 2026)",
        "2027 MOME deadlines (the MOME page read shows 2024 dates)",
-       "Whether Budapest Metropolitan University's English Animation BA is offered under Stipendium Hungaricum"
+       "Whether Budapest Metropolitan University's English Animation BA is offered under Stipendium Hungaricum",
+       "MOME Animation MA in English remains the only animation Master's found on the SH list",
+       "MOME Animation BA is taught in Hungarian (not added)",
+       "METU and MATE entry requirements",
+       "Hungarian University of Fine Arts and University of Pécs: no SH animation programme found"
       ],
       "short": "Stipendium Hungaricum",
       "deadline_iso": "2027-01-15",
@@ -5274,7 +6154,9 @@ window.TRACKS = [
        "#CE2939",
        "#FFFFFF",
        "#477050"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "hu"
      },
      {
       "id": "chevening",
@@ -5422,6 +6304,62 @@ window.TRACKS = [
         "link": "https://www.escapestudios.ac.uk/courses/postgraduate/3d-animation/",
         "note": "Industry-style studio school; check it appears in Chevening's course search before choosing.",
         "photo": null
+       },
+       {
+        "institute": "Royal College of Art",
+        "city": "London (White City)",
+        "course": "MA Animation",
+        "duration": "1 year full-time (180 credits)",
+        "language": "English",
+        "tuition": "Unconfirmed",
+        "entry": "Portfolio of up to 3 animation/moving-image projects, 2-min video statement, IELTS 6.5 (6.0 writing)",
+        "link": "https://rca.ac.uk/study/programme-finder/animation-ma/",
+        "note": "Selection on merit via portfolio; programme page seen was for an earlier intake, so check current fees and deadline. RCA also lists a GBP 7,000 (≈₹8.3 lakh) international scholarship for some countries.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Darwin_Building_Entrance%2C_Royal_College_of_Art%2C_Jay_Mews.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Darwin_Building_Entrance%2C_Royal_College_of_Art%2C_Jay_Mews.jpg",
+         "caption": ""
+        }
+       },
+       {
+        "institute": "Teesside University",
+        "city": "Middlesbrough",
+        "course": "MA 2D Animation and Stop Motion",
+        "duration": "1 year (Sept start) or 16 months (Jan start)",
+        "language": "English",
+        "tuition": "GBP 17,000 (≈₹20.2 lakh) per year (international, 2026-27)",
+        "entry": "UK 2:2 honours in animation or equivalent; other degrees considered with a strong creative portfolio; English requirement",
+        "link": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_2d_animation_and_stop_motion.cfm",
+        "note": "Hand-drawn 2D and stop-motion focus; January and September intakes.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_main_entrance_to_Teesside_University.JPG?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:The_main_entrance_to_Teesside_University.JPG",
+         "caption": "Main entrance of Teesside University, Middlesbrough"
+        }
+       },
+       {
+        "institute": "Ulster University (Belfast School of Art)",
+        "city": "Belfast",
+        "course": "MA Animation",
+        "duration": "12 months full-time (three semesters, 180 credits)",
+        "language": "English",
+        "tuition": "Unconfirmed",
+        "entry": "At least a 2:2 honours degree or equivalent; portfolio/showreel, proposal and interview; IELTS 6.0 (no band below 5.5)",
+        "link": "https://ulster.ac.uk/courses/202526/animation-37005",
+        "note": "Also runs part-time; the official page seen was for 2025/26 and said fees would be announced.",
+        "photo": null
+       },
+       {
+        "institute": "Kingston University (Kingston School of Art)",
+        "city": "Kingston upon Thames, London",
+        "course": "Computer Animation MA",
+        "duration": "12 months full-time (24 months with placement)",
+        "language": "English",
+        "tuition": "GBP 18,300 (≈₹21.7 lakh) (2026/27) / GBP 21,500 (≈₹25.5 lakh) (2027/28), international full-time",
+        "entry": "Typically 2:2 or higher in animation or a related subject with substantial 3D content; portfolio may be requested; IELTS/TOEFL",
+        "link": "https://kingston.ac.uk/postgraduate-course/computer-animation-ma",
+        "note": "3D character animation focus; January and September starts. Duration read on Prospects (12 months); for scholarships that fund one year only, choose the version without placement.",
+        "photo": null
        }
       ],
       "fit": "Suits career changers with a real animation portfolio: these MAs judge showreels more than marks, and two accept experience in place of a related degree. Chevening still needs a finished bachelor's plus its work-experience rule, and the leadership essays matter as much as a dedicated animation reel.",
@@ -5473,6 +6411,30 @@ window.TRACKS = [
        {
         "label": "UAL CSM MA Character Animation (2 years, so not Chevening-eligible)",
         "url": "https://www.arts.ac.uk/csm/courses/postgraduate/ma-character-animation"
+       },
+       {
+        "label": "RCA MA Animation",
+        "url": "https://rca.ac.uk/study/programme-finder/animation-ma/"
+       },
+       {
+        "label": "Teesside MA 2D Animation and Stop Motion",
+        "url": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_2d_animation_and_stop_motion.cfm"
+       },
+       {
+        "label": "Ulster MA Animation",
+        "url": "https://ulster.ac.uk/courses/202526/animation-37005"
+       },
+       {
+        "label": "Ulster MA Animation (QS listing, 12 months)",
+        "url": "https://www.topuniversities.com/node/4162506"
+       },
+       {
+        "label": "Kingston Computer Animation MA",
+        "url": "https://kingston.ac.uk/postgraduate-course/computer-animation-ma"
+       },
+       {
+        "label": "Kingston Computer Animation (Prospects, duration)",
+        "url": "https://www.prospects.ac.uk/universities/kingston-university-3802/3d-design-10806/courses/computer-animation-41854"
        }
       ],
       "unconfirmed": [
@@ -5485,7 +6447,12 @@ window.TRACKS = [
        "Older Chevening guidance said work before or during the degree counts; the current eligibility page and GOV.UK 2027/28 notice say after the degree. Treat post-degree as the rule.",
        "Whether Escape Studios MA 3D Animation is listed in Chevening's eligible course search",
        "Escape Studios fee may rise if a levy applies (page note)",
-       "2028 entry fees for all four courses (only 2027/28 published)"
+       "2028 entry fees for all four courses (only 2027/28 published)",
+       "RCA MA Animation tuition (fee table not shown on the page read)",
+       "Ulster MA Animation 2026/27 international fee",
+       "Edinburgh College of Art Animation is a 21-month MFA, so it does not fit Chevening's 1-year rule (excluded)",
+       "Staffordshire MA Animation: official course page could not be read, not added",
+       "Kingston Animation MA (separate from Computer Animation) duration not stated on its page, not added"
       ],
       "short": "Chevening",
       "deadline_iso": null,
@@ -5513,7 +6480,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
      },
      {
       "id": "daad-design",
@@ -5636,6 +6605,30 @@ window.TRACKS = [
         "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5308/",
         "note": "Best match for a game developer moving into 3D animation; DAAD does not pay tuition.",
         "photo": null
+       },
+       {
+        "institute": "Filmuniversität Babelsberg KONRAD WOLF",
+        "city": "Potsdam",
+        "course": "Animationsregie (Animation Directing), M.F.A.",
+        "duration": "4 semesters",
+        "language": "German",
+        "tuition": "No tuition; semester contribution applies (amount Unconfirmed)",
+        "entry": "Relevant bachelor's (B.A./B.F.A.); artistic aptitude test with portfolio; German proficiency (level Unconfirmed)",
+        "link": "https://www.filmuniversitaet.de/studium/studienangebot/masterstudiengaenge/animationsregie/",
+        "note": "Winter-semester intake only. German-taught, so plan German to B2/C1 before applying.",
+        "photo": null
+       },
+       {
+        "institute": "Hochschule Darmstadt (h_da), Mediencampus Dieburg",
+        "city": "Dieburg (near Darmstadt)",
+        "course": "M.A. Animation and Game (Creative Direction or Technical Direction)",
+        "duration": "2, 3 or 4 semesters depending on prior ECTS (4 semesters with a 180-ECTS bachelor's)",
+        "language": "English (B2)",
+        "tuition": "No tuition; semester contribution EUR 337 (≈₹33,400)",
+        "entry": "Bachelor's in a related field; two-stage entrance exam (portfolio, then interview); one specialisation only",
+        "link": "https://h-da.de/en/studies/study-programmes/study-programmes/architecture-media-and-design/animation-and-game-direction",
+        "note": "Interdisciplinary animation + games programme, English-taught; winter or summer start. A 3-year Indian bachelor's (180 ECTS) means the 4-semester version.",
+        "photo": null
        }
       ],
       "fit": "Suits graduates in fine art, design, visual communication or film, the first degrees this DAAD scheme asks for; others need a school that admits on portfolio and experience. Germany is the cheapest animation route, and DAAD pays living costs, not tuition. Strong 3D and game-art samples carry the application.",
@@ -5687,6 +6680,18 @@ window.TRACKS = [
        {
         "label": "DAAD International Programmes: ifs MA 3D Animation",
         "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5308/"
+       },
+       {
+        "label": "Filmuniversität Babelsberg Animationsregie",
+        "url": "https://www.filmuniversitaet.de/studium/studienangebot/masterstudiengaenge/animationsregie/"
+       },
+       {
+        "label": "h_da Animation and Game M.A.",
+        "url": "https://h-da.de/en/studies/study-programmes/study-programmes/architecture-media-and-design/animation-and-game-direction"
+       },
+       {
+        "label": "DAAD International Programmes: h_da Animation and Game",
+        "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6274"
        }
       ],
       "unconfirmed": [
@@ -5697,7 +6702,10 @@ window.TRACKS = [
        "Whether DAAD accepts a bachelor's holder for this arts scheme (page asks for a first degree in fine art, design, visual communication or film)",
        "Whether ifs Köln counts as a state-recognised host for DAAD (degree runs with TH Köln)",
        "Whether KHM's Animation/3D field is open to Diploma 2 students",
-       "Exact entry rules for Filmakademie lateral entry into Animation project studies"
+       "Exact entry rules for Filmakademie lateral entry into Animation project studies",
+       "Babelsberg semester contribution and required German level (third-party site says about EUR 380 and DSH-1/2; not read on the official page)",
+       "Kunsthochschule Kassel animation (Trickfilm) is inside the 'Visual Communication' artistic degree, not a Master's (not added)",
+       "No animation Master's found at HAW Hamburg, HFBK or Burg Giebichenstein"
       ],
       "short": "DAAD Arts & Design",
       "deadline_iso": null,
@@ -5719,7 +6727,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "de"
      },
      {
       "id": "goi-ies",
@@ -5814,22 +6824,6 @@ window.TRACKS = [
         "link": "https://iadt.ie/courses/ma-animation/",
         "note": "IADT is on the GOI-IES eligible list. GOI-IES funds one year; the host may extend the fee waiver for three-semester courses.",
         "photo": null
-       },
-       {
-        "institute": "Trinity College Dublin",
-        "city": "Dublin",
-        "course": "MSc Interactive Digital Media",
-        "duration": "1 year full-time (90 ECTS)",
-        "language": "English",
-        "tuition": "Unconfirmed",
-        "entry": "2.1 (60-69%) or higher, exceptions for considerable professional or creative experience; portfolio of digital media or creative technology work",
-        "link": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/",
-        "note": "Adjacent option: moving image and visual computing for a developer, not a pure animation course.",
-        "photo": {
-         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trinity_College_Dublin_Campanile.jpg?width=960",
-         "page": "https://commons.wikimedia.org/wiki/File:Trinity_College_Dublin_Campanile.jpg",
-         "caption": ""
-        }
        }
       ],
       "fit": "Suits animators aiming at IADT's MA, the only real animation Master's on the GOI-IES list; it runs 18 months while the award covers one year, and its RPL route counts industry experience. Trinity is a tech-leaning fallback asking 60%+. Competition is stiff, so strong marks and a strong portfolio help.",
@@ -5869,6 +6863,22 @@ window.TRACKS = [
        {
         "label": "TCD MSc Interactive Digital Media",
         "url": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/"
+       },
+       {
+        "label": "IADT MA Animation (gradireland)",
+        "url": "https://gradireland.com/courses/animation-163064"
+       },
+       {
+        "label": "IADT MA 3D Animation (Sheridan pathway)",
+        "url": "https://iadt.ie/?p=18748"
+       },
+       {
+        "label": "DkIT MSc Computer Animation Production",
+        "url": "https://www.dkit.ie/courses/msc-in-computing-in-computer-animation"
+       },
+       {
+        "label": "ATU BA (Hons) Animation add-on",
+        "url": "https://www.atu.ie/courses/bachelor-of-arts-honours-add-on-animation"
        }
       ],
       "unconfirmed": [
@@ -5879,7 +6889,11 @@ window.TRACKS = [
        "Trinity MSc Interactive Digital Media non-EU fee",
        "Whether IADT extends the GOI-IES fee waiver to the 18-month MA Animation",
        "IADT MA Animation 2028 intake and fee",
-       "GOI-IES eligible list for 2027/2028 (only the 2026 list read)"
+       "GOI-IES eligible list for 2027/2028 (only the 2026 list read)",
+       "No additional full-time animation Master's found in Ireland beyond IADT MA Animation (already listed)",
+       "IADT MA 3D Animation is open only to Sheridan College graduates and 'not offered in its entirety' (excluded)",
+       "DkIT MSc in Computing in Computer Animation Production is part-time and online (not usable on a study visa; excluded)",
+       "ATU Letterkenny BA (Hons) Animation add-on is a 1-year Level 8 top-up for Level 7 holders, not a Master's (excluded)"
       ],
       "short": "Government of Ireland IES",
       "deadline_iso": null,
@@ -5897,7 +6911,9 @@ window.TRACKS = [
        "#169B62",
        "#FFFFFF",
        "#FF883E"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "ie"
      },
      {
       "id": "charpak",
@@ -6024,6 +7040,30 @@ window.TRACKS = [
          "page": "https://commons.wikimedia.org/wiki/File:B%C3%A2timent_D%2C_Universit%C3%A9_Paris_8_Vincennes-Saint-Denis_2024.jpg",
          "caption": ""
         }
+       },
+       {
+        "institute": "Université Toulouse - Jean Jaurès (with ISCID)",
+        "city": "Montauban",
+        "course": "Master Design, parcours Cinéma d'animation",
+        "duration": "2 years (M1 + M2, bac+5)",
+        "language": "French",
+        "tuition": "Unconfirmed",
+        "entry": "Bac+3 (180 ECTS), especially art/design; non-EU applicants apply through Études en France",
+        "link": "https://formations.univ-toulouse.fr/plugins/odf-web/www/_content/subprogram-cdmfr-fruai0311383kds04ma_791m10-fr/MASTER%20Design%20_%20parcours%20Cin%C3%A9ma%20d'animation.pdf",
+        "note": "Public university Master: storyboard, character design, animatics, production and a research thesis, with internships. Public-university fees are low but the exact figure was not on the page.",
+        "photo": null
+       },
+       {
+        "institute": "UPHF (Université Polytechnique Hauts-de-France) with PIKTURA (Institut catholique de Lille)",
+        "city": "Lille area (campus Unconfirmed)",
+        "course": "Master Création Numérique, parcours Réalisateur numérique (2D or 3D animation option)",
+        "duration": "2 years",
+        "language": "French (Unconfirmed)",
+        "tuition": "EUR 9,000 (≈₹8.93 lakh) tuition + EUR 782 (≈₹77,600) other fees",
+        "entry": "Bac+3 / 180 ECTS; non-related degrees via portfolio and interview; apply via Mon Master or piktura.fr",
+        "link": "https://univ.univ-catholille.fr/en/formation/master-realisateur-numerique-scenarisation-realisation-transmedia-2-options-2d-ou-3d-0",
+        "note": "State Master's degree awarded by UPHF, taught with a private school, so tuition is high; check whether Charpak covers fees at this institution.",
+        "photo": null
        }
       ],
       "fit": "Suits animators up to age 30, since Charpak sets no minimum percentage. It pays living costs, not tuition, so public options like EnsAD or Paris 8 cost far less than Gobelins, though both public routes need solid French. Gobelins wants an animation degree or three years' professional work.",
@@ -6059,6 +7099,18 @@ window.TRACKS = [
        {
         "label": "Paris 8 Master Création numérique ATI skills sheet",
         "url": "https://www.univ-paris8.fr/IMG/pdf/fiche_comp_m_cre_ation_nume_rique_ati_2024.pdf"
+       },
+       {
+        "label": "Toulouse Jean Jaurès Master Design Cinéma d'animation (programme PDF)",
+        "url": "https://formations.univ-toulouse.fr/plugins/odf-web/www/_content/subprogram-cdmfr-fruai0311383kds04ma_791m10-fr/MASTER%20Design%20_%20parcours%20Cin%C3%A9ma%20d'animation.pdf"
+       },
+       {
+        "label": "UPHF/PIKTURA Master Réalisateur numérique",
+        "url": "https://univ.univ-catholille.fr/en/formation/master-realisateur-numerique-scenarisation-realisation-transmedia-2-options-2d-ou-3d-0"
+       },
+       {
+        "label": "Campus France guide: video games and animation",
+        "url": "https://taiwan.campusfrance.org/system/files/medias/documents/2024-10/NO.38__%EF%BC%882024.01%EF%BC%89jeux_video_cinema_animation_en.pdf"
        }
       ],
       "unconfirmed": [
@@ -6070,7 +7122,12 @@ window.TRACKS = [
        "Whether Campus France treats the Gobelins MA (school diploma) as an eligible Master's",
        "EnsAD annual tuition and length of the 2nd cycle",
        "Paris 8 ATI duration, language, fees and entry rules (official site could not be read)",
-       "Whether these schools waive differentiated fees for Charpak holders"
+       "Whether these schools waive differentiated fees for Charpak holders",
+       "Toulouse Jean Jaurès tuition for non-EU students",
+       "Whether Charpak tuition support applies at the UPHF/PIKTURA programme",
+       "La Poudrière (Valence) awards a school certificate, not a Master's (not added)",
+       "ESAD Amiens DNSEP animation (Master-level, public art school): official page not reached, not added",
+       "MoPA, Gobelins professional titles, ESMA, Isart: RNCP titles at private schools, not Master's degrees (not added)"
       ],
       "short": "Charpak Master's",
       "deadline_iso": null,
@@ -6089,7 +7146,9 @@ window.TRACKS = [
        "#0055A4",
        "#FFFFFF",
        "#EF4135"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "fr"
      },
      {
       "id": "mext",
@@ -6231,6 +7290,26 @@ window.TRACKS = [
        {
         "label": "Tama Art University – Graduate programmes",
         "url": "https://www.idd.tamabi.ac.jp/graduateschool/en/index.html"
+       },
+       {
+        "label": "Tokyo Polytechnic University Graduate School, Media Art (JPSS)",
+        "url": "https://www.jpss.jp/en/grad/269/776/"
+       },
+       {
+        "label": "Kyoto Seika Graduate School of Manga",
+        "url": "https://www.kyoto-seika.ac.jp/eng/academics/graduate/manga/"
+       },
+       {
+        "label": "Musashino Art University Master's courses",
+        "url": "https://www.musabi.ac.jp/english/course/graduate/master/"
+       },
+       {
+        "label": "Nihon University Graduate School of Art, Image Arts",
+        "url": "https://www.art.nihon-u.ac.jp/english/graduate/imagearts/"
+       },
+       {
+        "label": "Ritsumeikan Graduate School of Image Arts",
+        "url": "https://en.ritsumei.ac.jp/academics/graduate-school-of-image-arts/"
        }
       ],
       "unconfirmed": [
@@ -6242,7 +7321,13 @@ window.TRACKS = [
        "Geidai Animation Master's duration and teaching language",
        "Tama Art University entry requirements, Japanese level and duration",
        "Whether Tama Art University accepts MEXT embassy-recommended research students",
-       "Kyoto Seika's graduate school offers no animation field (manga only); Tokyo Polytechnic and Osaka University of Arts graduate animation fields not confirmed"
+       "Kyoto Seika's graduate school offers no animation field (manga only); Tokyo Polytechnic and Osaka University of Arts graduate animation fields not confirmed",
+       "No additional graduate animation programme could be verified on an official page beyond Tokyo University of the Arts and Tama Art University (already listed)",
+       "Tokyo Polytechnic University Graduate School of Arts, Media Art (Master's, JLPT N2, first-year cost JPY 1,798,000 per JPSS): animation not named on the page read",
+       "Kyoto Seika: animation is undergraduate only; graduate Manga programme covers manga practice/theory",
+       "Musashino Art University: no Master's course described as animation",
+       "Nihon University Image Arts and Ritsumeikan Image Arts: animation not mentioned on pages read",
+       "Osaka University of Arts graduate school: no official page found"
       ],
       "short": "MEXT Research Student",
       "deadline_iso": null,
@@ -6260,7 +7345,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "moe-taiwan",
@@ -6365,15 +7452,15 @@ window.TRACKS = [
         }
        },
        {
-        "institute": "Southern Taiwan University of Science and Technology (STUST) – Dept. of Multimedia and Entertainment Science",
-        "city": "Tainan, Taiwan",
-        "course": "Master's Program in Multimedia and Entertainment Science",
-        "duration": "2 years",
-        "language": "English (fully English-taught track available)",
-        "tuition": "Up to NT$40,000 (≈₹1.12 lakh) per semester paid by the scholarship; any excess is yours",
+        "institute": "National University of Tainan, Department of Visual Arts and Design",
+        "city": "Tainan",
+        "course": "Master Program of Design (formerly Master Program of Animation and Multimedia Design)",
+        "duration": "Unconfirmed",
+        "language": "Chinese (Mandarin) (Unconfirmed)",
+        "tuition": "Unconfirmed",
         "entry": "Unconfirmed",
-        "link": "https://mes.stust.edu.tw/en/node/Master",
-        "note": "Closest English-taught option: game design, interactive storytelling and creative media; animation is not named in the curriculum.",
+        "link": "https://phpweb.nutn.edu.tw/www.fineart/WP/?p=931",
+        "note": "Former Graduate Institute of Animation and Multimedia Design, merged in 2020 and renamed Master Program of Design in 2023; the department still posts study rules for an animation media design master's class. Confirm the current animation focus with the department.",
         "photo": null
        }
       ],
@@ -6414,6 +7501,18 @@ window.TRACKS = [
        {
         "label": "Taiwan Scholarship Program",
         "url": "https://taiwanscholarship.moe.gov.tw/web/index.aspx"
+       },
+       {
+        "label": "NUTN Department of Visual Arts and Design history",
+        "url": "https://phpweb.nutn.edu.tw/www.fineart/WP/?p=931"
+       },
+       {
+        "label": "Study in Taiwan: Chienkuo Technology University programme",
+        "url": "https://old.studyintaiwan.org/university/program/3479"
+       },
+       {
+        "label": "NTUA Department of Multimedia Animation Art master class",
+        "url": "https://maa.ntua.edu.tw/en/about-us"
        }
       ],
       "unconfirmed": [
@@ -6426,7 +7525,12 @@ window.TRACKS = [
        "Whether TNUA's animation MFA admits international students",
        "Exact tuition at each school versus the NT$40,000 (≈₹1.12 lakh) cap",
        "NTUA and STUST campus photos",
-       "National University of Tainan and Tainan University of Technology animation programmes not checked on official pages"
+       "National University of Tainan and Tainan University of Technology animation programmes not checked on official pages",
+       "TNUA Graduate School of Animation MFA: no official page found; TNUA's 2026 international call lists only the SAC International MA",
+       "NTUA Multimedia Animation Art master class is likely the 'National Taiwan University of Arts Animation MA' already listed (not repeated)",
+       "NUTN and Chienkuo duration, fees and language",
+       "National Formosa University Master's in Digital Content Creative Industries: animation focus not stated (not added)",
+       "Tainan University of Technology: no animation Master's (not added)"
       ],
       "short": "MOE Taiwan",
       "deadline_iso": null,
@@ -6446,7 +7550,9 @@ window.TRACKS = [
       "colors": [
        "#FE0000",
        "#000095"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "tw"
      },
      {
       "id": "italy-dsu",
@@ -6564,20 +7670,16 @@ window.TRACKS = [
         }
        },
        {
-        "institute": "Politecnico di Torino",
-        "city": "Turin, Italy",
-        "course": "Master's in Cinema and Media Engineering",
-        "duration": "2 years",
-        "language": "Italian",
-        "tuition": "Unconfirmed (EDISU Piemonte winners get exemption or refund once merit is met)",
-        "entry": "Unconfirmed (engineering-oriented; a bachelor's is unlikely to qualify)",
-        "link": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering/what-you-will-learn",
-        "note": "Technical side of film: special effects, multimedia, virtual reality and immersive cinema. Better for a VFX/tech-artist path than for drawn animation.",
-        "photo": {
-         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Politecnico_di_Torino.JPG?width=960",
-         "page": "https://commons.wikimedia.org/wiki/File:Politecnico_di_Torino.JPG",
-         "caption": ""
-        }
+        "institute": "Centro Sperimentale di Cinematografia (Scuola Nazionale di Cinema), Piedmont office",
+        "city": "Turin",
+        "course": "Corso di Animazione (three-year animation course)",
+        "duration": "3 years",
+        "language": "Italian (good Italian and English tested at selection)",
+        "tuition": "EUR 3,000 (≈₹2.98 lakh) per year (2025-28 call) + EUR 60 (≈₹6,000) application fee",
+        "entry": "Secondary-school diploma; portfolio (20-30 pages), CV in Italian, motivation letter; propaedeutic seminar; 20 places",
+        "link": "https://www.fondazionecsc.it/en/corso/corso-di-animazione/",
+        "note": "Italy's national film school animation course; foreign candidates allowed. Awards a CSC diploma, not a university degree. The call does not mention regional DSU grants, so DSU eligibility is not confirmed.",
+        "photo": null
        }
       ],
       "fit": "Suits animators from modest-income families who are ready to learn Italian to B2, since every public animation option found is taught in Italian. DSU money depends on family income and needs yearly renewal. Bologna's Master's takes any bachelor's and judges a short film. Best treated as a long-term option.",
@@ -6641,6 +7743,26 @@ window.TRACKS = [
        {
         "label": "Politecnico di Torino – Cinema and Media Engineering",
         "url": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering/what-you-will-learn"
+       },
+       {
+        "label": "CSC Corso di Animazione",
+        "url": "https://www.fondazionecsc.it/en/corso/corso-di-animazione/"
+       },
+       {
+        "label": "CSC selection call 2025-28",
+        "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+       },
+       {
+        "label": "RUFA Computer Animation and Visual Effects",
+        "url": "https://www.unirufa.it/en/educational-offer/master-of-arts/computer-animation-and-visual-effect/"
+       },
+       {
+        "label": "RUFA fees brochure (Italian)",
+        "url": "https://unirufa.it/wp-content/uploads/2024/11/RUFA_COMPUTERANIMATIONANDVISUALEFFECTS_ITA-.pdf"
+       },
+       {
+        "label": "Politecnico di Torino Cinema and Digital Media Engineering",
+        "url": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering"
        }
       ],
       "unconfirmed": [
@@ -6655,7 +7777,12 @@ window.TRACKS = [
        "Politecnico di Torino entry requirements for non-engineering graduates",
        "CSC Animazione in Turin (3-year course, €3,000 (≈₹2.98 lakh)/year, good Italian required): DSU eligibility not confirmed",
        "Accademia Albertina (Turin) Grafica d'arte biennio has digital animation modules; EDISU eligibility for AFAM students not confirmed",
-       "Bologna Accademia campus photo"
+       "Bologna Accademia campus photo",
+       "Whether CSC Animazione students can receive regional DSU grants",
+       "Whether DiSCo Lazio grants apply to RUFA students",
+       "Politecnico di Torino duration and non-EU fees",
+       "ABA Roma and ABA Macerata: no animation-named course (animation only as single modules)",
+       "Brera, Venice, Naples, Turin (Albertina) Accademie: no animation II-level diploma found"
       ],
       "short": "Italy Regional DSU",
       "deadline_iso": null,
@@ -6677,7 +7804,9 @@ window.TRACKS = [
        "#009246",
        "#FFFFFF",
        "#CE2B37"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "it"
      }
     ]
    },
@@ -6878,7 +8007,9 @@ window.TRACKS = [
        "#FFFFFF",
        "#BC002D"
       ],
-      "kind": "Training"
+      "kind": "Training",
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "nodeg-germany-ausbildung",
@@ -6943,27 +8074,39 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "Any training company + vocational school",
-        "city": "Germany",
+        "institute": "University of Potsdam, ZIM (IT and media centre)",
+        "city": "Potsdam",
         "course": "Gestalter/in für immersive Medien (Designer for Immersive Media)",
-        "duration": "36 months",
-        "language": "German",
-        "tuition": "None; the company pays a training salary",
-        "entry": "Training contract; German B1 normally",
-        "link": "https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/apprenticeship/gestim23",
-        "note": "BIBB profile names prototypes, 3D models, animations and virtual environments. Average pay for this trade is not yet in BIBB's tables.",
+        "duration": "3 years",
+        "language": "German (C1 required)",
+        "tuition": "None; pay under the TVA-L BBiG public-sector scale (amount Unconfirmed)",
+        "entry": "At least Fachoberschulreife (MSA) with good grades, German C1",
+        "link": "https://www.uni-potsdam.de/en/bausbildung/ausbildungsberufe/gestalter/-in-fuer-immersive-medien",
+        "note": "Closest trade to 3D and animation: 3D models, animation, virtual environments, AR/VR/XR. Vocational school: OSZ Kommunikation, Information- und Medientechnik, Berlin (2 weeks work, 1 week school). Start date, places and international stance not stated.",
         "photo": null
        },
        {
-        "institute": "Any training company + vocational school",
-        "city": "Germany",
-        "course": "Mediengestalter/in Bild und Ton (Media Designer Image and Sound)",
-        "duration": "36 months",
-        "language": "German",
-        "tuition": "None; the company pays a training salary",
-        "entry": "Training contract; German B1 normally",
-        "link": "https://www.bibb.de/de/berufeinfo.php/profile/apprenticeship/555114",
-        "note": "Camera, sound and post-production (editing). BIBB 2025 collectively agreed pay: €1,218 (≈₹1.21 lakh) (year 1), €1,275 (≈₹1.26 lakh) (year 2), €1,341 (≈₹1.33 lakh) (year 3) a month. Animation is not named.",
+        "institute": "Studio Berlin GmbH (Studio Hamburg group)",
+        "city": "Berlin (Am Studio 20, Adlershof)",
+        "course": "Mediengestalter/in Bild und Ton",
+        "duration": "3 years; earliest start 1 Sep 2027",
+        "language": "Unconfirmed",
+        "tuition": "None; training pay Unconfirmed",
+        "entry": "Hochschulreife or Fachhochschulreife, aged 18+, car driving licence (class B)",
+        "link": "https://www.ausbildung.de/stellen/ausbildung-mediengestalter-in-bild-und-ton-m-w-d-bei-studio-hamburg-gmbh-in-berlin-bd1927b9-82e9-4639-85ba-a638c3d7a080/",
+        "note": "Apply by 28 Feb 2027 via the company's applicant portal. Welcomes applications regardless of nationality, but says nothing about visas. Film and TV production, not animation.",
+        "photo": null
+       },
+       {
+        "institute": "SWR (Südwestrundfunk)",
+        "city": "Baden-Baden, Mainz or Stuttgart",
+        "course": "Mediengestalter/in Bild und Ton",
+        "duration": "3 training years (pay listed for years 1-3)",
+        "language": "Unconfirmed",
+        "tuition": "None; pay €1,307 (≈₹1.3 lakh) / €1,370 (≈₹1.36 lakh) / €1,428 (≈₹1.42 lakh) a month in years 1 / 2 / 3 (rates as of 12/2024)",
+        "entry": "Aged 18 by the start, or during year 1 at the latest; other requirements Unconfirmed",
+        "link": "https://www.ausbildung.de/stellen/ausbildung-mediengestalter-in-bild-und-ton-m-w-d-bei-suedwestrundfunk-anstalt-des-oeffentlichen-rechts-in-mainz-474a0dd3-58e0-419c-8076-2b7938c8e8f1/",
+        "note": "Public broadcaster. Vocational school about two weeks every six weeks. Start date, deadline, places and stance on international applicants not stated.",
         "photo": null
        }
       ],
@@ -7014,7 +8157,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "de"
      },
      {
       "id": "animexp-annecy-residency",
@@ -7137,7 +8282,9 @@ window.TRACKS = [
        "#0055A4",
        "#FFFFFF",
        "#EF4135"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "fr"
      },
      {
       "id": "animexp-folimage-residency",
@@ -7258,7 +8405,9 @@ window.TRACKS = [
        "#0055A4",
        "#FFFFFF",
        "#EF4135"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "fr"
      },
      {
       "id": "animexp-fontevraud-residency",
@@ -7376,7 +8525,9 @@ window.TRACKS = [
        "#0055A4",
        "#FFFFFF",
        "#EF4135"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "fr"
      },
      {
       "id": "animexp-taw-pair",
@@ -7484,7 +8635,9 @@ window.TRACKS = [
       "colors": [
        "#C8102E",
        "#FFFFFF"
-      ]
+      ],
+      "badge": "Unverified",
+      "flag": "dk"
      },
      {
       "id": "nodeg-solitude-fellowship",
@@ -7598,7 +8751,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "de"
      },
      {
       "id": "nodeg-tokas",
@@ -7720,119 +8875,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
-     },
-     {
-      "id": "nodeg-delfina-india",
-      "name": "Delfina Foundation Residency for Artists Based in India",
-      "country": "United Kingdom",
-      "region_label": "London, UK",
-      "kind": "Residency",
-      "card_line": "Twelve paid weeks in London for India-based visual artists under 40; animation is not named.",
-      "level": "12-week residency",
-      "funding": "Fully funded",
-      "funding_note": "Supported by the Charles Wallace India Trust and the Inlaks Shivdasani Foundation. Flights, visa fees, housing, daily allowance, travel pass and materials are covered.",
-      "stipend": "£40 (≈₹4,700) per day living allowance plus £1,200 (≈₹1.42 lakh) materials budget",
-      "covers": [
-       {
-        "item": "Travel",
-        "detail": "Return economy flight, UK airport transfers, London travel pass"
-       },
-       {
-        "item": "Visa",
-        "detail": "Visa fees reimbursed"
-       },
-       {
-        "item": "Living",
-        "detail": "£40 (≈₹4,700) per day"
-       },
-       {
-        "item": "Production",
-        "detail": "£1,200 (≈₹1.42 lakh) materials budget"
-       },
-       {
-        "item": "Housing",
-        "detail": "Single bedroom at Delfina House, shared with up to 8 residents"
-       }
       ],
-      "eligibility": [
-       {
-        "item": "Academic minimum",
-        "detail": "None stated"
-       },
-       {
-        "item": "Work experience",
-        "detail": "Must be a contemporary visual artist able to explain the benefit to you and your local network"
-       },
-       {
-        "item": "Language",
-        "detail": "Confident spoken English; interviews in English"
-       },
-       {
-        "item": "Age",
-        "detail": "Under 40"
-       },
-       {
-        "item": "Portfolio",
-        "detail": "Online application with work samples"
-       }
-      ],
-      "academic_min": "None stated",
-      "above_70": null,
-      "cycle": {
-       "intake": "5 Jan to 28 Mar 2027 (last call)",
-       "opens": "Unconfirmed",
-       "deadline": "5 Apr 2026 (last call)",
-       "status": "Closed for this cycle"
-      },
-      "how_to_apply": [
-       "Watch Delfina Foundation, Charles Wallace India Trust and Inlaks for the next India open call",
-       "Read the guidance notes",
-       "Submit the online application form"
-      ],
-      "programs": [
-       {
-        "institute": "Delfina Foundation",
-        "city": "London",
-        "course": "Open call for artists based in India",
-        "duration": "12 weeks",
-        "language": "English",
-        "tuition": "None",
-        "entry": "Indian, living in India, under 40, contemporary visual artist",
-        "link": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf",
-        "note": "Film, moving image and animation are not mentioned",
-        "photo": null
-       }
-      ],
-      "fit": "Suits Indian contemporary visual artists and is fully paid, with no degree asked. Game makers fit only if their work reads as art practice: experimental, interactive or narrative pieces rather than commercial titles.",
-      "sources": [
-       {
-        "label": "Delfina India open call guidance notes 2026",
-        "url": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf"
-       }
-      ],
-      "unconfirmed": [
-       "Whether the call repeats for 2028 and its dates",
-       "Whether digital or game-based practice is accepted",
-       "Whether animators or moving-image artists are eligible (not stated)"
-      ],
-      "plan": {
-       "start": "Jan",
-       "open": null,
-       "close": [
-        "Apr",
-        -1
-       ],
-       "known": {}
-      },
-      "short": "Delfina Foundation India",
-      "deadline_iso": null,
-      "group": "Experience & training",
-      "colors": [
-       "#012169",
-       "#FF9933",
-       "#138808"
-      ]
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "route-animation-sans-frontieres",
@@ -7949,7 +8994,554 @@ window.TRACKS = [
        "#0055A4",
        "#FFFFFF",
        "#EF4135"
-      ]
+      ],
+      "badge": "Unverified",
+      "flag": "eu"
+     }
+    ]
+   },
+   {
+    "title": "Master's on experience",
+    "items": [
+     {
+      "id": "mx-aalto-animation",
+      "track": "animation",
+      "name": "Aalto University Animation MA",
+      "country": "Finland",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "2-year MA near Helsinki; industry experience can equal a bachelor's. €20,000 (≈₹19.8 lakh) a year, rare fee waivers.",
+      "level": "Master of Arts (Art and Design), 2 years, 120 ECTS",
+      "funding": "Not fully funded",
+      "funding_note": "Aalto offers a small number of Excellence Scholarships that waive the full tuition fee (not living costs); whether no-degree applicants can get one is Unconfirmed.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "€20,000 (≈₹19.8 lakh) a year for non-EU/EEA citizens"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "Aalto Excellence Scholarship: full tuition fee waiver for a small number of top applicants; living costs not covered"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "Relevant bachelor's, or prior industrial experience deemed equivalent to a bachelor's degree; Aalto's other-eligibility rule also lets applicants without a degree apply on skills from other studies and/or work experience"
+       },
+       {
+        "item": "Experience",
+        "detail": "Industrial animation experience, proved with work certificates"
+       },
+       {
+        "item": "Language",
+        "detail": "English; proof of language proficiency required (score Unconfirmed)"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "PDF portfolio including a demo reel of creative animation work"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "Autumn 2027",
+       "opens": "7 Dec 2026",
+       "deadline": "5 Jan 2027",
+       "status": "Open now"
+      },
+      "how_to_apply": [
+       "Collect work certificates for your animation jobs and freelance work",
+       "Make the portfolio PDF with a demo reel",
+       "Apply in Aalto's online form between 7 Dec 2026 and 5 Jan 2027",
+       "Interview if shortlisted"
+      ],
+      "programs": [
+       {
+        "institute": "Aalto University, School of Arts, Design and Architecture",
+        "city": "Espoo, Finland",
+        "course": "Animation, Master of Arts",
+        "duration": "2 years, 120 ECTS",
+        "language": "English",
+        "tuition": "€20,000 (≈₹19.8 lakh) a year (non-EU/EEA)",
+        "entry": "Relevant bachelor's, or industrial experience equivalent to a bachelor's",
+        "link": "https://www.aalto.fi/en/study-options/animation-master-of-arts-art-and-design",
+        "note": "Application round for autumn 2027 is open until 5 Jan 2027",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits animators with industry experience but no bachelor's, since this English-taught MA accepts experience as equivalent, and a round is open now. A full fee waiver exists but is rare and leaves living costs to you; no full scholarship covering living costs was found.",
+      "sources": [
+       {
+        "label": "Aalto: Animation MA",
+        "url": "https://www.aalto.fi/en/study-options/animation-master-of-arts-art-and-design"
+       },
+       {
+        "label": "Aalto: Other eligibility, art and design",
+        "url": "https://www.aalto.fi/en/admission-services/other-eligibility-for-higher-education-field-of-art-and-design"
+       },
+       {
+        "label": "Aalto: Scholarships and tuition fees",
+        "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees"
+       }
+      ],
+      "unconfirmed": [
+       "How much industrial experience counts as equivalent",
+       "Whether no-degree applicants can receive the Excellence Scholarship",
+       "Dates of the autumn 2028 round"
+      ],
+      "plan": {
+       "start": "Aug",
+       "open": [
+        "Dec",
+        -1
+       ],
+       "close": [
+        "Jan",
+        0
+       ],
+       "known": {}
+      },
+      "short": "Aalto University Animation MA",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#FFFFFF",
+       "#002F6C"
+      ],
+      "badge": "Partially Funded",
+      "flag": "fi"
+     },
+     {
+      "id": "mx-csm-animation",
+      "track": "animation",
+      "name": "UAL Central Saint Martins MA Character Animation",
+      "country": "United Kingdom",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "2-year London MA; experience can count in exceptional cases. £20,240 (≈₹24 lakh) a year, £5,000 (≈₹5.93 lakh) off for India.",
+      "level": "MA, 2 years extended full-time (60 weeks)",
+      "funding": "Not fully funded",
+      "funding_note": "Partial only: the UAL India £5,000 (≈₹5.93 lakh) Postgraduate Scholarship covers this course, judged from your course application. UAL's £10,000 (≈₹11.9 lakh) international scholarship needs a 2:1 degree, so it does not fit this route.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "£20,240 (≈₹24 lakh) a year for international students, 2027/28 entry (subject to change for 2028/29)"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "UAL India £5,000 (≈₹5.93 lakh) Postgraduate Scholarship: fee reduction for offer holders with a home address in India; MA Character Animation is on its course list"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "An honours degree or equivalent; exceptionally, applicants who do not meet this may still be considered on related academic or work experience, the personal statement or a strong reference (no offer guaranteed)"
+       },
+       {
+        "item": "Experience",
+        "detail": "Related work experience used as evidence in the exceptional route"
+       },
+       {
+        "item": "Language",
+        "detail": "IELTS 6.5 overall, at least 5.5 in each skill"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "Up to 10 pages including a video task: two observational life drawings and two other creative pieces"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "September 2027",
+       "opens": "Unconfirmed",
+       "deadline": "Round 2: 17 Feb 2027, 1pm GMT (Round 1 closed 1 Dec 2026)",
+       "status": "Open now"
+      },
+      "how_to_apply": [
+       "Prepare a 10-page portfolio with two life drawings, two creative pieces and the video task",
+       "Make the case for your experience in the personal statement and get a strong reference",
+       "Apply through UAL by 17 Feb 2027 (Round 2)",
+       "Keep a home address in India so the £5,000 (≈₹5.93 lakh) India scholarship can apply"
+      ],
+      "programs": [
+       {
+        "institute": "University of the Arts London, Central Saint Martins",
+        "city": "London (King's Cross)",
+        "course": "MA Character Animation",
+        "duration": "2 years extended full-time (60 weeks)",
+        "language": "English",
+        "tuition": "£20,240 (≈₹24 lakh) a year (international, 2027/28)",
+        "entry": "Honours degree, or exceptional cases on related experience",
+        "link": "https://www.arts.ac.uk/csm/courses/postgraduate/ma-character-animation",
+        "note": "Round 2 deadline 17 Feb 2027",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Central_Saint_Martins_College_of_Arts_and_Design_King%27s_Cross.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Central_Saint_Martins_College_of_Arts_and_Design_King%27s_Cross.jpg",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits experienced animators without a degree who can fund themselves: this famous London character animation MA can consider them, but fees total near £40,000, (≈₹47.4 lakh) minus £5,000 (≈₹5.93 lakh) for Indian residents. No full scholarship was found for this route.",
+      "sources": [
+       {
+        "label": "UAL: MA Character Animation (CSM)",
+        "url": "https://www.arts.ac.uk/csm/courses/postgraduate/ma-character-animation"
+       },
+       {
+        "label": "UAL India £5,000 Postgraduate Scholarship",
+        "url": "https://www.arts.ac.uk/study-at-ual/fees-and-funding/scholarships-search/ual-india-5,000-postgraduate-scholarship"
+       }
+      ],
+      "unconfirmed": [
+       "Fee and deadlines for 2028 entry",
+       "How many India scholarships are given",
+       "Opening date for applications"
+      ],
+      "plan": {
+       "start": "Sep",
+       "open": null,
+       "close": [
+        "Feb",
+        0
+       ],
+       "known": {}
+      },
+      "short": "UAL Central Saint Martins MA Character A",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#012169",
+       "#FFFFFF",
+       "#C8102E"
+      ],
+      "badge": "Partially Funded",
+      "flag": "gb"
+     },
+     {
+      "id": "mx-filmakademie",
+      "track": "animation",
+      "name": "Filmakademie Baden-Württemberg Animation (Diploma, project studies)",
+      "country": "Germany",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "Ludwigsburg: talent test instead of Abitur, direct entry to English project studies. €1,500 (≈₹1.49 lakh) a semester.",
+      "level": "Filmakademie Diploma (not a Master's degree); lateral entry into project studies",
+      "funding": "Not fully funded",
+      "funding_note": "Very low fees rather than a scholarship. The application page lists no scholarships.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "€1,500 (≈₹1.49 lakh) per semester for non-EU residents"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "None listed on the application page"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "Without a university entrance qualification you can prove specific artistic proficiency in a test; applicants with sufficient qualifications can enter project studies without the basic studies"
+       },
+       {
+        "item": "Experience",
+        "detail": "Evidence of qualification (work, films) needed for direct entry to project studies"
+       },
+       {
+        "item": "Language",
+        "detail": "Project and postgraduate studies mainly in English; basic studies mostly in German"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "Required with the application (content Unconfirmed)"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "Unconfirmed",
+       "opens": "January 2027",
+       "deadline": "15 February 2027",
+       "status": "Opens soon"
+      },
+      "how_to_apply": [
+       "Prepare a portfolio and showreel that prove professional-level skill",
+       "Apply for project studies when the portal opens in January 2027",
+       "Submit by 15 February",
+       "Sit the artistic proficiency test if you have no school-leaving qualification accepted in Germany"
+      ],
+      "programs": [
+       {
+        "institute": "Filmakademie Baden-Württemberg, Animationsinstitut",
+        "city": "Ludwigsburg, Germany",
+        "course": "Animation, project studies (lateral entry)",
+        "duration": "About 2.5 years of project studies",
+        "language": "English (project studies)",
+        "tuition": "€1,500 (≈₹1.49 lakh) per semester (non-EU)",
+        "entry": "Artistic proficiency test instead of Abitur; direct entry with sufficient qualifications",
+        "link": "https://animationsinstitut.de/en/studies/application",
+        "note": "Ends in the Filmakademie diploma",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Filmakademie_Ludwigsburg_DSC_3579.JPG?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Filmakademie_Ludwigsburg_DSC_3579.JPG",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits talented animators without standard school-leaving qualifications, through an artistic proficiency test, at one of Europe's leading animation schools for about €3,000 (≈₹2.98 lakh) a year. It awards a diploma rather than a Master's, living money for Germany is needed, and no scholarship was found.",
+      "sources": [
+       {
+        "label": "Animationsinstitut: Application",
+        "url": "https://animationsinstitut.de/en/studies/application"
+       }
+      ],
+      "unconfirmed": [
+       "Start month of studies",
+       "Portfolio contents for project studies",
+       "Whether the diploma is treated as a Master's equivalent abroad"
+      ],
+      "plan": {
+       "start": "Oct",
+       "open": [
+        "Jan",
+        0
+       ],
+       "close": [
+        "Feb",
+        0
+       ],
+       "known": {}
+      },
+      "short": "Filmakademie Baden-Württemberg Animation",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#000000",
+       "#DD0000",
+       "#FFCE00"
+      ],
+      "badge": "Self-funded",
+      "flag": "de"
+     },
+     {
+      "id": "mx-gobelins",
+      "track": "animation",
+      "name": "GOBELINS Paris Master in Character Animation and Animated Filmmaking",
+      "country": "France",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "2-year English master in Paris: a bachelor's or 3 years' animation work. €15,000 (≈₹14.9 lakh) a year (latest seen).",
+      "level": "2-year master's programme (Master of Arts), taught in English",
+      "funding": "Not fully funded",
+      "funding_note": "GOBELINS lists scholarships, but most need French tax residence (CROUS, Social Fund need 2 years) or a specific nationality; partner scholarships are awarded after admission on excellence or social criteria. No full scholarship open to Indians was found.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "€15,000 (≈₹14.9 lakh) a year for non-European citizens (figure on the page for the Sep 2024 to Jun 2026 intake; current fee Unconfirmed)"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "Partner scholarships after admission (e.g. Netflix, Universal Music France, BMW); Odon Vallet €5,200 (≈₹5.16 lakh) needs Académie de Paris students aged 18-26; CROUS and the Social Fund need 2 years' French tax residence"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "Bachelor in animation or animated filmmaking and/or 3 years of professional experience in the field"
+       },
+       {
+        "item": "Experience",
+        "detail": "3 years of professional animation experience if you have no bachelor's; no age limit (per the earlier check)"
+       },
+       {
+        "item": "Language",
+        "detail": "Solid command of English"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "Demo reel, motivation video and an interview in English (per the earlier check)"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "September (next intake year Unconfirmed)",
+       "opens": "Unconfirmed",
+       "deadline": "Unconfirmed",
+       "status": "Unconfirmed"
+      },
+      "how_to_apply": [
+       "Build 3 years of paid studio animation experience with contracts or letters to prove it",
+       "Prepare a demo reel and a motivation video in English",
+       "Watch GOBELINS' page for the next registration window (last one seen ran November to February)",
+       "Interview in English if shortlisted"
+      ],
+      "programs": [
+       {
+        "institute": "GOBELINS Paris",
+        "city": "Paris",
+        "course": "Master in Character Animation and Animated Filmmaking",
+        "duration": "2 years",
+        "language": "English",
+        "tuition": "€15,000 (≈₹14.9 lakh) a year (non-European, latest figure seen)",
+        "entry": "Bachelor in animation and/or 3 years of professional experience in the field",
+        "link": "https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking",
+        "note": "The official page still shows the 2024 intake; next intake dates and fee Unconfirmed",
+        "photo": null
+       }
+      ],
+      "fit": "Suits animators with three years of professional animation work, which Gobelins accepts in place of a bachelor's, so it is a later step after studio work. Fees are self-funded, most GOBELINS aid needs French residence, and no full scholarship was found.",
+      "sources": [
+       {
+        "label": "GOBELINS: Master in Character Animation and Animated Filmmaking",
+        "url": "https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking"
+       },
+       {
+        "label": "GOBELINS: Scholarships for non-European students",
+        "url": "https://gobelins-school.com/welcome-gobelins/how-finance-your-studies/scholarships-non-european-students"
+       }
+      ],
+      "unconfirmed": [
+       "Next intake year and application dates (page shows Nov 2023 to Feb 2024 for the 2024 intake)",
+       "Current tuition fee",
+       "Whether the program runs every year"
+      ],
+      "plan": {
+       "start": "Sep",
+       "open": [
+        "Nov",
+        -1
+       ],
+       "close": [
+        "Feb",
+        0
+       ],
+       "known": {}
+      },
+      "short": "GOBELINS Paris Master in Character Anima",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#0055A4",
+       "#FFFFFF",
+       "#EF4135"
+      ],
+      "badge": "Self-funded",
+      "flag": "fr"
+     },
+     {
+      "id": "mx-nfts-animation",
+      "track": "animation",
+      "name": "NFTS MFA Directing Animation",
+      "country": "United Kingdom",
+      "region_label": "Europe",
+      "kind": "Master's on experience",
+      "card_line": "2-year MFA near London; an impressive animation portfolio can replace a degree. £27,600 (≈₹32.7 lakh) a year.",
+      "level": "Master of Fine Art (MFA), 2 years full-time",
+      "funding": "Not fully funded",
+      "funding_note": "No funding for international students: NFTS says it does not currently have any funding available to support International / EU / EEA students.",
+      "stipend": "None",
+      "covers": [
+       {
+        "item": "Tuition",
+        "detail": "£27,600 (≈₹32.7 lakh) a year for international students (January 2027 intake)"
+       },
+       {
+        "item": "Scholarships",
+        "detail": "None for international students; NFTS funding is for UK citizens meeting residency rules"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "NFTS will consider applicants who do not have a degree if they have an impressive portfolio"
+       },
+       {
+        "item": "Experience",
+        "detail": "No minimum stated; the portfolio is the main evidence"
+       },
+       {
+        "item": "Language",
+        "detail": "English; NFTS links a separate visa and English requirements page (score Unconfirmed)"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "Animation or moving-image work, maximum running time 20 minutes"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "January 2027 (next: January 2028)",
+       "opens": "Unconfirmed",
+       "deadline": "Applications closed for 2027 entry; 2028 deadline Unconfirmed",
+       "status": "Closed for this cycle"
+      },
+      "how_to_apply": [
+       "Build a reel of animation or moving-image work, up to 20 minutes",
+       "Watch the NFTS course page for the January 2028 round",
+       "Apply online before the deadline shown at the top of the course page"
+      ],
+      "programs": [
+       {
+        "institute": "National Film and Television School (NFTS)",
+        "city": "Beaconsfield, UK",
+        "course": "Directing Animation (MFA)",
+        "duration": "2 years full-time",
+        "language": "English",
+        "tuition": "£27,600 (≈₹32.7 lakh) a year (international, Jan 2027)",
+        "entry": "No degree needed with an impressive portfolio",
+        "link": "https://nfts.co.uk/our-courses/masters/directing-animation",
+        "note": "In person at the Beaconsfield main campus",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NFTS_TV_Studio_in_2018.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:NFTS_TV_Studio_in_2018.jpg",
+         "caption": ""
+        }
+       }
+      ],
+      "fit": "Suits animation directors with a strong portfolio, since this top school openly takes applicants without a degree. The 2027 round is closed and there is no NFTS money for Indians, so about £55,000 (≈₹65.2 lakh) in fees would be self-funded. No full scholarship was found.",
+      "sources": [
+       {
+        "label": "NFTS: Directing Animation",
+        "url": "https://nfts.co.uk/our-courses/masters/directing-animation"
+       },
+       {
+        "label": "NFTS: Scholarships and Funding",
+        "url": "https://nfts.co.uk/scholarships-and-funding"
+       }
+      ],
+      "unconfirmed": [
+       "Deadline for the January 2028 intake",
+       "English test and score",
+       "Fee for 2028"
+      ],
+      "plan": {
+       "start": "Jan",
+       "open": null,
+       "close": null,
+       "known": {}
+      },
+      "short": "NFTS MFA Directing Animation",
+      "deadline_iso": null,
+      "group": "Master's on experience",
+      "colors": [
+       "#012169",
+       "#FFFFFF",
+       "#C8102E"
+      ],
+      "badge": "Self-funded",
+      "flag": "gb"
      }
     ]
    },
@@ -8018,27 +9610,75 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "Ubisoft Toronto",
-        "city": "Toronto",
-        "course": "Game dev roles",
+        "institute": "Sony Pictures Imageworks",
+        "city": "Vancouver",
+        "course": "VFX and feature animation artists, TDs, production",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
-        "link": "https://toronto.ubisoft.com/relocation",
-        "note": "Global Mobility team: relocation, immigration help and support with permanent residence",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated in the listing checked.",
+        "link": "https://job-boards.greenhouse.io/sonypicturesimageworks",
+        "note": "Visa stance not stated. Headquarters is in Vancouver.",
         "photo": null
        },
        {
-        "institute": "Cinesite",
+        "institute": "DNEG (Vancouver, Montréal, Toronto)",
+        "city": "Vancouver / Montréal / Toronto",
+        "course": "VFX and animation artists, TDs",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated on the careers page.",
+        "link": "https://www.dneg.com/careers",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Cinesite (Montréal, Vancouver)",
         "city": "Montréal / Vancouver",
-        "course": "Animation and VFX roles",
-        "duration": "Permanent/contract",
-        "language": "English/French",
-        "tuition": "Paid job",
-        "entry": "Showreel",
+        "course": "VFX and feature animation artists",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: you may apply if you need a visa for the chosen location; most visas need an advanced degree or several years of relevant experience.",
         "link": "https://cinesite.com/?p=4534",
-        "note": "Applicants needing a visa can apply; not all jobs are eligible",
+        "note": "Open to visa-needing applicants per FAQ.",
+        "photo": null
+       },
+       {
+        "institute": "Atomic Cartoons",
+        "city": "Vancouver",
+        "course": "2D/3D animators, layout, design, production",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://atomiccartoons.com/careers",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Mercury Filmworks",
+        "city": "Ottawa",
+        "course": "2D animators, background/FX artists, production",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://mercuryfilmworks.com/careers",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Guru Studio",
+        "city": "Toronto",
+        "course": "Animation artists and production",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://gurustudio.com/about/",
+        "note": "Visa stance not stated. Careers page not checked.",
         "photo": null
        }
       ],
@@ -8075,7 +9715,142 @@ window.TRACKS = [
        "#FF0000",
        "#FFFFFF",
        "#FF0000"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "ca"
+     },
+     {
+      "id": "route-fi-specialist",
+      "tracks": [
+       "games"
+      ],
+      "name": "Finland residence permit for specialists",
+      "country": "Finland",
+      "region_label": "Europe",
+      "kind": "Job + visa",
+      "card_line": "Special expertise from work can stand in for a degree; pay must be at least €3,937 (≈₹3.9 lakh) a month (2026).",
+      "level": "Full-time job",
+      "funding": "Paid",
+      "funding_note": "Employer pays salary; big Finnish studios offer relocation help.",
+      "stipend": "At least €3,937 (≈₹3.9 lakh) gross/month (2026)",
+      "covers": [
+       {
+        "item": "Salary",
+        "detail": "At least €3,937 (≈₹3.9 lakh) a month"
+       },
+       {
+        "item": "Relocation",
+        "detail": "Remedy: relocation agent and up to 3 weeks' temporary housing; Supercell: Global Mobility team"
+       }
+      ],
+      "eligibility": [
+       {
+        "item": "Degree",
+        "detail": "Usually a higher education degree, or special expertise gained through work experience or other education"
+       },
+       {
+        "item": "Experience",
+        "detail": "Must be enough to show special expertise; employer verifies it"
+       },
+       {
+        "item": "Language",
+        "detail": "Not stated"
+       },
+       {
+        "item": "Age",
+        "detail": "None stated"
+       },
+       {
+        "item": "Portfolio",
+        "detail": "Studios hire on portfolio"
+       }
+      ],
+      "academic_min": "No degree needed",
+      "above_70": false,
+      "cycle": {
+       "intake": "Year-round",
+       "opens": "Year-round",
+       "deadline": "None (apply to jobs)",
+       "status": "Year-round"
+      },
+      "how_to_apply": [
+       "Get a confirmed job offer in work needing special expertise such as IT",
+       "Employer adds the terms of employment to your application",
+       "Apply online with Migri; first permit up to 2 years"
+      ],
+      "programs": [
+       {
+        "institute": "Gigglebug Entertainment",
+        "city": "Helsinki (also Gran Canaria)",
+        "course": "2D/3D animation artists, layout/BG, animatic editors; trainees",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Jobs page: 'Relocating to Finland or to Gran Canaria' with up to 2 weeks' accommodation and 'A person to help you with your permits, taxes, banking'.",
+        "link": "https://gigglebugentertainment.com/jobs/",
+        "note": "Permit help stated; visas not named.",
+        "photo": null
+       },
+       {
+        "institute": "Housemarque (animation roles)",
+        "city": "Helsinki",
+        "course": "Technical riggers, gameplay animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Same package as its game roles: immigration and relocation package and work-permit help.",
+        "link": "https://housemarque.com/careers",
+        "note": "Game studio, listed here because it hires riggers and animators.",
+        "photo": null
+       },
+       {
+        "institute": "Anima Vitae",
+        "city": "Helsinki",
+        "course": "Unconfirmed",
+        "duration": "Unconfirmed",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.anima.fi",
+        "note": "Moominvalley studio; current hiring status unconfirmed. Visa stance not stated.",
+        "photo": null
+       }
+      ],
+      "fit": "Suits experienced developers and artists: the salary bar is lower than in the UK or Germany, and work experience can count as expertise. Remedy and Supercell mostly hire experienced people, so a strong shipped portfolio matters more than paper.",
+      "sources": [
+       {
+        "label": "Migri: Specialist permit",
+        "url": "https://migri.fi/en/specialist"
+       },
+       {
+        "label": "Remedy careers",
+        "url": "https://www.remedygames.com/careers"
+       },
+       {
+        "label": "Supercell: Joining Supercell",
+        "url": "https://supercell.com/en/careers/joining-supercell"
+       }
+      ],
+      "unconfirmed": [
+       "How much experience Migri accepts as special expertise",
+       "Whether Remedy/Supercell handle the permit itself"
+      ],
+      "plan": {
+       "start": "Sep",
+       "open": null,
+       "close": null,
+       "rolling": true,
+       "known": {}
+      },
+      "short": "Finland specialist permit",
+      "deadline_iso": null,
+      "group": "Work abroad",
+      "colors": [
+       "#FFFFFF",
+       "#002F6C"
+      ],
+      "badge": "Paid",
+      "flag": "fi"
      },
      {
       "id": "route-jp-engineer-humanities",
@@ -8139,28 +9914,56 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "PlatinumGames",
-        "city": "Osaka",
-        "course": "Game dev roles",
+        "institute": "Polygon Pictures",
+        "city": "Tokyo",
+        "course": "3D CG artists, technical artists, production coordinators",
         "duration": "Permanent",
-        "language": "Japanese",
-        "tuition": "Paid job",
-        "entry": "Portfolio; JLPT N3+ advised",
-        "link": "https://www.platinumgames.com/official-blog/jobs/faqs",
-        "note": "Visa and relocation support case by case; no remote work",
+        "language": "Japanese or English for artists; JLPT N1 for coordinators",
+        "tuition": "Salary paid",
+        "entry": "Recruit FAQ: hires on skills 'regardless of nationality' as long as work-visa conditions are met (related degree or 10+ years' experience). Remote work limited to people living in Japan.",
+        "link": "https://www.ppi-recruit.com/faq",
+        "note": "About 1 in 10 staff are foreign nationals (CGWORLD listing).",
         "photo": null
        },
        {
-        "institute": "Wizcorp (Keywords Studios)",
-        "city": "Tokyo",
-        "course": "Experienced engineers and tech artists",
+        "institute": "MAPPA",
+        "city": "Tokyo (Osaka studio for CG/R&D)",
+        "course": "CG animators, modelers/riggers, FX, background artists, compositors",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Experience",
-        "link": "https://www.keywordsstudios.com/en/keywords-studios-relocate-to-apac",
-        "note": "Visa sponsorship and Japanese lessons",
+        "language": "Unconfirmed (likely Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.mappa.co.jp/recruit/",
+        "note": "Visa stance not stated.",
         "photo": null
+       },
+       {
+        "institute": "Marza Animation Planet (SEGA)",
+        "city": "Tokyo",
+        "course": "Look-dev TDs, technical artists, riggers, pipeline engineers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.marza.com/en/careers",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Production I.G",
+        "city": "Musashino (Tokyo)",
+        "course": "Anime and 3DCG staff",
+        "duration": "Permanent",
+        "language": "Unconfirmed (likely Japanese)",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://www.production-ig.co.jp/",
+        "note": "Visa stance not stated. No recruit page found; HR contact listed on CGWORLD.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/PRODUCTION_I.G_STUDIO.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:PRODUCTION_I.G_STUDIO.jpg",
+         "caption": ""
+        }
        }
       ],
       "fit": "Suits experienced professionals planning long term: without a degree, ten years of experience is the default bar, and Japanese is often expected. It is a long-term path, not a near-term one.",
@@ -8194,7 +9997,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "jp"
      },
      {
       "id": "route-nl-highly-skilled-migrant",
@@ -8262,15 +10067,51 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "Guerrilla Games",
+        "institute": "Submarine",
         "city": "Amsterdam",
-        "course": "Game dev roles",
+        "course": "2D/3D animators, Blender generalists, pipeline, production; internships",
+        "duration": "Project-based / contract",
+        "language": "English and/or Dutch (internships)",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: non-EU citizens 'may require a visa, a work- and/or residence permit'; for projects over 90 days you need both. Says 'we attract crew from all over the world' and points to the IND site.",
+        "link": "https://submarine.nl/careers/",
+        "note": "Mostly project-based work; sponsorship not explicitly promised.",
+        "photo": null
+       },
+       {
+        "institute": "Guerrilla (animation roles)",
+        "city": "Amsterdam",
+        "course": "Gameplay and cinematic animators, animation interns",
         "duration": "Permanent",
         "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
+        "tuition": "Salary paid",
+        "entry": "Same relocation package as its game roles: immigration and visa/permit help, 30% ruling support, relocation allowance, two months' housing.",
         "link": "https://guerrilla-games.com/join/relocation",
-        "note": "Relocation consultant handles visa/permits; 2 months' paid apartment; relocation allowance; help applying for the 30% tax ruling",
+        "note": "Game studio, listed here because it hires animators.",
+        "photo": null
+       },
+       {
+        "institute": "Ka-Ching Cartoons",
+        "city": "The Hague",
+        "course": "Unconfirmed",
+        "duration": "Unconfirmed",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://see-nl.com/artikel/20210608-catching-up-with-ka-ching-cartoons",
+        "note": "Official careers page not found; link is a profile article. Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Polder Animation",
+        "city": "Amsterdam",
+        "course": "Unconfirmed",
+        "duration": "Unconfirmed",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://dutchculture.nl/en/location/polder-animation?page=1",
+        "note": "Official careers page not found; link is a profile page. Visa stance not stated.",
         "photo": null
        }
       ],
@@ -8306,7 +10147,9 @@ window.TRACKS = [
        "#AE1C28",
        "#FFFFFF",
        "#21468B"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "nl"
      },
      {
       "id": "route-se-work-permit",
@@ -8370,15 +10213,39 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "Massive Entertainment (Ubisoft)",
-        "city": "Malmö",
-        "course": "Game dev roles",
+        "institute": "Goodbye Kansas Studios",
+        "city": "Stockholm (also London)",
+        "course": "VFX, cinematics and animation artists; internships",
         "duration": "Permanent",
-        "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated.",
+        "link": "https://career.goodbyekansas.com",
+        "note": "Visa stance not stated.",
+        "photo": null
+       },
+       {
+        "institute": "Massive Entertainment (animation roles)",
+        "city": "Malmö",
+        "course": "Gameplay animators, technical animators/riggers",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "Studio-wide page: helps with the 'work permit application' and relocation guidance. The animator listing itself doesn't mention it.",
         "link": "https://massive.se/career/living-in-sweden",
-        "note": "Helps with the work permit application, relocation, tax and Swedish classes",
+        "note": "Game studio, listed here because it hires animators.",
+        "photo": null
+       },
+       {
+        "institute": "DICE (animation roles)",
+        "city": "Stockholm",
+        "course": "Animators, technical animators",
+        "duration": "Permanent",
+        "language": "Unconfirmed",
+        "tuition": "Salary paid",
+        "entry": "EA Global Mobility handles 'relocation, tax, and immigration issues'.",
+        "link": "https://www.dice.se/valkommen-till-sverige",
+        "note": "Game studio, listed here because it hires animators.",
         "photo": null
        }
       ],
@@ -8411,7 +10278,9 @@ window.TRACKS = [
       "colors": [
        "#006AA7",
        "#FECC00"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "se"
      },
      {
       "id": "route-uk-skilled-worker",
@@ -8480,27 +10349,67 @@ window.TRACKS = [
       ],
       "programs": [
        {
-        "institute": "Sumo Digital",
-        "city": "Sheffield and other UK studios",
-        "course": "Game dev roles",
+        "institute": "Cinesite",
+        "city": "London",
+        "course": "VFX and feature animation artists, TDs",
         "duration": "Permanent",
         "language": "English",
-        "tuition": "Paid job",
-        "entry": "Portfolio",
-        "link": "https://sumo-digital.com/careers?page=4",
-        "note": "Careers page offers relocation packages; visa sponsorship not stated",
+        "tuition": "Salary paid",
+        "entry": "Careers FAQ: you may apply if you need a visa and should say so; 'you'll need an advanced degree or several years of applicable work experience to be eligible' for most visas.",
+        "link": "https://cinesite.com/?p=4534",
+        "note": "Also has Montréal and Vancouver studios.",
         "photo": null
        },
        {
-        "institute": "Cinesite",
+        "institute": "Framestore",
         "city": "London",
-        "course": "Animation and VFX roles",
-        "duration": "Permanent/contract",
+        "course": "VFX, animation, art and pipeline roles",
+        "duration": "Permanent",
         "language": "English",
-        "tuition": "Paid job",
-        "entry": "Showreel",
-        "link": "https://cinesite.com/?p=4534",
-        "note": "FAQ says applicants needing a visa can apply, but not all jobs are eligible and most need a degree or several years' experience",
+        "tuition": "Salary paid",
+        "entry": "Some listings say: 'we cannot provide VISAs or UK relocation so please only apply if you are already able to work in the UK.' Stance varies by role.",
+        "link": "https://framestore.recruitee.com/internal-jobs",
+        "note": "At least one London role explicitly offers no visa; check each advert.",
+        "photo": null
+       },
+       {
+        "institute": "DNEG",
+        "city": "London",
+        "course": "VFX and animation artists, TDs, production",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated on the careers page.",
+        "link": "https://www.dneg.com/careers",
+        "note": "Visa stance not stated. Has studios in London, Vancouver, Montréal, Toronto and India.",
+        "photo": null
+       },
+       {
+        "institute": "Aardman",
+        "city": "Bristol",
+        "course": "Animators, riggers, VFX, lighting; trainee and intern roles",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Visa stance not stated on the careers page.",
+        "link": "https://aardman.com/careers",
+        "note": "Visa stance not stated.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aardman_Animation%2C_Bristol%2C_Headquarters.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Aardman_Animation%2C_Bristol%2C_Headquarters.jpg",
+         "caption": ""
+        }
+       },
+       {
+        "institute": "Blue Zoo Animation Studio",
+        "city": "London",
+        "course": "3D (Blender) animators, lighting/compositing, designers",
+        "duration": "Permanent",
+        "language": "English",
+        "tuition": "Salary paid",
+        "entry": "Adverts seen ask that the candidate 'be based in the UK and will require the right to work in the UK'.",
+        "link": "https://huntukvisasponsors.com/company/blue-zoo-productions-ltd-nbi7qw25rybl",
+        "note": "No visa sponsorship offered in adverts seen; official careers page not checked.",
         "photo": null
        }
       ],
@@ -8549,203 +10458,15 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "gb"
      }
     ]
    },
    {
     "title": "Also worth a look",
     "items": [
-     {
-      "id": "extra-digicrea",
-      "name": "Erasmus Mundus DigiCrea – Digital Creativity Arts & Science",
-      "country": "France, Portugal, Poland",
-      "region_label": "Europe",
-      "card_line": "Tuition-free digital creation Master's with a Porto semester in 3D, VFX and image, plus €1,400 (≈₹1.39 lakh) a month.",
-      "level": "Master's (2 years, 120 ECTS, multiple diploma)",
-      "funding": "Fully funded",
-      "funding_note": "Erasmus Mundus scholarship holders get €1,400 (≈₹1.39 lakh) a month for 24 months (max €33,600 (≈₹33.3 lakh)). No student, scholarship holder or not, pays tuition. The allowance is meant to cover travel, visa, installation and living costs, paid into the student's account. About 16 scholarships per cohort.",
-      "stipend": "€1,400 (≈₹1.39 lakh) per month for 24 months",
-      "covers": [
-       {
-        "item": "Tuition",
-        "detail": "No tuition fees for any student (scholarship holders and self-funded)"
-       },
-       {
-        "item": "Monthly allowance",
-        "detail": "€1,400 (≈₹1.39 lakh) per month for 24 months, up to €33,600 (≈₹33.3 lakh) in total"
-       },
-       {
-        "item": "Travel, visa, installation",
-        "detail": "Expected to be paid from the monthly allowance; no separate travel grant stated"
-       },
-       {
-        "item": "Housing",
-        "detail": "Paid by the student from the allowance; no housing provided on the official pages read"
-       },
-       {
-        "item": "Insurance",
-        "detail": "Unconfirmed: not stated on the official financial aid page"
-       }
-      ],
-      "eligibility": [
-       {
-        "item": "Academic minimum",
-        "detail": "Bachelor's degree of at least 180 ECTS (150 ECTS with a sworn statement of reaching 180 before start). No minimum grade is set on the official pages; transcripts are assessed."
-       },
-       {
-        "item": "Work experience",
-        "detail": "Not required"
-       },
-       {
-        "item": "Language",
-        "detail": "Certified English at B2 minimum, C1 recommended; all classes taught in English"
-       },
-       {
-        "item": "Age",
-        "detail": "No age limit stated"
-       },
-       {
-        "item": "Portfolio",
-        "detail": "Required and weighted most (25%): 3 to 5 numbered works no older than 5 years, with title, description, public link and your role. Also a 2-minute video presentation, two recommendation letters and a science skills document."
-       }
-      ],
-      "academic_min": "No minimum grade set; bachelor's of 180 ECTS required",
-      "above_70": false,
-      "cycle": {
-       "intake": "September 2027 (2027–2029 cohort)",
-       "opens": "16 November 2026",
-       "deadline": "17 February 2027, 11:00 pm French time",
-       "status": "Open now"
-      },
-      "how_to_apply": [
-       "Choose one specialisation: Image (closest to games, 3D and creative code) or Sound-Music.",
-       "Build a portfolio of 3 to 5 recent works with links, roles and descriptions; game builds and interactive projects can be linked.",
-       "Prepare a Europass CV, a 2-minute video presentation, two recommendation letters, an English B2 certificate and a science skills document.",
-       "Apply on the eCandidat portal before 17 February 2027 (portal closes nightly 11 pm to 5:30 am French time).",
-       "Shortlisted candidates get a 15-minute online interview, forecast for 24–31 March 2027."
-      ],
-      "programs": [
-       {
-        "institute": "Université Jean Monnet",
-        "city": "Saint-Étienne, France",
-        "course": "Semester 1 – Master of Arts, Contemporary Creation and New Technologies",
-        "duration": "1 semester (of the 2-year, 120 ECTS joint Master's)",
-        "language": "English",
-        "tuition": "None (no tuition for any DigiCrea student)",
-        "entry": "Bachelor's of at least 180 ECTS; English B2; portfolio. No minimum grade stated.",
-        "link": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master.html",
-        "note": "Computer science, web technologies, gesture capture and real-time techniques: useful for real-time animation in game engines.",
-        "photo": {
-         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Campus_Manufacture_UJM.jpg?width=960",
-         "page": "https://commons.wikimedia.org/wiki/File:Campus_Manufacture_UJM.jpg",
-         "caption": ""
-        }
-       },
-       {
-        "institute": "Universidade Católica Portuguesa, School of Arts",
-        "city": "Porto, Portugal",
-        "course": "Semester 2 – Master in Sound and Image",
-        "duration": "1 semester",
-        "language": "English",
-        "tuition": "None",
-        "entry": "Part of the joint programme",
-        "link": "https://artes.porto.ucp.pt/en/animation",
-        "note": "The school's own Sound and Image Master has Animation (3D modelling, lighting, texturing, digital sculpture) and Visual Effects specialisations; which modules DigiCrea students take is unconfirmed.",
-        "photo": {
-         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/UCP_Campus_Foz_%28Porto%29.jpg?width=960",
-         "page": "https://commons.wikimedia.org/wiki/File:UCP_Campus_Foz_%28Porto%29.jpg",
-         "caption": ""
-        }
-       },
-       {
-        "institute": "University of Silesia",
-        "city": "Katowice and Cieszyn, Poland",
-        "course": "Semester 3 – Music in Multimedia",
-        "duration": "1 semester",
-        "language": "English",
-        "tuition": "None",
-        "entry": "Part of the joint programme",
-        "link": "https://us.edu.pl/wydzial/wsne/digital-creativity-art-science-digicrea/",
-        "note": "Sound and music for media. Semester 4 is an internship, artistic or research project at a location you choose.",
-        "photo": {
-         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Budynek_rektoratu_Uniwersytetu_%C5%9Al%C4%85skiego_w_Katowicach.jpg?width=960",
-         "page": "https://commons.wikimedia.org/wiki/File:Budynek_rektoratu_Uniwersytetu_%C5%9Al%C4%85skiego_w_Katowicach.jpg",
-         "caption": ""
-        }
-       }
-      ],
-      "fit": "Suits creative technologists with a portfolio of real-time, 3D and interactive work: there is no grade floor and no fees, and the portfolio carries most weight. It is a digital art and media degree, not a games degree, and the bachelor's must count as 180 ECTS.",
-      "sources": [
-       {
-        "label": "DigiCrea – How to apply",
-        "url": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/how-to-apply.html"
-       },
-       {
-        "label": "DigiCrea – Financial aid",
-        "url": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/financial-aid.html"
-       },
-       {
-        "label": "University of Silesia – DigiCrea info session (PDF)",
-        "url": "https://us.edu.pl/wydzial/wsne/wp-content/uploads/sites/20/Bez-kategorii/DigiCrea-2026_Info-session.pdf"
-       },
-       {
-        "label": "European Commission – Erasmus Mundus Joint Masters",
-        "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters"
-       },
-       {
-        "label": "DigiCrea – The master",
-        "url": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master.html"
-       },
-       {
-        "label": "DigiCrea – The consortium",
-        "url": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master/the-digicrea-consortium.html"
-       },
-       {
-        "label": "UCP Porto – Sound and Image, Animation specialisation",
-        "url": "https://artes.porto.ucp.pt/en/animation"
-       },
-       {
-        "label": "UCP Porto – Sound and Image Master admission notice 2024/25 (PDF)",
-        "url": "https://www.candidaturas.porto.ucp.pt:443/sites/default/files/files/Candidaturas/2024_25/AVISO_ABERTURA_CANDIDATURAS_N_EA_8_2024_25(MscSI)_EN_signed.pdf"
-       },
-       {
-        "label": "DigiCrea – Financial aid",
-        "url": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/financial-aid.html"
-       }
-      ],
-      "unconfirmed": [
-       "Whether health insurance is included in the scholarship",
-       "Whether a 3-year a distance-learning university bachelor's is accepted as 180 ECTS",
-       "Exact Semester 1–4 dates for the 2027–2029 cohort (dates read were for 2026–2028)",
-       "Whether DigiCrea students can take UCP's Animation or VFX specialisation modules in Porto",
-       "Whether a semester-4 internship can be at an animation studio"
-      ],
-      "short": "Erasmus Mundus DigiCrea",
-      "deadline_iso": "2027-02-17",
-      "group": "Also worth a look",
-      "plan": {
-       "start": "Sep",
-       "open": [
-        "Nov",
-        -1
-       ],
-       "close": [
-        "Feb",
-        0
-       ],
-       "known": {
-        "2027": [
-         "2026-11-16",
-         "2027-02-17"
-        ]
-       }
-      },
-      "colors": [
-       "#003399",
-       "#FFCC00"
-      ]
-     },
      {
       "id": "extra-csc-china",
       "name": "Chinese Government Scholarship (CSC)",
@@ -8863,6 +10584,30 @@ window.TRACKS = [
          "page": "https://commons.wikimedia.org/wiki/File:Communication_university_of_china.jpg",
          "caption": ""
         }
+       },
+       {
+        "institute": "Tsinghua University, Academy of Arts & Design",
+        "city": "Beijing",
+        "course": "Master's in Animation (international students)",
+        "duration": "Unconfirmed",
+        "language": "Chinese (HSK 5, score 180+)",
+        "tuition": "Unconfirmed",
+        "entry": "HSK 5 with 180+; application via Tsinghua graduate admissions (2025 deadline was 28 Feb)",
+        "link": "https://www.enad.tsinghua.edu.cn/Admissions/Master_s_Degree.htm",
+        "note": "Listed in Tsinghua's catalogue of Master's programmes for international students; Information Art Design is also listed. CSC eligibility not stated on the page.",
+        "photo": null
+       },
+       {
+        "institute": "China Academy of Art, School of Animation and Games",
+        "city": "Hangzhou",
+        "course": "Master's directions: Humanistic Animation, Experimental Animation, Research on Animation and Games, Illustration Narration",
+        "duration": "Unconfirmed",
+        "language": "Chinese (HSK level Unconfirmed on official page)",
+        "tuition": "Unconfirmed",
+        "entry": "Research-direction essays (about 1,500 + 1,000 words) and supervisor choice",
+        "link": "https://caa.at0086.cn/site/admission/show-5554.html",
+        "note": "Animation supervisors include Koji Yamamura (Humanistic Animation). A third-party summary says Chinese-taught programmes need HSK 5 and CGS applicants HSK 4+; not confirmed officially.",
+        "photo": null
        }
       ],
       "fit": "Suits animators willing to study in Chinese or take a related English-taught degree. CSC pays tuition, housing, insurance and a stipend with no percentage cut-off, but animation Master's are Chinese-taught and need HSK 6 at 180+. The realistic English route is CUC's New Media MA with animation in the portfolio.",
@@ -8894,6 +10639,14 @@ window.TRACKS = [
        {
         "label": "CUC – Master's programmes taught in English",
         "url": "https://en.cuc.edu.cn/2157/list.htm"
+       },
+       {
+        "label": "Tsinghua Academy of Arts & Design: Master's admissions",
+        "url": "https://www.enad.tsinghua.edu.cn/Admissions/Master_s_Degree.htm"
+       },
+       {
+        "label": "China Academy of Art international admissions catalogue",
+        "url": "https://caa.at0086.cn/site/admission/show-5554.html"
        }
       ],
       "unconfirmed": [
@@ -8905,7 +10658,10 @@ window.TRACKS = [
        "Teaching language and duration of CUC's Animation Art and Digital Media Art Master's",
        "Whether CUC's CSC Type B places include the animation Master's",
        "Whether Beijing Film Academy's Animation School hosts CSC scholars (only third-party sites say so)",
-       "Jilin Animation Institute: no CSC hosting found"
+       "Jilin Animation Institute: no CSC hosting found",
+       "Beijing Film Academy Animation School Master's: no official page with programme details found; Beijing government page lists only a BFA municipal scholarship",
+       "Durations, tuition and CSC eligibility for Tsinghua and CAA animation Master's",
+       "Jilin Animation Institute: not checked on an official page"
       ],
       "short": "Chinese Government Scholarship",
       "deadline_iso": null,
@@ -8926,7 +10682,9 @@ window.TRACKS = [
       "colors": [
        "#EE1C25",
        "#FFDE00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "cn"
      },
      {
       "id": "extra-commonwealth-masters",
@@ -9040,6 +10798,62 @@ window.TRACKS = [
          "page": "https://commons.wikimedia.org/wiki/File:The_main_entrance_to_Teesside_University.JPG",
          "caption": ""
         }
+       },
+       {
+        "institute": "Teesside University",
+        "city": "Middlesbrough",
+        "course": "MA 2D Animation and Stop Motion",
+        "duration": "1 year (Sept start) or 16 months (Jan start)",
+        "language": "English",
+        "tuition": "GBP 17,000 (≈₹20.2 lakh) per year (international, 2026-27)",
+        "entry": "UK 2:2 honours in animation or equivalent; other degrees considered with a strong creative portfolio; English requirement",
+        "link": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_2d_animation_and_stop_motion.cfm",
+        "note": "Hand-drawn 2D and stop-motion focus; January and September intakes. Commonwealth Master's funds one-year UK taught Master's.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_main_entrance_to_Teesside_University.JPG?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:The_main_entrance_to_Teesside_University.JPG",
+         "caption": "Main entrance of Teesside University, Middlesbrough"
+        }
+       },
+       {
+        "institute": "Royal College of Art",
+        "city": "London (White City)",
+        "course": "MA Animation",
+        "duration": "1 year full-time (180 credits)",
+        "language": "English",
+        "tuition": "Unconfirmed",
+        "entry": "Portfolio of up to 3 animation/moving-image projects, 2-min video statement, IELTS 6.5 (6.0 writing)",
+        "link": "https://rca.ac.uk/study/programme-finder/animation-ma/",
+        "note": "Selection on merit via portfolio; programme page seen was for an earlier intake, so check current fees and deadline. RCA also lists a GBP 7,000 (≈₹8.3 lakh) international scholarship for some countries. Commonwealth Master's funds one-year UK taught Master's.",
+        "photo": {
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Darwin_Building_Entrance%2C_Royal_College_of_Art%2C_Jay_Mews.jpg?width=960",
+         "page": "https://commons.wikimedia.org/wiki/File:Darwin_Building_Entrance%2C_Royal_College_of_Art%2C_Jay_Mews.jpg",
+         "caption": ""
+        }
+       },
+       {
+        "institute": "Ulster University (Belfast School of Art)",
+        "city": "Belfast",
+        "course": "MA Animation",
+        "duration": "12 months full-time (three semesters, 180 credits)",
+        "language": "English",
+        "tuition": "Unconfirmed",
+        "entry": "At least a 2:2 honours degree or equivalent; portfolio/showreel, proposal and interview; IELTS 6.0 (no band below 5.5)",
+        "link": "https://ulster.ac.uk/courses/202526/animation-37005",
+        "note": "Also runs part-time; the official page seen was for 2025/26 and said fees would be announced. Commonwealth Master's funds one-year UK taught Master's.",
+        "photo": null
+       },
+       {
+        "institute": "Kingston University (Kingston School of Art)",
+        "city": "Kingston upon Thames, London",
+        "course": "Computer Animation MA",
+        "duration": "12 months full-time (24 months with placement)",
+        "language": "English",
+        "tuition": "GBP 18,300 (≈₹21.7 lakh) (2026/27) / GBP 21,500 (≈₹25.5 lakh) (2027/28), international full-time",
+        "entry": "Typically 2:2 or higher in animation or a related subject with substantial 3D content; portfolio may be requested; IELTS/TOEFL",
+        "link": "https://kingston.ac.uk/postgraduate-course/computer-animation-ma",
+        "note": "3D character animation focus; January and September starts. Duration read on Prospects (12 months); for scholarships that fund one year only, choose the version without placement. Commonwealth Master's funds one-year UK taught Master's.",
+        "photo": null
        }
       ],
       "fit": "Suits animators who can make a credible development case, such as building their country's animation workforce or educational content. It is fully funded with flights and a stipend, and these courses take a 2:2 with a portfolio, but the CSC itself asks for a 2:1 and Indian nominations are few.",
@@ -9071,6 +10885,30 @@ window.TRACKS = [
        {
         "label": "CSC – Commonwealth Master's Scholarships",
         "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarship/"
+       },
+       {
+        "label": "RCA MA Animation",
+        "url": "https://rca.ac.uk/study/programme-finder/animation-ma/"
+       },
+       {
+        "label": "Teesside MA 2D Animation and Stop Motion",
+        "url": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_2d_animation_and_stop_motion.cfm"
+       },
+       {
+        "label": "Ulster MA Animation",
+        "url": "https://ulster.ac.uk/courses/202526/animation-37005"
+       },
+       {
+        "label": "Ulster MA Animation (QS listing, 12 months)",
+        "url": "https://www.topuniversities.com/node/4162506"
+       },
+       {
+        "label": "Kingston Computer Animation MA",
+        "url": "https://kingston.ac.uk/postgraduate-course/computer-animation-ma"
+       },
+       {
+        "label": "Kingston Computer Animation (Prospects, duration)",
+        "url": "https://www.prospects.ac.uk/universities/kingston-university-3802/3d-design-10806/courses/computer-animation-41854"
        }
       ],
       "unconfirmed": [
@@ -9084,7 +10922,9 @@ window.TRACKS = [
        "Teesside MA Animation fee year and IELTS score",
        "Indian percentage equivalent of a UK 2:1 or 2:2",
        "Leeds Arts University MA Animation (1 year) fee and entry rules",
-       "Bournemouth campus photo"
+       "Bournemouth campus photo",
+       "RCA MA Animation tuition",
+       "Ulster MA Animation 2026/27 international fee"
       ],
       "short": "Commonwealth Master's",
       "deadline_iso": null,
@@ -9107,37 +10947,14 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
      }
     ]
    }
   ],
-  "masters": [
-   {
-    "institute": "National Film and Television School (NFTS)",
-    "course": "Directing Animation (MFA, 2 years full-time)",
-    "city": "UK (main campus)",
-    "rule": "NFTS will consider applicants who do not have a degree if they have a strong portfolio, creative track record or alternative qualification; an animation background is desirable but not essential.",
-    "link": "https://www.nfts.co.uk/node/5",
-    "funding_without_degree": "International fee £27,600 (≈₹32.7 lakh) a year (January 2027 intake). NFTS funding is for UK citizens meeting residency rules; international applicants are pointed to a funding guide. No full scholarship for this route found."
-   },
-   {
-    "institute": "GOBELINS Paris",
-    "course": "Master of Arts in Character Animation and Animated Filmmaking (2 years, English)",
-    "city": "Paris",
-    "rule": "Bachelor in animation or animated filmmaking, OR 3 years of professional experience in the field; no age limit; demo reel, motivation video and interview in English.",
-    "link": "https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking",
-    "funding_without_degree": "€15,000 (≈₹14.9 lakh) a year for non-European citizens. GOBELINS says funding may be available through GOBELINS, the Odon Vallet fund and/or CROUS; no full scholarship confirmed, and whether these apply to Indians is Unconfirmed. Page describes the Sep 2024–Jun 2026 intake."
-   },
-   {
-    "institute": "Filmakademie Baden-Württemberg (Animationsinstitut)",
-    "course": "Animation (Diploma; lateral entry into 2-year Project Studies + diploma semester)",
-    "city": "Ludwigsburg, Germany",
-    "rule": "Normally an Abitur-equivalent is needed, but applicants can instead prove specific artistic proficiency in a test; direct entry to Project Studies without Basic Studies is possible with sufficient evidence of qualification. Project Studies are taught mainly in English. Deadline 15 Feb; next portal opens Jan 2027.",
-    "link": "https://animationsinstitut.de/en/studies/application",
-    "funding_without_degree": "Non-EU fee €1,500 (≈₹1.49 lakh) per semester. No full scholarship for this route found (Unconfirmed)."
-   }
-  ]
+  "masters": []
  },
  {
   "id": "mba",
@@ -9384,7 +11201,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
      },
      {
       "id": "mba-new-erasmus-mundus",
@@ -9535,7 +11354,9 @@ window.TRACKS = [
       "colors": [
        "#003399",
        "#FFCC00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "eu"
      },
      {
       "id": "stipendium-hungaricum",
@@ -9734,7 +11555,9 @@ window.TRACKS = [
        "#CE2939",
        "#FFFFFF",
        "#477050"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "hu"
      },
      {
       "id": "goi-ies",
@@ -9952,7 +11775,9 @@ window.TRACKS = [
        "#169B62",
        "#FFFFFF",
        "#FF883E"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "ie"
      },
      {
       "id": "charpak",
@@ -10131,7 +11956,9 @@ window.TRACKS = [
        "#0055A4",
        "#FFFFFF",
        "#EF4135"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "fr"
      },
      {
       "id": "moe-taiwan",
@@ -10307,7 +12134,9 @@ window.TRACKS = [
       "colors": [
        "#FE0000",
        "#000095"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "tw"
      },
      {
       "id": "mext",
@@ -10493,7 +12322,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "italy-dsu",
@@ -10700,7 +12531,9 @@ window.TRACKS = [
        "#009246",
        "#FFFFFF",
        "#CE2B37"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "it"
      }
     ]
    },
@@ -10881,7 +12714,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "de"
      },
      {
       "id": "mba-new-adb-jsp",
@@ -11049,7 +12884,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "mba-new-mext-ylp",
@@ -11155,7 +12992,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "extra-csc-china",
@@ -11324,7 +13163,9 @@ window.TRACKS = [
       "colors": [
        "#EE1C25",
        "#FFDE00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "cn"
      },
      {
       "id": "extra-commonwealth-masters",
@@ -11503,7 +13344,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
      }
     ]
    }
@@ -11684,7 +13527,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "eu"
      },
      {
       "id": "chevening",
@@ -11928,7 +13773,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
      },
      {
       "id": "stipendium-hungaricum",
@@ -12140,7 +13987,9 @@ window.TRACKS = [
        "#CE2939",
        "#FFFFFF",
        "#477050"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "hu"
      },
      {
       "id": "goi-ies",
@@ -12338,7 +14187,9 @@ window.TRACKS = [
        "#169B62",
        "#FFFFFF",
        "#FF883E"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "ie"
      },
      {
       "id": "charpak",
@@ -12521,7 +14372,9 @@ window.TRACKS = [
        "#0055A4",
        "#FFFFFF",
        "#EF4135"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "fr"
      },
      {
       "id": "italy-dsu",
@@ -12775,7 +14628,9 @@ window.TRACKS = [
        "#009246",
        "#FFFFFF",
        "#CE2B37"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "it"
      },
      {
       "id": "mext",
@@ -12974,7 +14829,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      },
      {
       "id": "moe-taiwan",
@@ -13151,7 +15008,9 @@ window.TRACKS = [
       "colors": [
        "#FE0000",
        "#000095"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "tw"
      },
      {
       "id": "inlaks",
@@ -13335,7 +15194,9 @@ window.TRACKS = [
        "#FF9933",
        "#FFFFFF",
        "#138808"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "in"
      }
     ]
    },
@@ -13505,7 +15366,9 @@ window.TRACKS = [
        "#AA151B",
        "#F1BF00",
        "#AA151B"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "eu"
      },
      {
       "id": "extra-csc-china",
@@ -13671,7 +15534,9 @@ window.TRACKS = [
       "colors": [
        "#EE1C25",
        "#FFDE00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "cn"
      },
      {
       "id": "extra-commonwealth-masters",
@@ -13862,7 +15727,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "gb"
      }
     ]
    }
@@ -13979,7 +15846,9 @@ window.TRACKS = [
        "#ED2939",
        "#FFFFFF",
        "#ED2939"
-      ]
+      ],
+      "badge": "Unverified",
+      "flag": "at"
      },
      {
       "id": "gen-au-whv",
@@ -14101,7 +15970,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#E4002B"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "au"
      },
      {
       "id": "gen-de-it-bluecard",
@@ -14207,7 +16078,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "de"
      },
      {
       "id": "gen-de-opportunity",
@@ -14309,7 +16182,9 @@ window.TRACKS = [
        "#000000",
        "#DD0000",
        "#FFCE00"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "de"
      },
      {
       "id": "gen-jp-ssw",
@@ -14418,7 +16293,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "jp"
      },
      {
       "id": "gen-nl-hsm",
@@ -14523,7 +16400,9 @@ window.TRACKS = [
        "#AE1C28",
        "#FFFFFF",
        "#21468B"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "nl"
      },
      {
       "id": "gen-uk-yps",
@@ -14639,7 +16518,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "gb"
      }
     ]
    },
@@ -14774,7 +16655,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Paid",
+      "flag": "jp"
      },
      {
       "id": "gen-unv",
@@ -14890,7 +16773,9 @@ window.TRACKS = [
       "colors": [
        "#009EDB",
        "#FFFFFF"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "un"
      }
     ]
    },
@@ -15000,7 +16885,9 @@ window.TRACKS = [
        "#012169",
        "#FFFFFF",
        "#C8102E"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "gb"
      }
     ]
    },
@@ -15116,7 +17003,9 @@ window.TRACKS = [
       "colors": [
        "#003399",
        "#FFCC00"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "eu"
      },
      {
       "id": "gen-oyw",
@@ -15228,7 +17117,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Partially Funded",
+      "flag": "jp"
      },
      {
       "id": "gen-swy",
@@ -15336,7 +17227,9 @@ window.TRACKS = [
       "colors": [
        "#FFFFFF",
        "#BC002D"
-      ]
+      ],
+      "badge": "Fully Funded",
+      "flag": "jp"
      }
     ]
    }

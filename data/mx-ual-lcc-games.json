@@ -1,0 +1,97 @@
+{
+ "id": "mx-ual-lcc-games",
+ "track": "games",
+ "name": "UAL London College of Communication MA Games Design",
+ "country": "United Kingdom",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "12-month London MA; industry experience can count in exceptional cases. £31,510, £5,000 off for India.",
+ "level": "MA, 12 months full-time from 2027/28",
+ "funding": "Not fully funded",
+ "funding_note": "Partial only: the UAL India £5,000 Postgraduate Scholarship covers this course, judged from your course application. UAL's £10,000 international scholarship needs a 2:1 degree, so it does not fit this route.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "£31,510 for international students, 2027/28 entry (subject to change for 2028/29)"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "UAL India £5,000 Postgraduate Scholarship: fee reduction for offer holders with a home address in India; MA Games Design is on its course list"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Normally an honours-degree level education; applicants who do not meet this may still be considered in exceptional cases (APEL) based on related experience, personal statement and references; relevant industry experience is considered"
+  },
+  {
+   "item": "Experience",
+   "detail": "Coding experience required (can be fairly basic)"
+  },
+  {
+   "item": "Language",
+   "detail": "IELTS 6.5 overall, at least 5.5 in each skill"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Up to 10 pages including a video task, work from at least 5 projects"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "September 2027",
+  "opens": "Unconfirmed",
+  "deadline": "Round 2: 17 Feb 2027, 1pm GMT (Round 1 closed 1 Dec 2026)",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Prepare a 10-page portfolio from at least 5 projects plus the video task",
+  "Write a personal statement that makes the case for your industry experience",
+  "Apply through UAL by 17 Feb 2027 (Round 2)",
+  "Keep a home address in India so the £5,000 India scholarship can apply"
+ ],
+ "programs": [
+  {
+   "institute": "University of the Arts London, London College of Communication",
+   "city": "London (Elephant & Castle)",
+   "course": "MA Games Design",
+   "duration": "12 months full-time (2027/28 onwards)",
+   "language": "English",
+   "tuition": "£31,510 (international, 2027/28)",
+   "entry": "Honours-degree level, or exceptional cases on related or industry experience (APEL)",
+   "link": "https://arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc",
+   "note": "Course moves to a new building across the road at Elephant & Castle",
+   "photo_file": "University of the Arts at the Elephant and Castle (geograph 4476299).jpg"
+  }
+ ],
+ "fit": "Suits experienced game professionals without a degree who can fund a London MA; industry experience is considered only in exceptional cases. It is the priciest option here, and the India £5,000 scholarship softens it only slightly. No full scholarship was found for applicants without a degree.",
+ "sources": [
+  {
+   "label": "UAL: MA Games Design (LCC)",
+   "url": "https://arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc"
+  },
+  {
+   "label": "UAL India £5,000 Postgraduate Scholarship",
+   "url": "https://www.arts.ac.uk/study-at-ual/fees-and-funding/scholarships-search/ual-india-5,000-postgraduate-scholarship"
+  },
+  {
+   "label": "UAL International Postgraduate £10,000 Scholarships",
+   "url": "https://www.arts.ac.uk/study-at-ual/fees-and-funding/scholarships-search/ual-international-postgraduate-10,000-scholarships"
+  }
+ ],
+ "unconfirmed": [
+  "Fee and deadlines for 2028 entry",
+  "How many India scholarships are given",
+  "Opening date for applications"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": [
+   "Feb",
+   0
+  ]
+ }
+}

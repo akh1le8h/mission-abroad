@@ -1,0 +1,44 @@
+{
+  "id": "extra-csc-china",
+  "programs": [
+    {
+      "institute": "Tsinghua University, Academy of Arts & Design",
+      "city": "Beijing",
+      "course": "Master's in Animation (international students)",
+      "duration": "Unconfirmed",
+      "language": "Chinese (HSK 5, score 180+)",
+      "tuition": "Unconfirmed",
+      "entry": "HSK 5 with 180+; application via Tsinghua graduate admissions (2025 deadline was 28 Feb)",
+      "link": "https://www.enad.tsinghua.edu.cn/Admissions/Master_s_Degree.htm",
+      "note": "Listed in Tsinghua's catalogue of Master's programmes for international students; Information Art Design is also listed. CSC eligibility not stated on the page.",
+      "photo_file": null
+    },
+    {
+      "institute": "China Academy of Art, School of Animation and Games",
+      "city": "Hangzhou",
+      "course": "Master's directions: Humanistic Animation, Experimental Animation, Research on Animation and Games, Illustration Narration",
+      "duration": "Unconfirmed",
+      "language": "Chinese (HSK level Unconfirmed on official page)",
+      "tuition": "Unconfirmed",
+      "entry": "Research-direction essays (about 1,500 + 1,000 words) and supervisor choice",
+      "link": "https://caa.at0086.cn/site/admission/show-5554.html",
+      "note": "Animation supervisors include Koji Yamamura (Humanistic Animation). A third-party summary says Chinese-taught programmes need HSK 5 and CGS applicants HSK 4+; not confirmed officially.",
+      "photo_file": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Tsinghua Academy of Arts & Design: Master's admissions",
+      "url": "https://www.enad.tsinghua.edu.cn/Admissions/Master_s_Degree.htm"
+    },
+    {
+      "label": "China Academy of Art international admissions catalogue",
+      "url": "https://caa.at0086.cn/site/admission/show-5554.html"
+    }
+  ],
+  "unconfirmed": [
+    "Beijing Film Academy Animation School Master's: no official page with programme details found; Beijing government page lists only a BFA municipal scholarship",
+    "Durations, tuition and CSC eligibility for Tsinghua and CAA animation Master's",
+    "Jilin Animation Institute: not checked on an official page"
+  ]
+}

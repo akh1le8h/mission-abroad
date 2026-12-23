@@ -1,0 +1,100 @@
+{
+ "id": "mx-aalto-animation",
+ "track": "animation",
+ "name": "Aalto University Animation MA",
+ "country": "Finland",
+ "region_label": "Europe",
+ "kind": "Master's on experience",
+ "card_line": "2-year MA near Helsinki; industry experience can equal a bachelor's. €20,000 a year, rare fee waivers.",
+ "level": "Master of Arts (Art and Design), 2 years, 120 ECTS",
+ "funding": "Not fully funded",
+ "funding_note": "Aalto offers a small number of Excellence Scholarships that waive the full tuition fee (not living costs); whether no-degree applicants can get one is Unconfirmed.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "€20,000 a year for non-EU/EEA citizens"
+  },
+  {
+   "item": "Scholarships",
+   "detail": "Aalto Excellence Scholarship: full tuition fee waiver for a small number of top applicants; living costs not covered"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Relevant bachelor's, or prior industrial experience deemed equivalent to a bachelor's degree; Aalto's other-eligibility rule also lets applicants without a degree apply on skills from other studies and/or work experience"
+  },
+  {
+   "item": "Experience",
+   "detail": "Industrial animation experience, proved with work certificates"
+  },
+  {
+   "item": "Language",
+   "detail": "English; proof of language proficiency required (score Unconfirmed)"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "PDF portfolio including a demo reel of creative animation work"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "Autumn 2027",
+  "opens": "7 Dec 2026",
+  "deadline": "5 Jan 2027",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Collect work certificates for your animation jobs and freelance work",
+  "Make the portfolio PDF with a demo reel",
+  "Apply in Aalto's online form between 7 Dec 2026 and 5 Jan 2027",
+  "Interview if shortlisted"
+ ],
+ "programs": [
+  {
+   "institute": "Aalto University, School of Arts, Design and Architecture",
+   "city": "Espoo, Finland",
+   "course": "Animation, Master of Arts",
+   "duration": "2 years, 120 ECTS",
+   "language": "English",
+   "tuition": "€20,000 a year (non-EU/EEA)",
+   "entry": "Relevant bachelor's, or industrial experience equivalent to a bachelor's",
+   "link": "https://www.aalto.fi/en/study-options/animation-master-of-arts-art-and-design",
+   "note": "Application round for autumn 2027 is open until 5 Jan 2027",
+   "photo_file": "Aalto University Undergraduate Centre, Otaniemi, Espoo (January 2020).jpg"
+  }
+ ],
+ "fit": "Suits animators with industry experience but no bachelor's, since this English-taught MA accepts experience as equivalent, and a round is open now. A full fee waiver exists but is rare and leaves living costs to you; no full scholarship covering living costs was found.",
+ "sources": [
+  {
+   "label": "Aalto: Animation MA",
+   "url": "https://www.aalto.fi/en/study-options/animation-master-of-arts-art-and-design"
+  },
+  {
+   "label": "Aalto: Other eligibility, art and design",
+   "url": "https://www.aalto.fi/en/admission-services/other-eligibility-for-higher-education-field-of-art-and-design"
+  },
+  {
+   "label": "Aalto: Scholarships and tuition fees",
+   "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees"
+  }
+ ],
+ "unconfirmed": [
+  "How much industrial experience counts as equivalent",
+  "Whether no-degree applicants can receive the Excellence Scholarship",
+  "Dates of the autumn 2028 round"
+ ],
+ "plan": {
+  "start": "Aug",
+  "open": [
+   "Dec",
+   -1
+  ],
+  "close": [
+   "Jan",
+   0
+  ]
+ }
+}

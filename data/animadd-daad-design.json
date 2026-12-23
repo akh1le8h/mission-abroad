@@ -1,0 +1,48 @@
+{
+  "id": "daad-design",
+  "programs": [
+    {
+      "institute": "Filmuniversität Babelsberg KONRAD WOLF",
+      "city": "Potsdam",
+      "course": "Animationsregie (Animation Directing), M.F.A.",
+      "duration": "4 semesters",
+      "language": "German",
+      "tuition": "No tuition; semester contribution applies (amount Unconfirmed)",
+      "entry": "Relevant bachelor's (B.A./B.F.A.); artistic aptitude test with portfolio; German proficiency (level Unconfirmed)",
+      "link": "https://www.filmuniversitaet.de/studium/studienangebot/masterstudiengaenge/animationsregie/",
+      "note": "Winter-semester intake only. German-taught, so plan German to B2/C1 before applying.",
+      "photo_file": null
+    },
+    {
+      "institute": "Hochschule Darmstadt (h_da), Mediencampus Dieburg",
+      "city": "Dieburg (near Darmstadt)",
+      "course": "M.A. Animation and Game (Creative Direction or Technical Direction)",
+      "duration": "2, 3 or 4 semesters depending on prior ECTS (4 semesters with a 180-ECTS bachelor's)",
+      "language": "English (B2)",
+      "tuition": "No tuition; semester contribution EUR 337",
+      "entry": "Bachelor's in a related field; two-stage entrance exam (portfolio, then interview); one specialisation only",
+      "link": "https://h-da.de/en/studies/study-programmes/study-programmes/architecture-media-and-design/animation-and-game-direction",
+      "note": "Interdisciplinary animation + games programme, English-taught; winter or summer start. A 3-year Indian bachelor's (180 ECTS) means the 4-semester version.",
+      "photo_file": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Filmuniversität Babelsberg Animationsregie",
+      "url": "https://www.filmuniversitaet.de/studium/studienangebot/masterstudiengaenge/animationsregie/"
+    },
+    {
+      "label": "h_da Animation and Game M.A.",
+      "url": "https://h-da.de/en/studies/study-programmes/study-programmes/architecture-media-and-design/animation-and-game-direction"
+    },
+    {
+      "label": "DAAD International Programmes: h_da Animation and Game",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/6274"
+    }
+  ],
+  "unconfirmed": [
+    "Babelsberg semester contribution and required German level (third-party site says about EUR 380 and DSH-1/2; not read on the official page)",
+    "Kunsthochschule Kassel animation (Trickfilm) is inside the 'Visual Communication' artistic degree, not a Master's (not added)",
+    "No animation Master's found at HAW Hamburg, HFBK or Burg Giebichenstein"
+  ]
+}
