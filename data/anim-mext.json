@@ -1,0 +1,55 @@
+{
+ "id": "mext",
+ "card_line": "Japan pays tuition, flights and a monthly allowance for graduate animation study, taught in Japanese.",
+ "programs": [
+  {
+   "institute": "Tokyo University of the Arts – Graduate School of Film and New Media",
+   "city": "Yokohama, Japan",
+   "course": "Master's, Animation major",
+   "duration": "Unconfirmed (MEXT usually starts with a research-student period)",
+   "language": "Unconfirmed; Master's applicants need JLPT N2 or higher",
+   "tuition": "Covered by the scholarship (normally ¥642,960/year Master's, ¥427,680/year research student)",
+   "entry": "Undergraduate degree; Master's entrance exam by major with JLPT N2+; research-student entry is by document screening only.",
+   "link": "https://www.jpss.jp/en/grad/37/1726/",
+   "note": "Japan's leading national graduate animation programme; runs international co-productions with Chinese and Korean students and exchanges in France and the US.",
+   "photo_file": "Tokyo University of the Arts.JPG"
+  },
+  {
+   "institute": "Tama Art University – Graduate School, Art and Media Program",
+   "city": "Hachioji (Tokyo), Japan",
+   "course": "Master's, Future Cinema and Installation Research Group (includes animation, CG, games, anime)",
+   "duration": "Unconfirmed",
+   "language": "Japanese (English and Chinese support as needed)",
+   "tuition": "Unconfirmed (private university; MEXT normally pays tuition for scholars it places)",
+   "entry": "Unconfirmed (application guidelines are in Japanese only)",
+   "link": "https://www.idd.tamabi.ac.jp/graduateschool/en/index.html",
+   "note": "Mixes animation with CG, games and installation work, which suits a developer who animates.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits animators with strong marks and the patience to learn Japanese. MEXT pays the most, but the Embassy of Japan in India asks 65–70% in the bachelor's, and graduate animation is taught in Japanese: Geidai wants JLPT N2, so expect a research-student year of Japanese first.",
+ "sources": [
+  {
+   "label": "JPSS – Geidai Graduate School of Film and New Media",
+   "url": "https://www.jpss.jp/en/grad/37/1726/"
+  },
+  {
+   "label": "Geidai – Graduate School of Film and New Media outline",
+   "url": "https://www.geidai.ac.jp/english/film/fan_outline"
+  },
+  {
+   "label": "Geidai – Department of Animation",
+   "url": "https://fm.geidai.ac.jp/en/animation/animation-about"
+  },
+  {
+   "label": "Tama Art University – Graduate programmes",
+   "url": "https://www.idd.tamabi.ac.jp/graduateschool/en/index.html"
+  }
+ ],
+ "unconfirmed": [
+  "Geidai Animation Master's duration and teaching language",
+  "Tama Art University entry requirements, Japanese level and duration",
+  "Whether Tama Art University accepts MEXT embassy-recommended research students",
+  "Kyoto Seika's graduate school offers no animation field (manga only); Tokyo Polytechnic and Osaka University of Arts graduate animation fields not confirmed"
+ ]
+}

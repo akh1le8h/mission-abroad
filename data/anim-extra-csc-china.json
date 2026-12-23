@@ -1,0 +1,67 @@
+{
+ "id": "extra-csc-china",
+ "card_line": "Full CSC award for animation at CUC's School of Animation and Digital Arts in Beijing; mostly Chinese-taught.",
+ "programs": [
+  {
+   "institute": "Communication University of China (CUC) – School of Animation and Digital Arts",
+   "city": "Beijing, China",
+   "course": "Master's in Animation Art",
+   "duration": "Unconfirmed",
+   "language": "Unconfirmed (CUC graduate programmes are taught in English or Chinese; no English animation Master's is listed)",
+   "tuition": "Covered by the scholarship",
+   "entry": "Chinese-taught Master's: HSK 6 with at least 180 (60+ per section) and HSKK Advanced 60+; bachelor's degree; CSC Type B route via CUC's yearly brochure (CUC had 20 recommended places for 2024).",
+   "link": "https://animation.cuc.edu.cn/_upload/tpl/02/53/595/template595/introduction.html",
+   "note": "One of four Master's programmes at the school (Digital Media Art, Animation Art, Design, Art and Science). CUC lists Animation and Digital Media Art among its popular programmes for international students.",
+   "photo_file": "Communication university of china.jpg"
+  },
+  {
+   "institute": "Communication University of China (CUC) – School of Animation and Digital Arts",
+   "city": "Beijing, China",
+   "course": "Master's in Digital Media Art",
+   "duration": "Unconfirmed",
+   "language": "Unconfirmed (likely Chinese-taught)",
+   "tuition": "Covered by the scholarship",
+   "entry": "Chinese-taught Master's: HSK 6 with at least 180 (60+ per section) and HSKK Advanced 60+; bachelor's degree; CSC Type B route via CUC's yearly brochure (CUC had 20 recommended places for 2024).",
+   "link": "https://animation.cuc.edu.cn/_upload/tpl/02/53/595/template595/introduction.html",
+   "note": "Digital media side of the same school; partners include Sheridan College (Canada) and Gobelins (France).",
+   "photo_file": "Communication university of china.jpg"
+  },
+  {
+   "institute": "Communication University of China (CUC)",
+   "city": "Beijing, China",
+   "course": "Master's Program in New Media: Creativity and Technology (MA in New Media)",
+   "duration": "2 school years",
+   "language": "English",
+   "tuition": "Covered by the scholarship",
+   "entry": "Bachelor's degree; IELTS 6.5, TOEFL iBT 85 or TOEIC 750 (or an English-medium degree certificate).",
+   "link": "https://en.cuc.edu.cn/2157/list.htm",
+   "note": "The closest English-taught option: new media technology plus communication, not an animation degree.",
+   "photo_file": "Communication university of china.jpg"
+  }
+ ],
+ "fit": "Suits animators willing to study in Chinese or take a related English-taught degree. CSC pays tuition, housing, insurance and a stipend with no percentage cut-off, but animation Master's are Chinese-taught and need HSK 6 at 180+. The realistic English route is CUC's New Media MA with animation in the portfolio.",
+ "sources": [
+  {
+   "label": "CUC – School of Animation and Digital Arts",
+   "url": "https://animation.cuc.edu.cn/_upload/tpl/02/53/595/template595/introduction.html"
+  },
+  {
+   "label": "CUC – International admissions Q&A (2026)",
+   "url": "https://icuc.cuc.edu.cn/2026/0204/c7289a266930/page.htm"
+  },
+  {
+   "label": "CUC – CGS Type B application information 2024 (PDF)",
+   "url": "https://icuc.cuc.edu.cn/_upload/article/files/71/72/c8f576da45dd831ceb4c8cef7eca/4892c4a4-5eda-455f-9c94-72a0837de57d.pdf"
+  },
+  {
+   "label": "CUC – Master's programmes taught in English",
+   "url": "https://en.cuc.edu.cn/2157/list.htm"
+  }
+ ],
+ "unconfirmed": [
+  "Teaching language and duration of CUC's Animation Art and Digital Media Art Master's",
+  "Whether CUC's CSC Type B places include the animation Master's",
+  "Whether Beijing Film Academy's Animation School hosts CSC scholars (only third-party sites say so)",
+  "Jilin Animation Institute: no CSC hosting found"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "charpak",
+ "card_line": "€860 a month for a French animation Master's; public schools may waive the higher non-EU fees.",
+ "programs": [
+  {
+   "institute": "GOBELINS Paris",
+   "city": "Paris",
+   "course": "Master of Arts in Character Animation and Animated Filmmaking",
+   "duration": "2 years",
+   "language": "English (some French courses and talks)",
+   "tuition": "€15,000 per year non-EU (as listed for the 2024-26 intake)",
+   "entry": "Bachelor's in animation or animated filmmaking and/or 3 years' professional experience; demo reel, motivation video and English interview; no age limit",
+   "link": "https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking",
+   "note": "World-famous for character animation, but Charpak does not pay its tuition.",
+   "photo_file": null
+  },
+  {
+   "institute": "EnsAD, École nationale supérieure des Arts Décoratifs (PSL)",
+   "city": "Paris",
+   "course": "Cinéma d'animation sector, entry into 2nd cycle (M1, 4th year)",
+   "duration": "Unconfirmed",
+   "language": "French (B2 TCF/DELF required)",
+   "tuition": "Unconfirmed (public school; €56 application fee for 2026)",
+   "entry": "180 ECTS for M1 entry, proven artistic background, research project outline, motivation letter in French, interview; 2026 registration was 17 March to 30 April",
+   "link": "https://www.ensad.fr/sites/default/files/2025-12/Commission-entree-en-cours-cursus-session-2026.pdf",
+   "note": "Public national school; strong auteur animation, but needs French B2.",
+   "photo_file": "École nationale supérieure des arts décoratifs, Paris 26 January 2013.jpg"
+  },
+  {
+   "institute": "Université Paris 8 Vincennes-Saint-Denis",
+   "city": "Saint-Denis (Paris)",
+   "course": "Master Création numérique, parcours Arts et Technologies de l'Image Virtuelle (ATI)",
+   "duration": "Unconfirmed",
+   "language": "Unconfirmed (materials in French)",
+   "tuition": "Unconfirmed",
+   "entry": "Unconfirmed",
+   "link": "https://www.univ-paris8.fr/IMG/pdf/fiche_comp_m_cre_ation_nume_rique_ati_2024.pdf",
+   "note": "Public university course in 3D for animation and real-time, VFX and game creation; a close fit for 3D artists who code.",
+   "photo_file": "Bâtiment D, Université Paris 8 Vincennes-Saint-Denis 2024.jpg"
+  }
+ ],
+ "fit": "Suits animators up to age 30, since Charpak sets no minimum percentage. It pays living costs, not tuition, so public options like EnsAD or Paris 8 cost far less than Gobelins, though both public routes need solid French. Gobelins wants an animation degree or three years' professional work.",
+ "sources": [
+  {
+   "label": "Campus France India: Charpak Master Scholarship",
+   "url": "https://inde.campusfrance.org/node/88"
+  },
+  {
+   "label": "Gobelins MA Character Animation FAQ",
+   "url": "https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking"
+  },
+  {
+   "label": "EnsAD 2026 mid-course entry commission",
+   "url": "https://www.ensad.fr/sites/default/files/2025-12/Commission-entree-en-cours-cursus-session-2026.pdf"
+  },
+  {
+   "label": "Paris 8 Master Création numérique ATI skills sheet",
+   "url": "https://www.univ-paris8.fr/IMG/pdf/fiche_comp_m_cre_ation_nume_rique_ati_2024.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Gobelins current-intake fee (page lists the 2024-26 intake)",
+  "Whether Campus France treats the Gobelins MA (school diploma) as an eligible Master's",
+  "EnsAD annual tuition and length of the 2nd cycle",
+  "Paris 8 ATI duration, language, fees and entry rules (official site could not be read)",
+  "Whether these schools waive differentiated fees for Charpak holders"
+ ]
+}

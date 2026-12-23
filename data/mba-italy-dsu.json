@@ -1,0 +1,62 @@
+{
+ "id": "italy-dsu",
+ "card_line": "Regional DSU grants can fund English business Master's at Bologna, Padova or Turin; income-based.",
+ "programs": [
+  {
+   "institute": "University of Bologna",
+   "city": "Bologna",
+   "course": "Second Cycle Degree in International Management",
+   "duration": "2 years (120 ECTS)",
+   "language": "English",
+   "tuition": "Based on ISEE; low-ISEE first-years may be fully exempt",
+   "entry": "Degree corresponding to an Italian economics/business class (committee check); English B2; at least 60/100 on CV review and 60/100 at interview (120/200 overall); GMAT optional (up to 8 points)",
+   "link": "https://corsi.unibo.it/2cycle/InternationalManagement/how-to-enrol",
+   "note": "70 places, 30 reserved for non-EU applicants abroad; €50 selection fee.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Padua",
+   "city": "Padua",
+   "course": "MSc Entrepreneurship and Innovation",
+   "duration": "2 years (120 ECTS)",
+   "language": "English",
+   "tuition": "€2,950 per year (+ €208 deposit)",
+   "entry": "3-year bachelor's in economics, management or business administration (or coursework in management, economics, maths/statistics); English B2; GMAT/GRE encouraged",
+   "link": "https://apply.unipd.it/courses/course/17-entrepreneurship-and-innovation",
+   "note": "Lists Business Administration as an eligible bachelor's, so a bachelor's fits.",
+   "photo_file": "Palazzo Bo (Padua).jpg"
+  },
+  {
+   "institute": "University of Turin",
+   "city": "Turin",
+   "course": "Business Administration (Master's)",
+   "duration": "2 years (120 ECTS)",
+   "language": "English",
+   "tuition": "Unconfirmed (page lists €156-€2,800 by income plus other contributions)",
+   "entry": "3-year bachelor's with a suitable background; English B2 (e.g. IELTS 6.5, TOEFL iBT 87); GMAT not required",
+   "link": "https://apply.unito.it/en_GB/courses/course/366-business-administration",
+   "note": "2026-27 specific requirements were not yet published on the page.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits business graduates from modest-income families: the DSU grant is means-tested with no entry percentage, and these degrees accept a business bachelor's. The hard part is the foreign income paperwork and earning the required credits in year one.",
+ "sources": [
+  {
+   "label": "Bologna International Management: enrolment",
+   "url": "https://corsi.unibo.it/2cycle/InternationalManagement/how-to-enrol"
+  },
+  {
+   "label": "Padua Entrepreneurship and Innovation",
+   "url": "https://apply.unipd.it/courses/course/17-entrepreneurship-and-innovation"
+  },
+  {
+   "label": "Turin Business Administration",
+   "url": "https://apply.unito.it/en_GB/courses/course/366-business-administration"
+  }
+ ],
+ "unconfirmed": [
+  "Turin tuition (page figures conflict)",
+  "2027/28 application windows for non-EU applicants at all three",
+  "Which regional DSU body and income limits apply in Emilia-Romagna and Veneto (only Lombardy, Lazio and Piedmont figures stored)"
+ ]
+}

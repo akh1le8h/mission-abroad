@@ -1,0 +1,104 @@
+{
+ "id": "gen-oyw",
+ "name": "One Young World Summit scholarships",
+ "country": "Japan (2027 summit)",
+ "region_label": "East Asia",
+ "kind": "Travel grant",
+ "card_line": "Scholarships to the 2027 youth summit in Tokyo: pass, hotel, meals and often flights. Ages 18-35.",
+ "level": "4-day summit",
+ "funding": "Mostly funded",
+ "funding_note": "Most scholarships cover the summit pass, shared hotel, meals and travel; some decide travel case by case, and visa fees are on you.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Summit",
+   "detail": "Full delegate access"
+  },
+  {
+   "item": "Stay",
+   "detail": "Shared hotel and meals for the summit"
+  },
+  {
+   "item": "Travel",
+   "detail": "Covered by most scholarships; some decide case by case"
+  },
+  {
+   "item": "Visa",
+   "detail": "Not covered (scholar pays)"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Not required"
+  },
+  {
+   "item": "Experience",
+   "detail": "Varies by scholarship"
+  },
+  {
+   "item": "Language",
+   "detail": "Not stated"
+  },
+  {
+   "item": "Age",
+   "detail": "18 to 35 (Leading Scholarship 2026)"
+  },
+  {
+   "item": "Other",
+   "detail": "Each scholarship has its own country list and theme"
+  }
+ ],
+ "academic_min": "None",
+ "above_70": false,
+ "cycle": {
+  "intake": "Tokyo, 28 Sep-1 Oct 2027",
+  "opens": "Scholarships open through the year",
+  "deadline": "Varies (e.g. one 2027 challenge closes 24 Feb 2027)",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Browse current scholarships on the One Young World site",
+  "Check each one's country and theme rules",
+  "Apply to several; you can win only one"
+ ],
+ "programs": [
+  {
+   "institute": "One Young World",
+   "city": "Tokyo",
+   "course": "One Young World Summit 2027",
+   "duration": "28 Sep-1 Oct 2027",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Scholarship selection",
+   "link": "https://www.oneyoungworld.com/scholarships",
+   "note": "Tokyo International Forum",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits young creators or founders with a social-impact angle who want a funded trip and a global network. It lasts a few days, not a move abroad.",
+ "sources": [
+  {
+   "label": "One Young World: scholarships",
+   "url": "https://www.oneyoungworld.com/scholarships"
+  },
+  {
+   "label": "One Young World: Leading Scholarship 2026",
+   "url": "https://oneyoungworld.com/scholarship/leading-scholarship-2026"
+  },
+  {
+   "label": "One Young World: future summits",
+   "url": "https://oneyoungworld.com/future-summits"
+  }
+ ],
+ "unconfirmed": [
+  "Which 2027 scholarships are open to Indian applicants",
+  "Age range for 2027 scholarships"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": null,
+  "rolling": true
+ }
+}

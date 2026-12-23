@@ -1,0 +1,155 @@
+{
+ "id": "mba-new-daad-epos",
+ "name": "DAAD EPOS Scholarships (Development-Related Postgraduate Courses)",
+ "country": "Germany",
+ "region_label": "Germany",
+ "card_line": "DAAD pays €934 a month plus travel and insurance for development-focused business Master's in Germany.",
+ "level": "Master's (12-42 months depending on course)",
+ "funding": "Fully funded",
+ "funding_note": "DAAD pays a monthly stipend, insurance, travel and rent subsidy. It does not pay tuition, but the listed courses at public universities charge none (Bochum: about €380 semester contribution only).",
+ "stipend": "€934 per month (graduates)",
+ "covers": [
+  {
+   "item": "Monthly stipend",
+   "detail": "€934 per month for graduates"
+  },
+  {
+   "item": "Insurance",
+   "detail": "Contributions to health, accident and personal liability insurance"
+  },
+  {
+   "item": "Travel",
+   "detail": "Travel allowance unless another source covers it"
+  },
+  {
+   "item": "Rent",
+   "detail": "Monthly rent subsidy"
+  },
+  {
+   "item": "Family",
+   "detail": "Monthly allowance for accompanying family members"
+  },
+  {
+   "item": "Tuition",
+   "detail": "Not paid by DAAD; Bochum Development Management charges no tuition"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Bachelor's (usually four years) with results in the upper third of the class; no percentage given. Leipzig SEPT asks Indian 3-year bachelor's holders for first division (60%+)."
+  },
+  {
+   "item": "Work experience",
+   "detail": "At least two years of relevant work after the bachelor's, counted to the application date, with employment certificates (mandatory per DAAD India)."
+  },
+  {
+   "item": "Language",
+   "detail": "Set per course: SEPT asks TOEFL iBT 78 or IELTS 6.0; Bochum asks C1 (IELTS 6)."
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit; latest degree should be no more than six years old."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required."
+  }
+ ],
+ "academic_min": "Upper third of class (no % stated); SEPT: 60% for Indian 3-year degrees",
+ "above_70": null,
+ "cycle": {
+  "intake": "October 2028",
+  "opens": "1 August 2027 (SEPT DAAD round)",
+  "deadline": "15 October 2027 (SEPT); 30 September 2027 (Bochum, 2028-30 intake)",
+  "status": "Opens soon"
+ },
+ "how_to_apply": [
+  "Pick an EPOS course in the economics or development-management group and check its own rules.",
+  "Collect proof of two years' relevant work after your bachelor's.",
+  "Apply directly to the university (not DAAD) by the course's DAAD-scholarship deadline, ticking the EPOS scholarship option.",
+  "Shortlisted applicants are interviewed; most selections finish by March."
+ ],
+ "programs": [
+  {
+   "institute": "Leipzig University",
+   "city": "Leipzig",
+   "course": "MBA Small Enterprise Promotion and Training (SEPT)",
+   "duration": "22 months",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "180+ ECTS bachelor's; Indian 3-year degree with first division (60%+) or GPA 3.0; 2 years' experience in SME promotion and training; TOEFL iBT 78 or IELTS 6.0",
+   "link": "https://www.sept.uni-leipzig.de/mba/application-procedure/",
+   "note": "DAAD applications 1 Aug – 15 Oct for the next October start.",
+   "photo_file": "Universität Leipzig - Neues Augusteum (Juli 2012) 02.JPG"
+  },
+  {
+   "institute": "Ruhr University Bochum (Institute for Development Research and Development Policy)",
+   "city": "Bochum",
+   "course": "MA Development Management",
+   "duration": "18 months (3 semesters)",
+   "language": "English",
+   "tuition": "No tuition; about €380 semester contribution",
+   "entry": "Above-average (upper second) BA in social science, economics, law or related; practical experience managing development projects; English C1 (IELTS 6)",
+   "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3848",
+   "note": "Intake every two years; next is 2028, EPOS deadline 30 Sep 2027.",
+   "photo_file": "BochumRuhrUniversität2018-07-20-15-04-47.jpg"
+  },
+  {
+   "institute": "University of Göttingen",
+   "city": "Göttingen",
+   "course": "MSc Development Economics",
+   "duration": "24 months",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "Unconfirmed",
+   "link": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/deadlines_2027_28.pdf",
+   "note": "Listed by DAAD under Economic Sciences; deadline on the course website.",
+   "photo_file": "Goe Aula pano.jpg"
+  }
+ ],
+ "fit": "Suits graduates with two years of relevant, documented work in areas like small-business support or development; SEPT asks for 60%. It is fully funded and open to Indians, but freelance gigs may not prove the experience rule.",
+ "sources": [
+  {
+   "label": "DAAD scholarship database: EPOS",
+   "url": "https://www.daad.de/go/en/stipa50076777"
+  },
+  {
+   "label": "DAAD EPOS FAQ",
+   "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/epos_faq_en.pdf"
+  },
+  {
+   "label": "DAAD EPOS deadlines 2027/28",
+   "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/deadlines_2027_28.pdf"
+  },
+  {
+   "label": "DAAD India scholarships list",
+   "url": "https://www.daad.in/en/study-research-in-germany/studying-in-germany/daad-scholarships/"
+  },
+  {
+   "label": "Leipzig SEPT application procedure",
+   "url": "https://www.sept.uni-leipzig.de/mba/application-procedure/"
+  },
+  {
+   "label": "Bochum MA Development Management (DAAD listing)",
+   "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3848"
+  }
+ ],
+ "unconfirmed": [
+  "SEPT tuition and whether EPOS covers it",
+  "Göttingen entry rules",
+  "Whether freelance work counts as relevant experience",
+  "Whether a 3-year a distance-learning university bachelor's is accepted where DAAD prefers 4 years"
+ ],
+ "plan": {
+  "start": "Oct",
+  "open": [
+   "Aug",
+   -1
+  ],
+  "close": [
+   "Oct",
+   -1
+  ]
+ }
+}

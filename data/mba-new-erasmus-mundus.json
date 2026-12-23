@@ -1,0 +1,139 @@
+{
+ "id": "mba-new-erasmus-mundus",
+ "name": "Erasmus Mundus Joint Master's (business and economics)",
+ "country": "Multiple European countries",
+ "region_label": "Europe",
+ "card_line": "EU-funded joint Master's across 2-3 countries: €1,400 a month plus fees for business and economics.",
+ "level": "Joint Master's (18-24 months)",
+ "funding": "Fully funded",
+ "funding_note": "EU scholarships go to the top-ranked applicants and cover participation (tuition) costs and contribute to travel, visa and living costs. GLOBAL COOP and EMMIE both state €1,400 per month.",
+ "stipend": "€1,400 per month (GLOBAL COOP, EMMIE)",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Participation costs covered (EMMIE waives its €13,500 fee; GLOBAL COOP covers fees and insurance)"
+  },
+  {
+   "item": "Monthly allowance",
+   "detail": "€1,400 per month for the whole programme (GLOBAL COOP, EMMIE)"
+  },
+  {
+   "item": "Travel and visa",
+   "detail": "EU scholarships contribute to travel, visa and installation; amounts set per programme"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Set per programme: GLOBAL COOP asks GPA at least 70% of the scale; GLOCAL a strict 2:1; EMMIE no stated grade."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required by these three."
+  },
+  {
+   "item": "Language",
+   "detail": "GLOBAL COOP: C1, IELTS 7.0 or TOEFL iBT 95. GLOCAL: IELTS 6.5 (6.0 each). EMMIE: B2."
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit stated."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required."
+  }
+ ],
+ "academic_min": "Varies: GLOBAL COOP 70% of scale; GLOCAL 2:1; EMMIE none stated",
+ "above_70": false,
+ "cycle": {
+  "intake": "September 2027 (next: 2028)",
+  "opens": "October 2026",
+  "deadline": "27 January 2027, 13:00 Paris (GLOBAL COOP); others per programme",
+  "status": "Open now"
+ },
+ "how_to_apply": [
+  "Pick a joint Master's from the EU catalogue and check its degree, credit and grade rules.",
+  "Apply directly to that consortium, ticking the scholarship option; most deadlines fall October-January.",
+  "Upload every document at submission: scholarship ranking uses only the first application.",
+  "Shortlisted applicants are interviewed; results usually come in spring."
+ ],
+ "programs": [
+  {
+   "institute": "Université de technologie de Compiègne + consortium (Sorbonne, Siena, Unicamp and others)",
+   "city": "Compiègne / Paris / Siena and partners",
+   "course": "GLOBAL COOP: Economic Policies for New Global Cooperation and Alliances",
+   "duration": "2 years (4 semesters)",
+   "language": "English",
+   "tuition": "Covered for scholars",
+   "entry": "180 ECTS bachelor's in economics, or 24 ECTS economics + 6 ECTS statistics/econometrics; GPA at least 70% of the scale; English C1 / IELTS 7.0",
+   "link": "https://www.global-coop.eu/admission-and-scholarships/admission/",
+   "note": "Deadline 27 Jan 2027; Hindi counts as a plus; at most 10% of scholars per nationality.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Glasgow + consortium (Göttingen, Barcelona, Uppsala, Rotterdam, Los Andes, Kyoto)",
+   "city": "Glasgow and partner cities",
+   "course": "GLOCAL: Global Markets, Local Creativities",
+   "duration": "24 months",
+   "language": "English",
+   "tuition": "£21,010 per year for non-programme countries (covered for scholars)",
+   "entry": "Strict 2:1 or equivalent in a listed subject (Business, International Business, Economics and others); IELTS 6.5 (6.0 each); Göttingen tracks need 60 ECTS in business/economics",
+   "link": "https://www.gla.ac.uk/postgraduate/taught/globalmarketslocalcreativities/",
+   "note": "Business, economic history and creative economies; apply to one track only.",
+   "photo_file": "University of Glasgow Gilbert Scott Building - Feb 2008.jpg"
+  },
+  {
+   "institute": "HEC Liège + ZSEM Zagreb + ISM Vilnius",
+   "city": "Zagreb, Vilnius, Liège",
+   "course": "EMMIE: Erasmus Mundus Master in Impact Entrepreneurship",
+   "duration": "18 months (90 ECTS)",
+   "language": "English (B2 required)",
+   "tuition": "€13,500 (waived for scholars)",
+   "entry": "Undergraduate degree of 240 ECTS; any background",
+   "link": "https://www.emmie.uliege.be/upload/docs/application/pdf/2026-03/brochure_site.pdf",
+   "note": "A 3-year bachelor's is 180 ECTS, so check eligibility first.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits strong graduates who want a fully funded Master's with no work experience needed. GLOBAL COOP asks 70% of the scale and economics credits, GLOCAL a strict 2:1, and EMMIE a four-year degree. Competition is global, so strong essays matter.",
+ "sources": [
+  {
+   "label": "EU: Erasmus Mundus Joint Masters for students",
+   "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+  },
+  {
+   "label": "GLOBAL COOP admission",
+   "url": "https://www.global-coop.eu/admission-and-scholarships/admission/"
+  },
+  {
+   "label": "GLOBAL COOP scholarships",
+   "url": "https://www.global-coop.eu/admission-and-scholarships/scholarships/"
+  },
+  {
+   "label": "Glasgow GLOCAL",
+   "url": "https://www.gla.ac.uk/postgraduate/taught/globalmarketslocalcreativities/"
+  },
+  {
+   "label": "EMMIE brochure",
+   "url": "https://www.emmie.uliege.be/upload/docs/application/pdf/2026-03/brochure_site.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "GLOCAL and EMMIE 2027 deadlines and stipend for GLOCAL",
+  "Whether EMMIE accepts a 180-ECTS (3-year) bachelor's",
+  "Travel and installation amounts",
+  "Whether these programmes run a 2028 intake"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": [
+   "Oct",
+   -1
+  ],
+  "close": [
+   "Jan",
+   0
+  ]
+ }
+}

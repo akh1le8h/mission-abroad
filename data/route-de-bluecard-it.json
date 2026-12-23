@@ -1,0 +1,99 @@
+{
+ "id": "route-de-bluecard-it",
+ "tracks": [
+  "games"
+ ],
+ "name": "Germany EU Blue Card for IT specialists (no degree)",
+ "country": "Germany",
+ "region_label": "Europe",
+ "kind": "Job + visa",
+ "card_line": "Three years of IT work in the last seven replaces the degree; salary at least €45,934.20 a year (2026).",
+ "level": "Full-time job",
+ "funding": "Paid",
+ "funding_note": "Employer pays salary; some studios add relocation and permit help.",
+ "stipend": "At least €45,934.20 gross/year (2026)",
+ "covers": [
+  {
+   "item": "Salary",
+   "detail": "At least €45,934.20 a year"
+  },
+  {
+   "item": "Relocation",
+   "detail": "Depends on the studio (InnoGames lists work permit help and German lessons)"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Not needed for IT specialists"
+  },
+  {
+   "item": "Experience",
+   "detail": "At least 3 years in IT within the last 7, at a level comparable to a degree"
+  },
+  {
+   "item": "Language",
+   "detail": "Not stated on the page"
+  },
+  {
+   "item": "Age",
+   "detail": "None stated"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Studios hire on portfolio; the experience must be provable"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "Year-round",
+  "opens": "Year-round",
+  "deadline": "None (apply to jobs)",
+  "status": "Year-round"
+ },
+ "how_to_apply": [
+  "Build 3 years of provable IT/game programming work (contracts, payslips, references)",
+  "Get a concrete job offer of at least 6 months paying €45,934.20+",
+  "Apply for the Blue Card visa at the German mission"
+ ],
+ "programs": [
+  {
+   "institute": "InnoGames",
+   "city": "Hamburg",
+   "course": "Game dev roles",
+   "duration": "Permanent",
+   "language": "English",
+   "tuition": "Paid job",
+   "entry": "Portfolio",
+   "link": "https://www.innogames.com/career/",
+   "note": "Relocation support includes the work permit and registration; German lessons for 12 months",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits programmers without a degree who have three years of real work, which counts instead. Freelance work and published games may count if documented. Artists and animators aren't covered by this IT rule.",
+ "sources": [
+  {
+   "label": "Make it in Germany: IT professionals",
+   "url": "https://www.make-it-in-germany.com/en/visa-residence/types/it-professionals"
+  },
+  {
+   "label": "Make it in Germany: EU Blue Card",
+   "url": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card"
+  },
+  {
+   "label": "InnoGames careers",
+   "url": "https://www.innogames.com/career/"
+  }
+ ],
+ "unconfirmed": [
+  "Whether self-published game/app work counts as IT experience",
+  "Language requirement"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": null,
+  "rolling": true
+ }
+}

@@ -1,8 +1,16 @@
 (function () {
   "use strict";
 
-  const DATA = window.SCHOLARSHIPS || [];
-  const byId = Object.fromEntries(DATA.map((s) => [s.id, s]));
+  const TRACKS = window.TRACKS || [];
+  let TR = TRACKS[0] || { id: "", title: "", groups: [], masters: [] };
+  let DATA = [];
+  let byId = {};
+  const useTrack = (t) => {
+    TR = t;
+    DATA = t.groups.flatMap((g) => g.items);
+    byId = Object.fromEntries(DATA.map((s) => [s.id, s]));
+  };
+  const tkey = (s) => TR.id + ":" + s.id;
   const app = document.getElementById("app");
   const CHECKED = "23 Dec 2026";
   const TRACK_KEY = "sch-track-v1";
@@ -57,7 +65,7 @@
     const ex = (iso) => iso ? { date: parseIso(iso), label: fmtDate(iso), exact: true, iso } : null;
     const open = k && k[0] ? ex(k[0]) : mk(p.open, "start");
     const close = k && k[1] ? ex(k[1]) : mk(p.close, "end");
-    return { open, close, start: `${p.start || ""} ${Y}`, rule: fill(p.rule, Y), flag: p.flag || "" };
+    return { open, close, start: p.start ? `${p.start} ${Y}` : "Any time", rule: fill(p.rule, Y), flag: p.flag || "" };
   }
 
   const statusOf = (s) => {
@@ -84,7 +92,7 @@
       <img src="${safeUrl(ph.src)}" alt="${esc(p.institute)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()">
       ${cls === "cover" ? "" : `<a class="credit" href="${safeUrl(ph.page)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>`}</figure>`;
   };
-  const fundCls = (f) => (/fully/i.test(f) ? "full" : /mostly/i.test(f) ? "mostly" : "partly");
+  const fundCls = (f) => (/fully|paid/i.test(f) ? "full" : /mostly/i.test(f) ? "mostly" : "partly");
 
   const pctFlag = (s) =>
     s.above_70 === null ? '<span class="pill flag">% unclear</span>' : s.above_70 ? '<span class="pill flag">Above 70%</span>' : "";
@@ -115,14 +123,14 @@
   const FILTERS = [
     ["all", "All", () => true],
     ["open", "Open now", (s) => statusOf(s).cls === "open"],
-    ["full", "Fully funded", (s) => /fully/i.test(s.funding)],
+    ["full", "Fully funded", (s) => /fully|paid/i.test(s.funding)],
   ];
 
   function card(s, i) {
     const st = statusOf(s);
-    const t = track[s.id];
+    const t = track[tkey(s)];
     const tLabel = t ? (TRACK.find((x) => x[0] === t) || [])[1] : "";
-    return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(s.id)}" style="animation-delay:${i * 70}ms">
+    return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}" style="animation-delay:${i * 70}ms">
       ${photo(s, firstPhoto(s), "cover")}
       ${strip(s)}
       <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
@@ -138,48 +146,46 @@
   }
 
   function renderHome() {
-    document.title = "Game Design Scholarships";
+    document.title = TR.title + " · To Go Abroad";
     const pass = (FILTERS.find((f) => f[0] === filter) || FILTERS[0])[2];
     const now = today();
     const closeOf = (s) => { const c = windowFor(s, year).close; return c ? c.date : new Date(9e15); };
     const upcoming = DATA.filter((s) => { const c = windowFor(s, year).close; return c && c.date >= now; })
       .sort((a, b) => closeOf(a) - closeOf(b)).slice(0, 8);
     const order = (a, b) => (statusOf(a).rank === 4) - (statusOf(b).rank === 4) || closeOf(a) - closeOf(b);
-    const picks = DATA.filter((s) => s.group === "pick" && pass(s)).sort(order);
-    const extras = DATA.filter((s) => s.group === "extra" && pass(s)).sort(order);
-    const exp = DATA.filter((s) => s.group === "exp" && pass(s)).sort(order);
-    const masters = window.MASTERS_BY_EXPERIENCE || [];
+    const masters = TR.masters || [];
     let n = 0;
     const grid = (list) => list.length ? `<div class="grid">${list.map((s) => card(s, n++)).join("")}</div>` : `<p class="empty">—</p>`;
 
     app.innerHTML = `<div class="wrap">
       <section class="hero">
-        <div class="hero-top"><h1>Game design,<br>abroad, funded.</h1>${yearPicker()}</div>
+        <a class="back" href="#/">${icon.back}Tracks</a>
+        <div class="hero-top"><h1>${esc(TR.title)}</h1>${yearPicker()}</div>
         <dl class="stats">
-          <div><dt>Scholarships</dt><dd>${DATA.length}</dd></div>
-          <div><dt>Fully funded</dt><dd>${DATA.filter((s) => /fully/i.test(s.funding)).length}</dd></div>
+          <div><dt>Options</dt><dd>${DATA.length}</dd></div>
+          <div><dt>Fully funded</dt><dd>${DATA.filter((s) => /fully|paid/i.test(s.funding)).length}</dd></div>
           <div><dt>Open now</dt><dd>${DATA.filter((s) => statusOf(s).cls === "open").length}</dd></div>
-          <div><dt>Programs</dt><dd>${DATA.reduce((n, s) => n + (s.programs || []).length, 0)}</dd></div>
+          <div><dt>${TR.id === "general" ? "Routes" : "Programs"}</dt><dd>${TR.id === "general" ? TR.groups.length : DATA.reduce((n, s) => n + (s.programs || []).length, 0)}</dd></div>
         </dl>
       </section>
       ${upcoming.length ? `<div class="deadlines">${upcoming.map((s) => {
         const c = windowFor(s, year).close;
         if (c.exact) {
           const l = daysLeft(c.iso);
-          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(s.id)}">${strip(s)}<div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
+          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}">${strip(s)}<div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
         }
-        return `<a class="dl approx-tile" href="#/${esc(s.id)}">${strip(s)}<div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
+        return `<a class="dl approx-tile" href="#/${esc(TR.id)}/${esc(s.id)}">${strip(s)}<div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
       }).join("")}</div>` : ""}
       <div class="filters" role="group" aria-label="Filter">${FILTERS.map(([k, label, fn]) =>
         `<button class="chip" data-f="${k}" aria-pressed="${filter === k}">${label}<span class="n">${DATA.filter(fn).length}</span></button>`).join("")}</div>
-      <section class="group"><h2>Focused <span class="n">${picks.length}</span></h2>${grid(picks)}</section>
-      <section class="group"><h2>Experience &amp; training <span class="n">${exp.length}</span></h2>${grid(exp)}
-        ${masters.length ? `<div class="mx"><h3>Master's on experience, no bachelor's</h3>${masters.map((m) => {
+      ${TR.groups.map((g) => {
+        const list = g.items.filter(pass).sort(order);
+        const mx = g.title === "Experience & training" && masters.length ? `<div class="mx"><h3>Master's on experience, no bachelor's</h3>${masters.map((m) => {
           const u = safeUrl(m.link);
           return `<div class="mx-row"><div class="mx-name">${u ? `<a href="${u}" target="_blank" rel="noopener noreferrer">${esc(m.course)}</a>` : esc(m.course)}<span>${esc(m.institute)}</span></div><p>${val(m.rule)}</p><p class="mx-fund">${val(m.funding_without_degree)}</p></div>`;
-        }).join("")}</div>` : ""}
-      </section>
-      <section class="group"><h2>Also worth a look <span class="n">${extras.length}</span></h2>${grid(extras)}</section>
+        }).join("")}</div>` : "";
+        return `<section class="group"><h2>${esc(g.title)} <span class="n">${list.length}</span></h2>${grid(list)}${mx}</section>`;
+      }).join("")}
       <footer class="foot">Checked ${CHECKED} · ${esc(window.RATES_NOTE || "")}</footer>
     </div>`;
 
@@ -226,15 +232,15 @@
   let CURRENT = null;
   function renderDetail(s) {
     CURRENT = s;
-    document.title = s.short + " · Game Design Scholarships";
+    document.title = s.short + " · " + TR.title + " · To Go Abroad";
     const st = statusOf(s);
     const w = windowFor(s, year);
     const left = w.close && w.close.exact ? daysLeft(w.close.iso) : null;
     const c = s.cycle || {};
-    const t = track[s.id] || "";
+    const t = track[tkey(s)] || "";
 
     app.innerHTML = `<div class="wrap">
-      <div class="d-top"><a class="back" href="#/">${icon.back}All scholarships</a>${yearPicker()}</div>
+      <div class="d-top"><a class="back" href="#/${esc(TR.id)}">${icon.back}${esc(TR.title)}</a>${yearPicker()}</div>
       ${photo(s, firstPhoto(s), "banner")}
       <header class="d-head">
         ${strip(s)}
@@ -258,7 +264,7 @@
 
       <div class="layout">
         <div>
-          ${s.programs && s.programs.length ? `<section class="section"><h2>Programs</h2><div class="progs">${s.programs.map(prog).join("")}</div></section>` : ""}
+          ${s.programs && s.programs.length ? `<section class="section"><h2>${s.kind === "Job + visa" ? "Employers" : /Residency|Fellowship|Traineeship|Travel grant|Training|Apprenticeship/.test(s.kind || "") ? "Where" : "Programs"}</h2><div class="progs">${s.programs.map(prog).join("")}</div></section>` : ""}
           <section class="section"><h2>What it covers</h2>${s.funding_note ? `<p style="margin:0 0 14px;color:var(--ink-2)">${esc(s.funding_note)}</p>` : ""}${rows(s.covers)}</section>
           <section class="section"><h2>Eligibility</h2>${rows(s.eligibility)}</section>
           ${s.how_to_apply && s.how_to_apply.length ? `<section class="section"><h2>How to apply</h2><ol class="steps">${s.how_to_apply.map((x) => `<li><span>${val(x)}</span></li>`).join("")}</ol></section>` : ""}
@@ -287,17 +293,42 @@
     wireYears();
     app.querySelectorAll(".seg button[data-s]").forEach((b) =>
       b.addEventListener("click", () => {
-        if (b.dataset.s) track[s.id] = b.dataset.s; else delete track[s.id];
+        if (b.dataset.s) track[tkey(s)] = b.dataset.s; else delete track[tkey(s)];
         saveTrack(track);
         app.querySelectorAll(".seg button[data-s]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
       }));
   }
 
+  // ---------- track picker ----------
+  function renderPicker() {
+    document.title = "To Go Abroad";
+    app.innerHTML = `<div class="wrap">
+      <section class="hero picker-hero"><div class="hero-top"><h1>To go abroad.</h1></div><h2 class="pick-h">Select your track</h2></section>
+      <div class="tracks">${TRACKS.map((t, i) => {
+        const items = t.groups.flatMap((g) => g.items);
+        const lead = items.find((s) => (s.programs || []).some((p) => p.photo)) || items[0];
+        const p = lead && (lead.programs || []).find((x) => x.photo);
+        const full = items.filter((s) => /fully|paid/i.test(s.funding)).length;
+        return `<a class="track t-${esc(t.id)}" href="#/${esc(t.id)}" style="animation-delay:${i * 70}ms">
+          ${lead ? photo(lead, p, "cover") : ""}
+          <div class="track-body"><h3>${esc(t.title)}</h3>
+          <div class="card-tags"><span class="pill mostly">${items.length} options</span><span class="pill full">${full} fully funded</span></div></div>
+        </a>`;
+      }).join("")}</div>
+      <footer class="foot">Checked ${CHECKED} · ${esc(window.RATES_NOTE || "")}</footer>
+    </div>`;
+  }
+
   // ---------- router ----------
   function route() {
-    const id = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
-    if (id && byId[id]) renderDetail(byId[id]);
-    else renderHome();
+    const parts = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/").filter(Boolean);
+    const t = TRACKS.find((x) => x.id === parts[0]);
+    if (!t) renderPicker();
+    else {
+      if (TR !== t || !DATA.length) { useTrack(t); filter = "all"; }
+      if (parts[1] && byId[parts[1]]) renderDetail(byId[parts[1]]);
+      else renderHome();
+    }
     window.scrollTo(0, 0);
     app.focus({ preventScroll: true });
   }

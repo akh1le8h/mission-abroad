@@ -1,0 +1,86 @@
+{
+ "id": "extra-mext-stc",
+ "card_line": "Japanese year, then a 2-year animation course at a Tokyo senmon gakko; tuition waived plus monthly allowance.",
+ "programs": [
+  {
+   "institute": "Nippon Engineering College (Nihon Kogakuin)",
+   "city": "Tokyo (Kamata)",
+   "course": "Manga/Animation Department (マンガ・アニメーション科)",
+   "duration": "2 years",
+   "language": "Japanese",
+   "tuition": "Waived under MEXT",
+   "entry": "MEXT placement after the preparatory year",
+   "link": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_manga_anime_2years.pdf",
+   "note": "Animation, manga and character design work, directing theory, graduation film. MEXT assigns the college, so placement here is not guaranteed.",
+   "photo_file": "Kamata Campus of Nihon Kogakuin College and Tokyo University of Technology 2023-12-10.jpg"
+  },
+  {
+   "institute": "Japan Electronics College (日本電子専門学校)",
+   "city": "Tokyo (Shinjuku)",
+   "course": "Animation (アニメーション科)",
+   "duration": "2 years",
+   "language": "Japanese",
+   "tuition": "Waived under MEXT",
+   "entry": "MEXT placement after the preparatory year",
+   "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004679/",
+   "note": "Hand drawing plus digital animation on a pen tablet given to each student. The school's 3-year Animation Research course does not qualify; only 2-year courses do.",
+   "photo_file": null
+  },
+  {
+   "institute": "Japan Electronics College (日本電子専門学校)",
+   "city": "Tokyo (Shinjuku)",
+   "course": "CG Movie Production (CG映像制作科)",
+   "duration": "2 years",
+   "language": "Japanese",
+   "tuition": "Waived under MEXT",
+   "entry": "MEXT placement after the preparatory year",
+   "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004677/",
+   "note": "3DCG through compositing and VFX; the closest fit for 3D work",
+   "photo_file": null
+  },
+  {
+   "institute": "Tokyo Animation College (東京アニメーションカレッジ専門学校)",
+   "city": "Tokyo (Shinjuku, Takadanobaba)",
+   "course": "Animation (アニメーション学科)",
+   "duration": "2 years",
+   "language": "Japanese",
+   "tuition": "Waived under MEXT",
+   "entry": "MEXT placement after the preparatory year",
+   "link": "https://shingakunet.com/net/gakubugakka/top/SC002120/00000000000154395",
+   "note": "Year 1 in-betweening, drawing, character and background art; year 2 key animation and an original short",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits school leavers who want fully funded animation training without a degree: animation is a named MEXT subject and Grade 12 marks are what count. The trade-offs are classes in Japanese, a vocational certificate rather than a Master's, and MEXT choosing the college.",
+ "sources": [
+  {
+   "label": "MEXT 2027 Majors list – Specialized Training College (PDF)",
+   "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Majors_SpecializedTraining.pdf"
+  },
+  {
+   "label": "Embassy of Japan in India – Specialized Training College",
+   "url": "https://www.in.emb-japan.go.jp/Education/Specialised_Student.html"
+  },
+  {
+   "label": "Nippon Engineering College – Manga/Animation, 2 years (PDF)",
+   "url": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_manga_anime_2years.pdf"
+  },
+  {
+   "label": "Benesse Manabi – Japan Electronics College, Animation (2 years)",
+   "url": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004679/"
+  },
+  {
+   "label": "Benesse Manabi – Japan Electronics College, CG Movie Production (2 years)",
+   "url": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004677/"
+  },
+  {
+   "label": "Study Sapuri – Tokyo Animation College, Animation (2 years)",
+   "url": "https://shingakunet.com/net/gakubugakka/top/SC002120/00000000000154395"
+  }
+ ],
+ "unconfirmed": [
+  "Which colleges MEXT actually places animation scholars in: MEXT publishes no host list, so the four courses above are eligible-looking 2-year courses, not confirmed placements",
+  "Whether Yoyogi Animation Gakuin could host a scholar: a school directory lists it as a non-accredited school (各種学校), not a specialized training college, so it was left out",
+  "2028 cycle dates and age limit"
+ ]
+}

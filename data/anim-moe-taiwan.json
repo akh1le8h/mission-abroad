@@ -1,0 +1,72 @@
+{
+ "id": "moe-taiwan",
+ "card_line": "A monthly stipend and tuition support for animation study in Taiwan, mostly taught in Mandarin.",
+ "programs": [
+  {
+   "institute": "National Taiwan University of Arts (NTUA) – Department of Multimedia and Animation Arts",
+   "city": "Banqiao, New Taipei City, Taiwan",
+   "course": "Master's Program in Animation Arts",
+   "duration": "Unconfirmed (two-year curriculum map)",
+   "language": "Unconfirmed",
+   "tuition": "Up to NT$40,000 per semester paid by the scholarship; any excess is yours",
+   "entry": "Unconfirmed",
+   "link": "https://maa.ntua.edu.tw/en/about-us",
+   "note": "Master's class split into animation art and new media art since 2011; courses include 3D animation projects and computer animation studies; has a Maya 3D lab.",
+   "photo_file": null
+  },
+  {
+   "institute": "Taipei National University of the Arts (TNUA) – Department of Animation",
+   "city": "Taipei (Guandu), Taiwan",
+   "course": "Bachelor of Fine Arts in Animation",
+   "duration": "Unconfirmed",
+   "language": "Mostly Chinese (\"Most courses are conducted in Chinese\")",
+   "tuition": "Up to NT$40,000 per semester paid by the scholarship; any excess is yours",
+   "entry": "Chinese proficiency certificate (level not stated); portfolio of at least two works; final transcript; ~300-word Chinese self-introduction; two recommendation letters. One place for international students in the 2023 handbook.",
+   "link": "https://www.roc-taiwan.org/uploads/sites/192/2023/01/Admission-Handbook-for-International.pdf",
+   "note": "Bachelor's level only; TNUA's international handbook read lists no animation Master's for international applicants.",
+   "photo_file": "TNUA administration buildings and Arts forum 20240324.jpg"
+  },
+  {
+   "institute": "Southern Taiwan University of Science and Technology (STUST) – Dept. of Multimedia and Entertainment Science",
+   "city": "Tainan, Taiwan",
+   "course": "Master's Program in Multimedia and Entertainment Science",
+   "duration": "2 years",
+   "language": "English (fully English-taught track available)",
+   "tuition": "Up to NT$40,000 per semester paid by the scholarship; any excess is yours",
+   "entry": "Unconfirmed",
+   "link": "https://mes.stust.edu.tw/en/node/Master",
+   "note": "Closest English-taught option: game design, interactive storytelling and creative media; animation is not named in the curriculum.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits animators willing to study Mandarin first, since the strong animation departments found teach mainly in it; the English STUST degree leans to games rather than animation. The stipend is modest and housing is not covered, so it works best as a backup.",
+ "sources": [
+  {
+   "label": "NTUA – Department of Multimedia Animation Art, Master Class",
+   "url": "https://maa.ntua.edu.tw/en/about-us"
+  },
+  {
+   "label": "NTUA – Master's Program in Animation Arts curriculum map (PDF)",
+   "url": "https://aca.ntua.edu.tw/uploads/files/112%20Map_Master-animation_eng0329.pdf"
+  },
+  {
+   "label": "TNUA – Admission Handbook for International Students 2023 (PDF)",
+   "url": "https://www.roc-taiwan.org/uploads/sites/192/2023/01/Admission-Handbook-for-International.pdf"
+  },
+  {
+   "label": "STUST – Multimedia and Entertainment Science Master's",
+   "url": "https://mes.stust.edu.tw/en/node/Master"
+  },
+  {
+   "label": "Taiwan Scholarship Program",
+   "url": "https://taiwanscholarship.moe.gov.tw/web/index.aspx"
+  }
+ ],
+ "unconfirmed": [
+  "NTUA animation Master's language, duration and entry requirements",
+  "Whether TNUA's animation MFA admits international students",
+  "Exact tuition at each school versus the NT$40,000 cap",
+  "NTUA and STUST campus photos",
+  "National University of Tainan and Tainan University of Technology animation programmes not checked on official pages"
+ ]
+}

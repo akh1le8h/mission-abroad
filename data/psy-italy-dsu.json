@@ -1,0 +1,101 @@
+{
+ "id": "italy-dsu",
+ "card_line": "Need-based regional grants for English-taught psychology and cognitive science Master's in Italy.",
+ "programs": [
+  {
+   "institute": "University of Bologna (Cesena campus)",
+   "city": "Cesena, Italy",
+   "course": "Laurea Magistrale in Work, Organizational and Personnel Psychology (WOP-P)",
+   "duration": "2 years (120 credits)",
+   "language": "English; Italian B2 also required, or Italian training added to the study plan",
+   "tuition": "Unconfirmed (DSU winners usually get a fee exemption; check the university)",
+   "entry": "Psychology bachelor's (Italian L-24 equivalent) or 88 psychology ECTS with at least 6 in each of the eight psychology sectors; interview at least 18/30; no minimum degree grade. Non-EU applicants abroad: Intake 1 only (27 Mar – 30 Apr 2026 for 2026/27).",
+   "link": "https://corsi.unibo.it/2cycle/OrganizationalPsychology/how-to-enrol",
+   "note": "Bologna's national degree within the WOP-P joint programme.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Bologna",
+   "city": "Bologna, Italy",
+   "course": "Laurea Magistrale in Psychology of Wellbeing and Social Inclusivity",
+   "duration": "2 years (120 credits)",
+   "language": "English; Italian B2 also required, or Italian training in the study plan",
+   "tuition": "Unconfirmed (DSU winners usually get a fee exemption; check the university)",
+   "entry": "Psychology bachelor's (L-24 equivalent) or 88 psychology credits across the listed sectors; interview at least 21/30; no minimum degree grade; open enrolment. Non-EU applicants abroad must already have graduated for Intake 1 (20 Mar – 22 Apr 2026 for 2026/27).",
+   "link": "https://corsi.unibo.it/2cycle/PsychologyWellbeingInclusivity/how-to-enrol",
+   "note": "Social and community psychology; qualifies for the Italian psychologist profession.",
+   "photo_file": "The ceilings in Palazzo Poggi - Bologna.jpg"
+  },
+  {
+   "institute": "University of Milano-Bicocca",
+   "city": "Milan, Italy",
+   "course": "MSc Applied Experimental Psychological Sciences",
+   "duration": "2 years (120 credits)",
+   "language": "English (B2)",
+   "tuition": "Unconfirmed (DSU winners usually get a fee exemption; check the university)",
+   "entry": "88 graded ECTS in psychology sectors; no minimum grade (degree mark scored within the CV criterion). 20 places for non-EU visa applicants; 2026/27 applications 18 Feb – 31 Mar 2026.",
+   "link": "https://www.unimib.it/sites/default/files/2026-02/Call%20for%20application%20AEPS_2026_27_EN.pdf",
+   "note": "Experimental, cognitive and applied research psychology.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Pavia",
+   "city": "Pavia, Italy",
+   "course": "Psychology, Neuroscience and Human Sciences – Cognitive Psychology and Neuroscience curriculum",
+   "duration": "2 years (inferred from 120-credit degree)",
+   "language": "English (B2; certificate recommended, not mandatory)",
+   "tuition": "Unconfirmed (DSU winners usually get a fee exemption; check the university)",
+   "entry": "Foreign degrees assessed against the Italian psychology bachelor's and/or EuroPsy; no minimum grade. 70 places for non-EU applicants abroad; 2026/27 evaluation requests 23 Feb – 23 Mar 2026.",
+   "link": "https://en.unipv.it/sites/sten/files/2026-01/MSc%20Psychology%20call%202026-2027%20EN_0.pdf",
+   "note": "Pick the cognitive curriculum; the other is clinical.",
+   "photo_file": "Sede di Ingegneria Università di Pavia 2.jpg"
+  },
+  {
+   "institute": "University of Trento (CIMeC)",
+   "city": "Trento area, Italy",
+   "course": "Master's in Cognitive Science (tracks: Cognitive Neuroscience; Language modelling; Behavioural Neuroscience)",
+   "duration": "2 years",
+   "language": "English (B2)",
+   "tuition": "Up to €6,000 a year for non-EU applicants, cut to €0–€4,500 by application score; second year waived with 42+ credits",
+   "entry": "Bachelor's with background in psychology, neuroscience, linguistics, philosophy, maths or computing; no minimum grade. 35 non-EU places; 2026/27 window 17 Dec 2025 – 4 Mar 2026.",
+   "link": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-cognitive-science-26-27.pdf",
+   "note": "Trento also offers merit scholarships to non-EU applicants scoring 70/100 or more.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits psychology graduates from families within the regional income limits. None of these courses sets a minimum degree grade and all teach in English, though Bologna also asks for Italian. Most need about 88 psychology credits. The grant is renewed yearly only if enough credits are passed.",
+ "sources": [
+  {
+   "label": "Bologna – WOP-P admission notice 2026/27 (PDF)",
+   "url": "https://corsi.unibo.it/s/3424/p/en/programme-enrolment-requirements-deadlines-and-methods-3/avviso-wop-ohp_26-27_eng_def.pdf/%40%40download/file/Avviso%20WOP-OHP_26-27_ENG_DEF.pdf"
+  },
+  {
+   "label": "Bologna – Psychology of Wellbeing and Social Inclusivity call 2026/27 (PDF)",
+   "url": "https://corsi.unibo.it/s/3424/p/en/programme-enrolment-requirements-deadlines-and-methods/call-for-applications-psiweb-26-27.pdf/@@download/file/Call for applications PSIWEB 26-27.pdf"
+  },
+  {
+   "label": "Milano-Bicocca – AEPS call 2026/27 (PDF)",
+   "url": "https://www.unimib.it/sites/default/files/2026-02/Call%20for%20application%20AEPS_2026_27_EN.pdf"
+  },
+  {
+   "label": "Pavia – MSc Psychology call 2026/27 (PDF)",
+   "url": "https://en.unipv.it/sites/sten/files/2026-01/MSc%20Psychology%20call%202026-2027%20EN_0.pdf"
+  },
+  {
+   "label": "Trento – Cognitive Science admission call 2026/27 (PDF)",
+   "url": "https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-cognitive-science-26-27.pdf"
+  },
+  {
+   "label": "Padova – English-taught psychology Master's call 2026 (PDF)",
+   "url": "https://www.unipd.it/sites/unipd.it/files/2026/en-2026_Bando_LM_PsicologiaInglese.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Tuition and DSU fee exemption at each university",
+  "Which regional DSU body covers each university and its 2027/28 dates",
+  "Pavia duration (inferred) and Trento campus city",
+  "2027/28 deadlines (all dates above are for 2026/27)",
+  "Padova: Applied Child and Adolescent Psychology needs a 25/30 average in core exams and Cognitive Science for Human Centric Technologies reportedly 85% of max, so both look above 70% and are left out",
+  "Campus photos for Cesena, Milano-Bicocca and Trento"
+ ]
+}

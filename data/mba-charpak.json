@@ -1,0 +1,63 @@
+{
+ "id": "charpak",
+ "card_line": "Pays living costs for an English-taught Master's in management at public French IAE business schools.",
+ "programs": [
+  {
+   "institute": "IAE Nancy School of Management (Université de Lorraine)",
+   "city": "Nancy",
+   "course": "Master MAE – Sustainable Corporate Management",
+   "duration": "2 years (M1 + M2)",
+   "language": "English",
+   "tuition": "Year 1: €3,941 + €105 CVEC; year 2: €254 + €105 CVEC (non-EU)",
+   "entry": "Bachelor's of at least 180 ECTS; business graduates must explain how it serves their goals; no minimum grade stated",
+   "link": "https://iae-nancy.univ-lorraine.fr/fr/nos-formations/international-programs/master-mae-sustainable-corporate-management",
+   "note": "Public-university fees; Charpak holders may be exempt from the higher fee (confirm).",
+   "photo_file": null
+  },
+  {
+   "institute": "iaelyon School of Management (Université Jean Moulin Lyon 3)",
+   "city": "Lyon",
+   "course": "M.Sc. International Management – International Business Realities",
+   "duration": "2 years (or 1 year), 4 semesters",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "3-year bachelor's (180 ECTS) in a compatible field with management content; academic record, a test (Score IAE Message, TAGE MAGE or GMAT), TOEIC/TOEFL, CV, cover letter and interview",
+   "link": "https://iae.univ-lyon3.fr/m-sc-international-management-masters-degree-international-business-realities-program",
+   "note": "Fully taught in English; page is headed Application 2027-28.",
+   "photo_file": null
+  },
+  {
+   "institute": "IGR-IAE Rennes (Université de Rennes)",
+   "city": "Rennes",
+   "course": "Master in Business Administration – International Management",
+   "duration": "About 2 academic years incl. 4-6 month internship (Sep 2027 – Oct 2029)",
+   "language": "English (plus 250 h of French)",
+   "tuition": "€9,500 total (€4,750 per year) + €105 CVEC",
+   "entry": "Bachelor's degree or business-school diploma",
+   "link": "https://www.igr.univ-rennes.fr/en/formation/master-1st-year-in-business-administration-international-management/",
+   "note": "Applications 12 Oct 2026 – 31 Mar 2027 for Sept 2027; this fee is not covered by Charpak.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits business graduates up to age 30, since Charpak has no marks cut-off. It pays living costs, not tuition, so Nancy's public fees are the easiest to absorb. Lyon wants an admissions test, and Rennes costs €9,500 on top.",
+ "sources": [
+  {
+   "label": "IAE Nancy MAE Sustainable Corporate Management",
+   "url": "https://iae-nancy.univ-lorraine.fr/fr/nos-formations/international-programs/master-mae-sustainable-corporate-management"
+  },
+  {
+   "label": "iaelyon International Business Realities",
+   "url": "https://iae.univ-lyon3.fr/m-sc-international-management-masters-degree-international-business-realities-program"
+  },
+  {
+   "label": "IGR-IAE Rennes International Management",
+   "url": "https://www.igr.univ-rennes.fr/en/formation/master-1st-year-in-business-administration-international-management/"
+  }
+ ],
+ "unconfirmed": [
+  "Whether Charpak holders are exempt from the €3,941 differentiated fee at Nancy",
+  "iaelyon tuition and minimum TOEIC/TOEFL score",
+  "English test requirements at Nancy and Rennes",
+  "2028 application dates"
+ ]
+}

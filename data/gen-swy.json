@@ -1,0 +1,100 @@
+{
+ "id": "gen-swy",
+ "name": "Ship for World Youth Leaders (Japan)",
+ "country": "Japan",
+ "region_label": "East Asia",
+ "kind": "Travel grant",
+ "card_line": "Japanese government youth voyage: about a month at sea and in Japan with 12 countries. India joined in 2026.",
+ "level": "About 1-month youth exchange voyage",
+ "funding": "Fully funded",
+ "funding_note": "The Embassy of Japan in India said Japan covers expenses including air tickets and accommodation on the ship (2008 release); current terms Unconfirmed.",
+ "stipend": "None",
+ "covers": [
+  {
+   "item": "Travel",
+   "detail": "Air tickets (per Embassy release, 2008)"
+  },
+  {
+   "item": "Stay",
+   "detail": "Accommodation on the ship"
+  },
+  {
+   "item": "Programme",
+   "detail": "Seminars, cultural exchange, Japan homestay"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Not stated"
+  },
+  {
+   "item": "Experience",
+   "detail": "Not stated"
+  },
+  {
+   "item": "Language",
+   "detail": "Not stated"
+  },
+  {
+   "item": "Age",
+   "detail": "18 to 30 (SWY 2026)"
+  },
+  {
+   "item": "Other",
+   "detail": "Indian national and resident; India must be a participating country that year; 8 youth + 1 leader per country"
+  }
+ ],
+ "academic_min": "None stated",
+ "above_70": null,
+ "cycle": {
+  "intake": "Yearly, early in the year",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Check whether India is a participating country for the year (it was in 2026, not 2025)",
+  "Indian participants have been selected by the Ministry of Youth Affairs and Sports"
+ ],
+ "programs": [
+  {
+   "institute": "Cabinet Office, Government of Japan",
+   "city": "Bangkok to Tokyo (2026)",
+   "course": "Ship for World Youth Leaders",
+   "duration": "15 Feb-13 Mar 2026 (tentative)",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Age 18-30, national selection",
+   "link": "https://www8.cao.go.jp/youth/kouryu/boshu/2026/pdf/outline_swy2026.pdf",
+   "note": "India sent 1 leader + 8 youths in 2026",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits young people who want a rare free month abroad with peers from a dozen countries. Selection runs through the Indian government, and India isn't part of every year's voyage.",
+ "sources": [
+  {
+   "label": "Cabinet Office Japan: SWY 2026 outline",
+   "url": "https://www8.cao.go.jp/youth/kouryu/boshu/2026/pdf/outline_swy2026.pdf"
+  },
+  {
+   "label": "Cabinet Office Japan: SWY 2026 summary (participants per country)",
+   "url": "https://www8.cao.go.jp/youth/kouryu/data/pdf/swy_gaiyou2026.pdf"
+  },
+  {
+   "label": "Embassy of Japan in India: SWY press release (2008)",
+   "url": "https://www.in.emb-japan.go.jp/Press_Releases_Embassy/PR08-01.html"
+  }
+ ],
+ "unconfirmed": [
+  "Whether India takes part in SWY 2027",
+  "Current cost coverage",
+  "How and when the Indian ministry invites applications"
+ ],
+ "plan": {
+  "start": "Feb",
+  "open": null,
+  "close": null,
+  "rolling": false
+ }
+}

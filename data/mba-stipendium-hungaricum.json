@@ -1,0 +1,66 @@
+{
+ "id": "stipendium-hungaricum",
+ "card_line": "Funds English business Master's in Hungary, including Corvinus MSc in Management and Debrecen's IEB.",
+ "programs": [
+  {
+   "institute": "Corvinus University of Budapest",
+   "city": "Budapest",
+   "course": "MSc in Management",
+   "duration": "4 semesters (120 ECTS)",
+   "language": "English",
+   "tuition": "Unconfirmed (scholarship covers tuition)",
+   "entry": "Bachelor's recognised as equal to a Hungarian undergraduate degree; minimum credits under Hungarian law; motivation letter and two references; online SkillCert written test (language, quantitative, logical) unless exempt",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/4169",
+   "note": "No English certificate needed: English is tested in the entrance exam.",
+   "photo_file": null
+  },
+  {
+   "institute": "Corvinus University of Budapest",
+   "city": "Budapest",
+   "course": "Sustainability Management and Entrepreneurship (Master's)",
+   "duration": "2 semesters",
+   "language": "English",
+   "tuition": "Unconfirmed (scholarship covers tuition)",
+   "entry": "Bachelor's with enough ECTS credits; two references; online written test (waived for GMAT/GRE scores) and interview; English B2 checked in the exam",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/4178",
+   "note": "Shortest route: a one-year Master's.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Debrecen",
+   "city": "Debrecen",
+   "course": "MSc International Economy and Business",
+   "duration": "4 semesters (120 ECTS)",
+   "language": "English",
+   "tuition": "Unconfirmed (scholarship covers tuition)",
+   "entry": "Bachelor's in economics, business or management; motivation letter; English B2; online oral exam with a professor",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/957",
+   "note": "Requires a business-type bachelor's, which a bachelor's meets.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits business graduates: a business bachelor's meets the degree rule, entrance tests check aptitude rather than marks, and India's UGC asks for 60%. No work experience is needed. Two-year MSc options give the most time abroad, and Corvinus's one-year Master's is the quickest.",
+ "sources": [
+  {
+   "label": "SH course: Corvinus MSc in Management",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/4169"
+  },
+  {
+   "label": "SH course: Corvinus Sustainability Management and Entrepreneurship",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/4178"
+  },
+  {
+   "label": "SH course: Debrecen MSc International Economy and Business",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/957"
+  },
+  {
+   "label": "Corvinus MSc Management and Leadership (CEMS, self-funded page)",
+   "url": "https://uni-corvinus.hu/post/landing-page/msc-management-and-leadership/?lang=en"
+  }
+ ],
+ "unconfirmed": [
+  "Whether these courses are offered to Indian citizens in the 2028 call (course pages filter by citizenship)",
+  "Corvinus credit-equivalence check for an a distance-learning university bachelor's",
+  "Debrecen named only via contact email on the course page"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "gen-de-it-bluecard",
+ "name": "Germany EU Blue Card for IT specialists without a degree",
+ "country": "Germany",
+ "region_label": "Europe",
+ "kind": "Job + visa",
+ "card_line": "IT job offer + 3 years' IT experience = EU Blue Card, no degree. Salary floor €45,934 (2026).",
+ "level": "Work permit up to 4 years",
+ "funding": "Paid",
+ "funding_note": "The employer pays your salary; the job must pay at least €45,934.20 gross a year (2026).",
+ "stipend": "Salary of at least €45,934.20 gross a year (2026)",
+ "covers": [
+  {
+   "item": "Work",
+   "detail": "The IT job in your offer"
+  },
+  {
+   "item": "Stay",
+   "detail": "Contract length plus 6 months, up to 4 years; extendable"
+  },
+  {
+   "item": "Salary",
+   "detail": "At least €45,934.20 gross a year (2026 threshold)"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Not required for IT specialists"
+  },
+  {
+   "item": "Experience",
+   "detail": "At least 3 years of university-level IT work in the past 7 years"
+  },
+  {
+   "item": "Language",
+   "detail": "Not stated for this route"
+  },
+  {
+   "item": "Age",
+   "detail": "Not stated"
+  },
+  {
+   "item": "Other",
+   "detail": "A concrete IT job offer of at least 6 months"
+  }
+ ],
+ "academic_min": "None (experience replaces the degree)",
+ "above_70": false,
+ "cycle": {
+  "intake": "When hired",
+  "opens": "Year-round",
+  "deadline": "None",
+  "status": "Year-round"
+ },
+ "how_to_apply": [
+  "Build 3 years of professional IT work (developers count) with proof",
+  "Get an IT job offer in Germany paying at least the threshold",
+  "Apply for the EU Blue Card visa at the German mission"
+ ],
+ "programs": [
+  {
+   "institute": "Any German employer",
+   "city": "Germany",
+   "course": "EU Blue Card (IT specialist without degree)",
+   "duration": "Up to 4 years",
+   "language": "Set by employer",
+   "tuition": "None",
+   "entry": "IT job offer, 3 years' IT experience in last 7",
+   "link": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card",
+   "note": "Thresholds are published every year",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits working developers with three documented years of IT experience, game or app programming included, who can win a German job offer. It is one of the few skilled-work routes that swaps a degree for experience.",
+ "sources": [
+  {
+   "label": "Make it in Germany: EU Blue Card",
+   "url": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card"
+  },
+  {
+   "label": "Make it in Germany: visa options for IT professionals",
+   "url": "https://www.make-it-in-germany.com/en/visa-recognition/types/it-professionals"
+  }
+ ],
+ "unconfirmed": [
+  "2027 salary threshold",
+  "Visa fee",
+  "Whether freelance or self-employed IT work counts toward the 3 years"
+ ],
+ "plan": {
+  "start": "Flexible",
+  "open": null,
+  "close": null,
+  "rolling": true
+ }
+}

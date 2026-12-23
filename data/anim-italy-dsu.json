@@ -1,0 +1,82 @@
+{
+ "id": "italy-dsu",
+ "card_line": "Regional grants for animation courses at Italy's public art academies, taught in Italian.",
+ "programs": [
+  {
+   "institute": "Accademia di Belle Arti di Bologna (state academy)",
+   "city": "Bologna, Italy",
+   "course": "Diploma Accademico di Secondo Livello in Cinema e animazione sperimentale",
+   "duration": "2 years (biennio)",
+   "language": "Italian (B2 needed by the final year; non-EU applicants abroad sit an Italian test before the entry exam unless they hold CLIQ B2)",
+   "tuition": "Unconfirmed (DSU winners are usually exempt; check ER.GO and the Accademia)",
+   "entry": "First-level Diploma Accademico, a Laurea, or recognised foreign equivalent; original video of up to 3 minutes plus other video work; motivational interview. 25 places (2024/25). No minimum grade stated.",
+   "link": "https://valutazioni-afam.mur.gov.it/downlaod-piano-di-studi/corso/55142",
+   "note": "Experimental and auteur animation. ER.GO grants cover students of Emilia-Romagna's universities and AFAM institutions, including this Accademia.",
+   "photo_file": null
+  },
+  {
+   "institute": "Accademia di Belle Arti di Brera (state academy)",
+   "city": "Milan, Italy",
+   "course": "Diploma Accademico di Primo Livello in Nuove tecnologie dell'arte (includes Tecniche di animazione digitale)",
+   "duration": "Unconfirmed (first-level diploma, normally 3 years)",
+   "language": "Unconfirmed (Italian expected)",
+   "tuition": "Unconfirmed",
+   "entry": "Unconfirmed",
+   "link": "https://valutazioni-afam.mur.gov.it/downlaod-piano-di-studi/corso/58300",
+   "note": "Bachelor's-level digital art course with a compulsory 9-credit digital animation module; not an animation degree. Lombardy DSU rules apply to AFAM institutions, each running its own call.",
+   "photo_file": "Palais Brera - Milan (IT25) - 2022-09-03 - 1.jpg"
+  },
+  {
+   "institute": "Politecnico di Torino",
+   "city": "Turin, Italy",
+   "course": "Master's in Cinema and Media Engineering",
+   "duration": "2 years",
+   "language": "Italian",
+   "tuition": "Unconfirmed (EDISU Piemonte winners get exemption or refund once merit is met)",
+   "entry": "Unconfirmed (engineering-oriented; a bachelor's is unlikely to qualify)",
+   "link": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering/what-you-will-learn",
+   "note": "Technical side of film: special effects, multimedia, virtual reality and immersive cinema. Better for a VFX/tech-artist path than for drawn animation.",
+   "photo_file": "Politecnico di Torino.JPG"
+  }
+ ],
+ "fit": "Suits animators from modest-income families who are ready to learn Italian to B2, since every public animation option found is taught in Italian. DSU money depends on family income and needs yearly renewal. Bologna's Master's takes any bachelor's and judges a short film. Best treated as a long-term option.",
+ "sources": [
+  {
+   "label": "Accademia di Belle Arti di Bologna – Bienni admission call 2024/25 (PDF)",
+   "url": "https://assets.ababo.it/fa577541-deec-4025-8ef9-dd8dc3f82c55-bando-ammissione-bienni-a-a-2024-2025-prot-8187.pdf"
+  },
+  {
+   "label": "MUR AFAM – Bologna study plan, Cinema e animazione sperimentale",
+   "url": "https://valutazioni-afam.mur.gov.it/downlaod-piano-di-studi/corso/55142"
+  },
+  {
+   "label": "MUR AFAM – Brera study plan, Nuove tecnologie dell'arte",
+   "url": "https://valutazioni-afam.mur.gov.it/downlaod-piano-di-studi/corso/58300"
+  },
+  {
+   "label": "MUR – State fine arts academies",
+   "url": "https://www.mur.gov.it/it/aree-tematiche/afam/gli-istituti/accademie-di-belle-arti-statali"
+  },
+  {
+   "label": "ER.GO – who can apply (Città metropolitana di Bologna slides)",
+   "url": "https://www.cittametropolitana.bo.it/centrorisorse/Engine/RAServeFile.php/f/SLIDE_ER.GO.pdf"
+  },
+  {
+   "label": "Regione Lombardia – Diritto allo studio universitario",
+   "url": "https://www.regione.lombardia.it/istruzione-formazione-e-lavoro/universita-e-formazione-accademica/red-diritto-allo-studio-universitario"
+  },
+  {
+   "label": "Politecnico di Torino – Cinema and Media Engineering",
+   "url": "https://www.polito.it/en/education/master-s-degree-programmes/cinema-and-digital-media-engineering/what-you-will-learn"
+  }
+ ],
+ "unconfirmed": [
+  "Tuition and fee exemption at the Bologna and Brera academies",
+  "Whether Brera runs its own DSU call",
+  "Brera course duration, language and entry rules",
+  "Politecnico di Torino entry requirements for non-engineering graduates",
+  "CSC Animazione in Turin (3-year course, €3,000/year, good Italian required): DSU eligibility not confirmed",
+  "Accademia Albertina (Turin) Grafica d'arte biennio has digital animation modules; EDISU eligibility for AFAM students not confirmed",
+  "Bologna Accademia campus photo"
+ ]
+}

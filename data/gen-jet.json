@@ -1,0 +1,122 @@
+{
+ "id": "gen-jet",
+ "name": "JET Programme (Japan Exchange and Teaching)",
+ "country": "Japan",
+ "region_label": "East Asia",
+ "kind": "Traineeship",
+ "card_line": "Paid 1-year posts in Japan as teaching assistant or city-hall coordinator, about ¥4.02M a year plus flights.",
+ "level": "1-year paid post, renewable up to 3 (max 5)",
+ "funding": "Paid",
+ "funding_note": "About ¥4.02 million pre-tax in year one (approx. ₹22.8 lakh per the Embassy), plus airfare to Japan and home at the end.",
+ "stipend": "About ¥4.02 million a year, pre-tax (first year)",
+ "covers": [
+  {
+   "item": "Pay",
+   "detail": "About ¥4.02 million pre-tax in the first year, rising later"
+  },
+  {
+   "item": "Flights",
+   "detail": "Airfare to Japan, and home if you finish and leave within a month"
+  },
+  {
+   "item": "Contract",
+   "detail": "1 year, renewable up to 3 years (5 for exceptional performance)"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Bachelor's degree in any subject, held by July of the start year"
+  },
+  {
+   "item": "Experience",
+   "detail": "Not required"
+  },
+  {
+   "item": "Language",
+   "detail": "ALT: strong English pronunciation; CIR: JLPT N2 (some N1)"
+  },
+  {
+   "item": "Age",
+   "detail": "Not stated"
+  },
+  {
+   "item": "Other",
+   "detail": "Indian passport, good health; some CIR posts ask for extra languages (2018 posts wanted Hindi or Malayalam)"
+  }
+ ],
+ "academic_min": "Bachelor's degree",
+ "above_70": false,
+ "cycle": {
+  "intake": "Yearly",
+  "opens": "ALT for 2027 closed 30 Oct 2026; CIR 2026 ran Jan-Mar 2026",
+  "deadline": "2027 ALT: 30 Oct 2026",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Hold a bachelor's degree by July of the start year",
+  "ALT: apply to the Embassy of Japan in India by the autumn deadline with an audio file",
+  "CIR: need Japanese N2 and apply in the January-March window",
+  "Shortlisted candidates interview at the Embassy"
+ ],
+ "programs": [
+  {
+   "institute": "Japanese local governments (via CLAIR)",
+   "city": "Across Japan",
+   "course": "Assistant Language Teacher (ALT)",
+   "duration": "1 year, renewable",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Bachelor's degree, Indian passport",
+   "link": "https://www.in.emb-japan.go.jp/itpr_ja/11_000001_01196.html",
+   "note": "22 Indian ALTs went in 2026",
+   "photo_file": null
+  },
+  {
+   "institute": "Japanese local governments (via CLAIR)",
+   "city": "Hokkaido, Toyama, Hamamatsu, Matsue (2026)",
+   "course": "Coordinator for International Relations (CIR)",
+   "duration": "1 year, renewable",
+   "language": "Japanese + English",
+   "tuition": "None",
+   "entry": "Bachelor's degree, JLPT N2",
+   "link": "https://www.in.emb-japan.go.jp/itpr_en/11_000001_01110.html",
+   "note": "4 CIR places for India in 2026",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits graduates who want a paid, flight-covered year in Japan, often used to learn the language and network. A bachelor's degree is required, and the work is teaching or admin, not games.",
+ "sources": [
+  {
+   "label": "Embassy of Japan in India: ALT 2027",
+   "url": "https://www.in.emb-japan.go.jp/itpr_ja/11_000001_01196.html"
+  },
+  {
+   "label": "Embassy of Japan in India: CIR 2026",
+   "url": "https://www.in.emb-japan.go.jp/itpr_en/11_000001_01110.html"
+  },
+  {
+   "label": "Embassy of Japan in India: 2026 JET reception",
+   "url": "https://www.in.emb-japan.go.jp/itpr_ja/11_000001_01539.html"
+  },
+  {
+   "label": "JET Programme FAQ",
+   "url": "https://jetprogramme.org/en/faq/"
+  }
+ ],
+ "unconfirmed": [
+  "Opening date of the ALT application window",
+  "Number of ALT places for India",
+  "2027 CIR window and posts",
+  "Departure month (August assumed from the 'degree by July' rule)"
+ ],
+ "plan": {
+  "start": "Aug",
+  "open": null,
+  "close": [
+   "Oct",
+   -1
+  ],
+  "rolling": false
+ }
+}

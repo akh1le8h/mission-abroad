@@ -1,0 +1,66 @@
+{
+ "id": "extra-reanima",
+ "card_line": "A two-year joint animation Master's: a semester each in Genk, Dublin and Lisbon, then a final project.",
+ "programs": [
+  {
+   "institute": "LUCA School of Arts (C-mine campus)",
+   "city": "Genk, Belgium",
+   "course": "RE:ANIMA semester 1 – artistic research through animation practice",
+   "duration": "1 semester (of the 2-year, 120 ECTS joint Master's)",
+   "language": "Unconfirmed (English B2 required to apply)",
+   "tuition": "Covered by the scholarship",
+   "entry": "BA in animation or film production (other degrees accepted with professional animation experience); EQF level 6; English B2 (e.g. IELTS 6.0); 12-page portfolio and 2-minute showreel. No minimum grade stated.",
+   "link": "https://www.reanima.eu/about/mobility-scheme",
+   "note": "Can also be the semester-4 base for narrative and non-narrative storytelling.",
+   "photo_file": "Disused Tower at the C-Mine, Genk.jpg"
+  },
+  {
+   "institute": "IADT – Dún Laoghaire Institute of Art, Design + Technology",
+   "city": "Dún Laoghaire (Dublin), Ireland",
+   "course": "RE:ANIMA semester 2 – storytelling in multiple cultural contexts",
+   "duration": "1 semester",
+   "language": "Unconfirmed (English B2 required to apply)",
+   "tuition": "Covered by the scholarship",
+   "entry": "Same as the joint programme (portfolio, showreel, English B2).",
+   "link": "https://www.reanima.eu/about/mobility-scheme",
+   "note": "Joins the consortium from the 2026–2027 cohort; semester-4 option for artistic research.",
+   "photo_file": null
+  },
+  {
+   "institute": "Universidade Lusófona (coordinator)",
+   "city": "Lisbon, Portugal",
+   "course": "RE:ANIMA semester 3 – documentary animation",
+   "duration": "1 semester",
+   "language": "Unconfirmed (English B2 required to apply)",
+   "tuition": "Covered by the scholarship",
+   "entry": "Same as the joint programme (portfolio, showreel, English B2).",
+   "link": "https://www.reanima.eu/about/about-the-master",
+   "note": "Semester-4 option for documentary approaches with social content. Aalto University left the consortium in June 2026.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits animation or film graduates, or graduates of other fields with professional animation experience and a strong showreel of credited work. It is the most animation-focused award here, with full tuition and €1,400 a month, and no grade minimum is stated.",
+ "sources": [
+  {
+   "label": "RE:ANIMA – Mobility scheme",
+   "url": "https://www.reanima.eu/about/mobility-scheme"
+  },
+  {
+   "label": "RE:ANIMA – About the master",
+   "url": "https://www.reanima.eu/about/about-the-master"
+  },
+  {
+   "label": "RE:ANIMA – Application requirements",
+   "url": "https://www.reanima.eu/application/application-requirements"
+  },
+  {
+   "label": "RE:ANIMA – Scholarships",
+   "url": "https://www.reanima.eu/application/scholarships"
+  }
+ ],
+ "unconfirmed": [
+  "Language of instruction (site states only the B2 English entry requirement)",
+  "How many years of professional animation experience substitute for an animation BA",
+  "IADT and Lusófona campus photos"
+ ]
+}

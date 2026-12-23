@@ -1,0 +1,83 @@
+{
+ "id": "goi-ies",
+ "card_line": "Funds a one-year Irish business Master's: Trinity, Limerick and Cork options need no work experience.",
+ "programs": [
+  {
+   "institute": "Trinity College Dublin (Trinity Business School)",
+   "city": "Dublin",
+   "course": "MSc in Management",
+   "duration": "1 year full-time (12 months)",
+   "language": "English",
+   "tuition": "Unconfirmed (see TCD fees list)",
+   "entry": "Minimum 2.1 honours or international equivalent; English Band B; aimed at graduates with little or no full-time experience",
+   "link": "https://www.tcd.ie/courses/postgraduate/courses/management-msc/",
+   "note": "Closing date 31 July 2027 for September 2027; places can fill earlier.",
+   "photo_file": "Trinity College Dublin Campanile.jpg"
+  },
+  {
+   "institute": "Trinity College Dublin (Trinity Business School)",
+   "city": "Dublin",
+   "course": "MSc in International Management",
+   "duration": "1 year full-time (12 months)",
+   "language": "English",
+   "tuition": "Unconfirmed (see TCD fees list)",
+   "entry": "Minimum 2.1 honours in business, commerce, economics or a related field; English Band C (higher)",
+   "link": "https://www.tcd.ie/courses/postgraduate/courses/international-management-msc/",
+   "note": "Built for business graduates, so a bachelor's fits.",
+   "photo_file": "Trinity College Dublin Campanile.jpg"
+  },
+  {
+   "institute": "University of Limerick (Kemmy Business School)",
+   "city": "Limerick",
+   "course": "MSc International Management",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "€18,900 per year (non-EU)",
+   "entry": "Level 8 bachelor's at 2:2 or above in business or a cognate field; UL's India guide says first division, usually 55-70% depending on programme",
+   "link": "https://www.ul.ie/study/postgraduate/international-management-msc/entry-requirements",
+   "note": "Lowest bar of the four.",
+   "photo_file": null
+  },
+  {
+   "institute": "University College Cork",
+   "city": "Cork",
+   "course": "MSc International Sustainable Business",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "€21,914 (non-EU)",
+   "entry": "Second Class Honours Grade 1 (GPA 3.25/4.0) in any discipline; Grade 2 considered case by case under prior-learning rules",
+   "link": "https://www.ucc.ie/en/mscisu/",
+   "note": "Page shows a September 2026 start; check the 2027/28 page.",
+   "photo_file": "University College Cork - geograph.org.uk - 41771.jpg"
+  }
+ ],
+ "fit": "Suits business graduates with little experience: these one-year MScs target recent graduates, and GOI-IES pays tuition plus a stipend. Limerick's 2:2 bar is the safest; Trinity wants a 2.1. GOI-IES weighs the academic record heavily, so strong final-year marks matter.",
+ "sources": [
+  {
+   "label": "TCD MSc Management",
+   "url": "https://www.tcd.ie/courses/postgraduate/courses/management-msc/"
+  },
+  {
+   "label": "TCD MSc International Management",
+   "url": "https://www.tcd.ie/courses/postgraduate/courses/international-management-msc/"
+  },
+  {
+   "label": "UL MSc International Management entry requirements",
+   "url": "https://www.ul.ie/study/postgraduate/international-management-msc/entry-requirements"
+  },
+  {
+   "label": "UL postgraduate entry requirements for international students",
+   "url": "https://www.ul.ie/study/postgraduate/applying/entry-requirements/international-students"
+  },
+  {
+   "label": "UCC MSc International Sustainable Business",
+   "url": "https://www.ucc.ie/en/mscisu/"
+  }
+ ],
+ "unconfirmed": [
+  "Trinity non-EU fees for both MScs",
+  "Indian percentage equal to a 2.1 at Trinity and UCC",
+  "UL English test scores",
+  "2028 entry fees and dates"
+ ]
+}

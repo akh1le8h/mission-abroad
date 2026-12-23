@@ -1,0 +1,68 @@
+{
+ "id": "extra-commonwealth-masters",
+ "card_line": "Fully funded one-year UK animation or VFX Master's, if you can show a development case for it.",
+ "programs": [
+  {
+   "institute": "Bournemouth University",
+   "city": "Bournemouth (Talbot Campus), England",
+   "course": "MA 3D Computer Animation",
+   "duration": "1 year full-time (optional placement up to 3 months)",
+   "language": "English",
+   "tuition": "£19,750 per year (Sept 2027 entry); covered by the scholarship",
+   "entry": "Honours degree at 2:2 or above in any subject; portfolio; IELTS Academic 6.5 (6.0 in each part).",
+   "link": "https://bmth.ac.uk/study/courses/ma-3d-computer-animation",
+   "note": "Accepts any first degree, which suits a graduate with a 3D portfolio.",
+   "photo_file": null
+  },
+  {
+   "institute": "Teesside University",
+   "city": "Middlesbrough, England",
+   "course": "MA Animation",
+   "duration": "1 year full-time (September) or 16 months (January)",
+   "language": "English",
+   "tuition": "£17,000 per year (international); covered by the scholarship",
+   "entry": "UK 2:2 honours in animation or equivalent; other subjects considered with a creative portfolio of acceptable standard.",
+   "link": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_animation.cfm",
+   "note": "Sister courses: MA 2D Animation and Stop Motion, MA Concept Art.",
+   "photo_file": "The main entrance to Teesside University.JPG"
+  },
+  {
+   "institute": "Teesside University",
+   "city": "Middlesbrough, England",
+   "course": "MA Visual Effects",
+   "duration": "1 year full-time (September) or 16 months (January)",
+   "language": "English",
+   "tuition": "£17,000 per year (2026-27, international); covered by the scholarship",
+   "entry": "UK 2:2 honours in visual effects or equivalent; other subjects with a creative portfolio; IELTS 6 plus a university English test.",
+   "link": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_visual_effects.cfm",
+   "note": "For a technical VFX path that mixes 3D and coding skills.",
+   "photo_file": "The main entrance to Teesside University.JPG"
+  }
+ ],
+ "fit": "Suits animators who can make a credible development case, such as building their country's animation workforce or educational content. It is fully funded with flights and a stipend, and these courses take a 2:2 with a portfolio, but the CSC itself asks for a 2:1 and Indian nominations are few.",
+ "sources": [
+  {
+   "label": "Bournemouth University – MA 3D Computer Animation",
+   "url": "https://bmth.ac.uk/study/courses/ma-3d-computer-animation"
+  },
+  {
+   "label": "Teesside University – MA Animation",
+   "url": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_animation.cfm"
+  },
+  {
+   "label": "Teesside University – MA Visual Effects",
+   "url": "https://www.tees.ac.uk/postgraduate_courses/animation_concept_art_&_visual_effects/ma_visual_effects.cfm"
+  },
+  {
+   "label": "CSC – Commonwealth Master's Scholarships",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarship/"
+  }
+ ],
+ "unconfirmed": [
+  "Whether the CSC would accept an animation or VFX Master's under its development themes",
+  "Teesside MA Animation fee year and IELTS score",
+  "Indian percentage equivalent of a UK 2:1 or 2:2",
+  "Leeds Arts University MA Animation (1 year) fee and entry rules",
+  "Bournemouth campus photo"
+ ]
+}

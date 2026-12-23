@@ -1,0 +1,66 @@
+{
+ "id": "inlaks",
+ "card_line": "Up to USD 120,000 for a top UK or European psychology Master's; clinical routes may be excluded.",
+ "programs": [
+  {
+   "institute": "London School of Economics and Political Science (LSE)",
+   "city": "London, UK",
+   "course": "MSc Organisational and Social Psychology",
+   "duration": "12 months full-time",
+   "language": "English (LSE 'Higher' English requirement)",
+   "tuition": "Unconfirmed (overseas fee not read; Home fee £30,400 for 2027/28)",
+   "entry": "Upper second-class (2:1) degree or equivalent; no specific subject required, but a considered interest in the field. Rolling applications; starts 27 September 2027.",
+   "link": "https://www.lse.ac.uk/study-at-lse/graduate/msc-organisational-and-social-psychology",
+   "note": "Work, organisations and group behaviour from a social-psychology angle; non-clinical.",
+   "photo_file": "LSE Old Building Entrance, Houghton Street.jpg"
+  },
+  {
+   "institute": "University College London (UCL)",
+   "city": "London, UK",
+   "course": "MSc Cognitive and Decision Sciences",
+   "duration": "1 year full-time",
+   "language": "English (UCL Level 2)",
+   "tuition": "£40,800 a year (overseas, 2027/28)",
+   "entry": "Normally a 2:1 or overseas equivalent (UCL lists 60%, or CGPA 7.5/10, for Indian degrees, depending on the institution); any subject, psychology common. Visa applicants apply by 22 March 2027.",
+   "link": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cognitive-and-decision-sciences-msc",
+   "note": "Judgement, decision-making and cognition; suits behavioural-science and UX research careers.",
+   "photo_file": "Wilkins Building 1, UCL, London - Diliff.jpg"
+  },
+  {
+   "institute": "École normale supérieure – PSL (Cogmaster, with EHESS and Université Paris Cité)",
+   "city": "Paris, France",
+   "course": "Master's in Cognitive Science (Cogmaster)",
+   "duration": "2 years (M1 + M2)",
+   "language": "English (no French needed)",
+   "tuition": "Unconfirmed",
+   "entry": "Any undergraduate degree; no cognitive-science background needed; no English test required; academic excellence valued. Apply on the PSL platform (not Mon Master); documents needed by end of February.",
+   "link": "https://master-cogsci.ens.psl.eu/en/applications/faq/",
+   "note": "Interdisciplinary: psychology, neuroscience, linguistics, philosophy and modelling.",
+   "photo_file": "Entrée ENS 45 rue d'ulm.JPG"
+  }
+ ],
+ "fit": "Suits non-clinical psychology applicants with an offer from a top course such as LSE, UCL or PSL. Clinical courses fall under Inlaks' excluded 'Medicine, Dentistry and related therapies'. Social-science applicants need 65% and must be born on or after the age cut-off.",
+ "sources": [
+  {
+   "label": "Inlaks Foundation – Scholarships",
+   "url": "https://inlaksfoundation.org/scholarships"
+  },
+  {
+   "label": "LSE – MSc Organisational and Social Psychology",
+   "url": "https://www.lse.ac.uk/study-at-lse/graduate/msc-organisational-and-social-psychology"
+  },
+  {
+   "label": "UCL – Cognitive and Decision Sciences MSc",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cognitive-and-decision-sciences-msc"
+  },
+  {
+   "label": "ENS-PSL – Cogmaster FAQ",
+   "url": "https://master-cogsci.ens.psl.eu/en/applications/faq/"
+  }
+ ],
+ "unconfirmed": [
+  "Whether Inlaks treats any psychology course as a 'related therapy' (ask info@inlaksfoundation.org)",
+  "Whether psychology counts under the 65% social-science or 70% science threshold",
+  "Cogmaster tuition and exact 2027 deadline"
+ ]
+}

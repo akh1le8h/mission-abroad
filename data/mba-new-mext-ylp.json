@@ -1,0 +1,94 @@
+{
+ "id": "mba-new-mext-ylp",
+ "name": "MEXT Young Leaders' Program (YLP) – Hitotsubashi ICS",
+ "country": "Japan",
+ "region_label": "Japan",
+ "card_line": "Japan's one-year MBA scholarship for young professionals: tuition, ¥242,000 a month and flights.",
+ "level": "Master's (1 year MBA)",
+ "funding": "Fully funded",
+ "funding_note": "A Japanese Government (MEXT) programme run at Hitotsubashi ICS for citizens of 18 countries, India included.",
+ "stipend": "About ¥242,000 per month",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Matriculation and tuition fees exempted"
+  },
+  {
+   "item": "Monthly stipend",
+   "detail": "About ¥242,000 per month"
+  },
+  {
+   "item": "Travel",
+   "detail": "Air ticket to and from Japan"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Bachelor's with a sound academic record; no percentage stated."
+  },
+  {
+   "item": "Work experience",
+   "detail": "At least two years of full-time work experience."
+  },
+  {
+   "item": "Language",
+   "detail": "Strong English; TOEFL iBT 100 or IELTS 7.0 recommended."
+  },
+  {
+   "item": "Age",
+   "detail": "Under 40 on 1 September of the entry year."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required. GMAT 600+ (or GMAT Focus 555+, GRE 160Q/150V) expected but not strictly required."
+  }
+ ],
+ "academic_min": "No % stated ('sound academic record')",
+ "above_70": null,
+ "cycle": {
+  "intake": "Autumn (1 year)",
+  "opens": "Unconfirmed (set by Embassy of Japan in India)",
+  "deadline": "Unconfirmed (set by Embassy of Japan in India)",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Check the YLP call from the Embassy of Japan in India; schedules vary by country.",
+  "Prepare GMAT/GRE and English scores plus proof of two years' full-time work.",
+  "Apply through the embassy as the YLP page directs; Hitotsubashi ICS takes part in selection."
+ ],
+ "programs": [
+  {
+   "institute": "Hitotsubashi University (ICS)",
+   "city": "Tokyo",
+   "course": "MBA in International Business – Young Leaders' Program",
+   "duration": "1 year",
+   "language": "English",
+   "tuition": "Exempt for YLP scholars",
+   "entry": "Bachelor's; 2+ years' full-time work; under 40; TOEFL iBT 100 / IELTS 7.0 recommended; GMAT 600+ expected",
+   "link": "https://www.ics.hub.hit-u.ac.jp/mba/ylp",
+   "note": "India is one of 18 eligible countries.",
+   "photo_file": "Kanematsu auditorium.jpg"
+  }
+ ],
+ "fit": "Suits young professionals with two years of full-time work and a strong GMAT. It is generous and open to Indians, with no percentage cut-off, but it is a later move after a business role rather than a route straight from a bachelor's.",
+ "sources": [
+  {
+   "label": "Hitotsubashi ICS Young Leaders' Program",
+   "url": "https://www.ics.hub.hit-u.ac.jp/mba/ylp"
+  },
+  {
+   "label": "Hitotsubashi ICS MBA: how to apply",
+   "url": "https://www.ics.hub.hit-u.ac.jp/mba/apply"
+  }
+ ],
+ "unconfirmed": [
+  "Embassy of Japan in India YLP schedule and how many places India gets",
+  "Exact start month"
+ ],
+ "plan": {
+  "start": "Oct",
+  "open": null,
+  "close": null
+ }
+}

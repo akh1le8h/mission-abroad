@@ -1,0 +1,87 @@
+{
+ "id": "mext",
+ "card_line": "Japan pays tuition, flights and a monthly allowance for psychology research; most courses need Japanese.",
+ "programs": [
+  {
+   "institute": "Waseda University – Graduate School of Human Sciences",
+   "city": "Tokorozawa (Saitama), Japan",
+   "course": "Educational Innovation and Communication Studies (EDICS), English-based Master's",
+   "duration": "Generally 2 years (September entry)",
+   "language": "English (TOEFL or IELTS only)",
+   "tuition": "Unconfirmed (waived for MEXT scholars)",
+   "entry": "Statement of purpose, research plan and publications list; contact a supervisor first (recommended). Sept 2027 intake: applications 5–19 March 2027. MEXT only via the Embassy route.",
+   "link": "https://www.waseda.jp/fhum/ghum/en/applicants/admission/",
+   "note": "Some psychology faculty supervise in this English programme; no clinical psychology.",
+   "photo_file": null
+  },
+  {
+   "institute": "Nagoya University – Graduate School of Education and Human Development",
+   "city": "Nagoya, Japan",
+   "course": "Master's Program, Psychological Sciences major",
+   "duration": "Unconfirmed (April entry)",
+   "language": "Apply in English; Japanese N2 needed to complete the programme",
+   "tuition": "Unconfirmed (waived for MEXT scholars)",
+   "entry": "Psychology or closely related bachelor's; thesis or research report with English summary, research proposal, recommendation letter, English proof; document screening and online interview. April 2027 entry: online applications 8 June – 8 July 2026.",
+   "link": "https://www2.educa.nagoya-u.ac.jp/wp-content/uploads/2026/05/2027_mpos.pdf",
+   "note": "MEXT holders submit a certificate instead of the exam fee.",
+   "photo_file": null
+  },
+  {
+   "institute": "Kyoto University – Graduate School of Human and Environmental Studies (Uchida lab)",
+   "city": "Kyoto, Japan",
+   "course": "Master's research in cultural and well-being psychology",
+   "duration": "Unconfirmed (lab prefers 5-year master's-to-PhD study)",
+   "language": "Seminars mainly in English; entrance exam in Japanese; N2/N1 recommended",
+   "tuition": "Unconfirmed (waived for MEXT scholars)",
+   "entry": "Must pass the graduate school's psychology entrance exam; prior empirical research-writing experience expected; unfunded research students not accepted.",
+   "link": "https://culture-wellbeing.ifohs.kyoto-u.ac.jp/lab/lab-info",
+   "note": "The lab recommends the MEXT Embassy route, which allows a pre-exam research-student period.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Tsukuba – Degree Programs in Psychology",
+   "city": "Tsukuba, Japan",
+   "course": "Master's Program in Psychology (General Psychology Course: perceptual/cognitive, educational/developmental, social)",
+   "duration": "Unconfirmed (2-year curriculum)",
+   "language": "Mostly Japanese; some English supervision and English theses with approval",
+   "tuition": "Unconfirmed (waived for MEXT scholars)",
+   "entry": "No prior psychology degree required; supervisor consent needed before applying; in-person entrance exam with research proposal.",
+   "link": "https://www2.human.tsukuba.ac.jp/psychology-program/faqs-en/",
+   "note": "Skip the separate Clinical Psychology Course for a non-clinical route.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits social-science graduates with at least 65% who are ready to learn Japanese. Only Waseda's EDICS is English-based, and it is education-focused with some psychology supervisors; Nagoya, Kyoto and Tsukuba expect real Japanese. Choose a supervisor before the Embassy application.",
+ "sources": [
+  {
+   "label": "Waseda GSHS – Admissions",
+   "url": "https://www.waseda.jp/fhum/ghum/en/applicants/admission/"
+  },
+  {
+   "label": "Waseda GSHS – FAQ",
+   "url": "https://www.waseda.jp/fhum/ghum/en/applicants/faq/"
+  },
+  {
+   "label": "Nagoya University – 2027 Psychological Sciences guidelines (PDF)",
+   "url": "https://www2.educa.nagoya-u.ac.jp/wp-content/uploads/2026/05/2027_mpos.pdf"
+  },
+  {
+   "label": "Kyoto University – Uchida lab information",
+   "url": "https://culture-wellbeing.ifohs.kyoto-u.ac.jp/lab/lab-info"
+  },
+  {
+   "label": "University of Tsukuba – Psychology FAQ",
+   "url": "https://www2.human.tsukuba.ac.jp/psychology-program/faqs-en/"
+  },
+  {
+   "label": "University of Tsukuba – Master's Program in Psychology",
+   "url": "https://www.tsukuba.ac.jp/en/study-tsukuba/study-graduate/master-psychology"
+  }
+ ],
+ "unconfirmed": [
+  "Programme durations at Nagoya, Kyoto and Tsukuba",
+  "Whether EDICS supervisors cover cognitive, social or educational psychology topics",
+  "Kyoto entrance exam dates",
+  "Campus photos for all four universities"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "extra-digicrea",
+ "card_line": "Tuition-free digital creation Master's with a Porto semester in 3D, VFX and image, plus €1,400 a month.",
+ "programs": [
+  {
+   "institute": "Université Jean Monnet",
+   "city": "Saint-Étienne, France",
+   "course": "Semester 1 – Master of Arts, Contemporary Creation and New Technologies",
+   "duration": "1 semester (of the 2-year, 120 ECTS joint Master's)",
+   "language": "English",
+   "tuition": "None (no tuition for any DigiCrea student)",
+   "entry": "Bachelor's of at least 180 ECTS; English B2; portfolio. No minimum grade stated.",
+   "link": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master.html",
+   "note": "Computer science, web technologies, gesture capture and real-time techniques: useful for real-time animation in game engines.",
+   "photo_file": "Campus Manufacture UJM.jpg"
+  },
+  {
+   "institute": "Universidade Católica Portuguesa, School of Arts",
+   "city": "Porto, Portugal",
+   "course": "Semester 2 – Master in Sound and Image",
+   "duration": "1 semester",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Part of the joint programme",
+   "link": "https://artes.porto.ucp.pt/en/animation",
+   "note": "The school's own Sound and Image Master has Animation (3D modelling, lighting, texturing, digital sculpture) and Visual Effects specialisations; which modules DigiCrea students take is unconfirmed.",
+   "photo_file": "UCP Campus Foz (Porto).jpg"
+  },
+  {
+   "institute": "University of Silesia",
+   "city": "Katowice and Cieszyn, Poland",
+   "course": "Semester 3 – Music in Multimedia",
+   "duration": "1 semester",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Part of the joint programme",
+   "link": "https://us.edu.pl/wydzial/wsne/digital-creativity-art-science-digicrea/",
+   "note": "Sound and music for media. Semester 4 is an internship, artistic or research project at a location you choose.",
+   "photo_file": "Budynek rektoratu Uniwersytetu Śląskiego w Katowicach.jpg"
+  }
+ ],
+ "fit": "Suits developers and artists who mix animation with real-time tech: France for real-time work, Porto for 3D and VFX, and a free-choice final semester that could be an animation internship. Any 180-ECTS bachelor's works and no grade minimum is stated, but there is little dedicated character animation.",
+ "sources": [
+  {
+   "label": "DigiCrea – The master",
+   "url": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master.html"
+  },
+  {
+   "label": "DigiCrea – The consortium",
+   "url": "https://master-digicrea.univ-st-etienne.fr/en/the-digicrea-master/the-digicrea-consortium.html"
+  },
+  {
+   "label": "UCP Porto – Sound and Image, Animation specialisation",
+   "url": "https://artes.porto.ucp.pt/en/animation"
+  },
+  {
+   "label": "UCP Porto – Sound and Image Master admission notice 2024/25 (PDF)",
+   "url": "https://www.candidaturas.porto.ucp.pt:443/sites/default/files/files/Candidaturas/2024_25/AVISO_ABERTURA_CANDIDATURAS_N_EA_8_2024_25(MscSI)_EN_signed.pdf"
+  },
+  {
+   "label": "DigiCrea – Financial aid",
+   "url": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/financial-aid.html"
+  }
+ ],
+ "unconfirmed": [
+  "Whether DigiCrea students can take UCP's Animation or VFX specialisation modules in Porto",
+  "Whether a semester-4 internship can be at an animation studio"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "mext",
+ "card_line": "MEXT can fund an English MBA at Hitotsubashi, Kyoto or Waseda; business needs 65% under India's rule.",
+ "programs": [
+  {
+   "institute": "Hitotsubashi University (ICS)",
+   "city": "Tokyo",
+   "course": "MBA in International Business (incl. 1-year Young Leaders' Program)",
+   "duration": "1 or 2 years",
+   "language": "English",
+   "tuition": "Unconfirmed (MEXT covers tuition)",
+   "entry": "16 years of education, bachelor's with a sound record, at least 2 years' full-time post-graduate work, GMAT/GRE in practice",
+   "link": "https://www.ics.hub.hit-u.ac.jp/mba/apply",
+   "note": "India is one of 18 countries for the separate MEXT Young Leaders' Program here (under 40, 2+ years' work).",
+   "photo_file": "Kanematsu auditorium.jpg"
+  },
+  {
+   "institute": "Kyoto University (Graduate School of Management)",
+   "city": "Kyoto",
+   "course": "International MBA (i-MBA)",
+   "duration": "2 years full-time, April intake only",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "English test unless exempt; GMAT/GRE strongly recommended; selection on documents and a video essay",
+   "link": "https://www.gsm.kyoto-u.ac.jp/en/admissions/faq",
+   "note": "After passing MEXT's first screening, request a provisional acceptance letter from a faculty member.",
+   "photo_file": null
+  },
+  {
+   "institute": "Waseda University (Waseda Business School)",
+   "city": "Tokyo",
+   "course": "International MBA",
+   "duration": "2 years full-time",
+   "language": "English",
+   "tuition": "¥3,830,000 tuition (¥4,176,000 all-in) for 2027 entry",
+   "entry": "Bachelor's; 3 years' experience recommended, not mandatory; English test; GMAT/GRE mandatory on the main track",
+   "link": "https://www.waseda.jp/fcom/wbs/assets/uploads/2026/08/WBS-Application-Guide-for-International-MBA-Program-Sep.-2027.pdf",
+   "note": "MEXT here is University Recommendation: only round-1 admits (deadline 21 Oct 2026 for Sep 2027) can be nominated; ¥144,000/month.",
+   "photo_file": "Okuma Auditorium.jpg"
+  }
+ ],
+ "fit": "Suits business graduates with at least 65%, since business counts as social sciences on the Embassy route. Waseda's MBA needs no experience but wants a GMAT/GRE and an early round-1 application. Hitotsubashi wants two years' work, and Kyoto is possible with a solid research plan.",
+ "sources": [
+  {
+   "label": "Hitotsubashi ICS MBA: how to apply",
+   "url": "https://www.ics.hub.hit-u.ac.jp/mba/apply"
+  },
+  {
+   "label": "Hitotsubashi ICS Young Leaders' Program",
+   "url": "https://www.ics.hub.hit-u.ac.jp/mba/ylp"
+  },
+  {
+   "label": "Kyoto GSM admissions FAQ",
+   "url": "https://www.gsm.kyoto-u.ac.jp/en/admissions/faq"
+  },
+  {
+   "label": "Waseda WBS International MBA application guide (Sep 2027)",
+   "url": "https://www.waseda.jp/fcom/wbs/assets/uploads/2026/08/WBS-Application-Guide-for-International-MBA-Program-Sep.-2027.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Kyoto i-MBA work-experience rule and fees",
+  "Hitotsubashi tuition",
+  "Minimum English and GMAT scores at all three"
+ ]
+}

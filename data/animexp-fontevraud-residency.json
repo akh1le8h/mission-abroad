@@ -1,0 +1,105 @@
+{
+ "id": "animexp-fontevraud-residency",
+ "name": "International Residency for Animated Film, Fontevraud Abbey (NEF Animation)",
+ "country": "France",
+ "region_label": "Europe",
+ "kind": "Residency",
+ "card_line": "One month writing your animated film at a royal abbey: €1,200 grant, a room and travel refunded.",
+ "level": "Writing residency (no degree)",
+ "funding": "Fully funded",
+ "funding_note": "Creation grant, an individual room at the abbey with a shared kitchen, a shared unequipped 100 m² workshop, and travel refunded on a distance scale.",
+ "stipend": "€1,200 creation grant (one month)",
+ "covers": [
+  {
+   "item": "Grant",
+   "detail": "€1,200 creation grant"
+  },
+  {
+   "item": "Housing",
+   "detail": "Individual bedroom at the abbey, shared kitchen and living room"
+  },
+  {
+   "item": "Travel",
+   "detail": "Refunded on a scale based on distance to Fontevraud"
+  },
+  {
+   "item": "Workspace",
+   "detail": "Shared 100 m² workshop, no equipment"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "None stated"
+  },
+  {
+   "item": "Work experience",
+   "detail": "Author/director with a personal animated film project (short, feature, series, hybrid, VR, documentary)"
+  },
+  {
+   "item": "Language",
+   "detail": "Unconfirmed (NEF Animation is a French-language platform)"
+  },
+  {
+   "item": "Age",
+   "detail": "None stated"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Project application"
+  }
+ ],
+ "academic_min": "None stated",
+ "above_70": null,
+ "cycle": {
+  "intake": "April or October sessions",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed (9 Mar 2025 for the Oct 2025 and Apr 2026 sessions)",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Prepare a personal animated film project as its author",
+  "Apply through NEF Animation's online form; foreign applicants living abroad usually apply for the April session",
+  "A jury selects residents; each session lasts one month"
+ ],
+ "programs": [
+  {
+   "institute": "NEF Animation at the Royal Abbey of Fontevraud",
+   "city": "Fontevraud-l'Abbaye",
+   "course": "International Residency for Animated Film",
+   "duration": "1 month",
+   "language": "Unconfirmed",
+   "tuition": "None",
+   "entry": "Animated film project; open to all nationalities",
+   "link": "https://www.transartists.org/nl/node/172303",
+   "note": "Foreign applicants must live outside France",
+   "photo_file": "Fontevraud-l'Abbaye - abbaye royale, salle capitulaire, fresques 11.jpg"
+  }
+ ],
+ "fit": "Suits anyone starting an animated film who wants a short, fully paid month abroad, with no degree or film-count rule. It is writing time, not training, and the language and next dates need checking with NEF Animation.",
+ "sources": [
+  {
+   "label": "TransArtists: International Residency for Animated Films",
+   "url": "https://www.transartists.org/nl/node/172303"
+  },
+  {
+   "label": "ACCR: Fontevraud Abbey residency programme",
+   "url": "https://accr-europe.org/en/residencies/calls-for-application/partners-fontevraud-abbey-residency-programme"
+  },
+  {
+   "label": "Annecy: Animation Residency Collective overview (PDF)",
+   "url": "https://annecyfestival.com/sites/default/files/2025-01/Collectif-de-residence_Animation_Residency_Collective.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Current grant amount (€1,200 per 2020 and 2025 listings)",
+  "Next deadline and session",
+  "Application language",
+  "Whether a meals allowance is still included (the 2025 overview says a lump sum for transport and meals)"
+ ],
+ "plan": {
+  "start": "Apr",
+  "open": null,
+  "close": null
+ }
+}

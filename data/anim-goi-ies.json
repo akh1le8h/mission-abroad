@@ -1,0 +1,55 @@
+{
+ "id": "goi-ies",
+ "card_line": "One year in Ireland with fee waiver and €10,000 stipend; few true animation Master's on offer.",
+ "programs": [
+  {
+   "institute": "IADT, Dún Laoghaire Institute of Art, Design and Technology",
+   "city": "Dún Laoghaire, Dublin",
+   "course": "MA Animation (DL931)",
+   "duration": "18 months full-time",
+   "language": "English",
+   "tuition": "€16,000 total for non-EU (2027/28 under review)",
+   "entry": "Level 8 degree or Recognition of Prior Learning (incl. animation industry experience); portfolio of art or animation work, showreel and a project proposal; applications close 1 August",
+   "link": "https://iadt.ie/courses/ma-animation/",
+   "note": "IADT is on the GOI-IES eligible list. GOI-IES funds one year; the host may extend the fee waiver for three-semester courses.",
+   "photo_file": null
+  },
+  {
+   "institute": "Trinity College Dublin",
+   "city": "Dublin",
+   "course": "MSc Interactive Digital Media",
+   "duration": "1 year full-time (90 ECTS)",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "2.1 (60-69%) or higher, exceptions for considerable professional or creative experience; portfolio of digital media or creative technology work",
+   "link": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/",
+   "note": "Adjacent option: moving image and visual computing for a developer, not a pure animation course.",
+   "photo_file": "Trinity College Dublin Campanile.jpg"
+  }
+ ],
+ "fit": "Suits animators aiming at IADT's MA, the only real animation Master's on the GOI-IES list; it runs 18 months while the award covers one year, and its RPL route counts industry experience. Trinity is a tech-leaning fallback asking 60%+. Competition is stiff, so strong marks and a strong portfolio help.",
+ "sources": [
+  {
+   "label": "GOI-IES 2026 eligible HEIs (Appendix 1)",
+   "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Appendix-1_Updated_28-January-2026.pdf"
+  },
+  {
+   "label": "GOI-IES 2026 call document",
+   "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf"
+  },
+  {
+   "label": "IADT MA Animation",
+   "url": "https://iadt.ie/courses/ma-animation/"
+  },
+  {
+   "label": "TCD MSc Interactive Digital Media",
+   "url": "https://www.tcd.ie/courses/postgraduate/courses/interactive-digital-media-msc/"
+  }
+ ],
+ "unconfirmed": [
+  "Trinity MSc Interactive Digital Media non-EU fee",
+  "Whether IADT extends the GOI-IES fee waiver to the 18-month MA Animation",
+  "IADT MA Animation 2028 intake and fee",
+  "GOI-IES eligible list for 2027/2028 (only the 2026 list read)"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "route-animation-sans-frontieres",
+ "tracks": [
+  "animation"
+ ],
+ "name": "Animation Sans Frontières",
+ "country": "Denmark, France, Germany, Hungary",
+ "region_label": "Europe",
+ "kind": "Traineeship",
+ "card_line": "Four two-week modules at top European animation schools, with travel and hotels covered; up to 30% non-EU.",
+ "level": "Professional training for juniors",
+ "funding": "Mostly funded",
+ "funding_note": "Travel to all four schools, hotel or hostel with breakfast, lunches and some dinners, and materials are covered. The fee isn't stated.",
+ "stipend": "No stipend; travel, hotel and most meals covered",
+ "covers": [
+  {
+   "item": "Travel",
+   "detail": "To all four partner schools"
+  },
+  {
+   "item": "Housing",
+   "detail": "Hotel or hostel nights with breakfast during each 2-week module"
+  },
+  {
+   "item": "Meals",
+   "detail": "Lunches and several dinners"
+  },
+  {
+   "item": "Materials",
+   "detail": "Art and teaching materials"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "None listed"
+  },
+  {
+   "item": "Experience",
+   "detail": "Junior animation professionals"
+  },
+  {
+   "item": "Language",
+   "detail": "Not stated"
+  },
+  {
+   "item": "Age",
+   "detail": "None stated"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Portfolio, CV, motivation letter and personal project samples"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "Unconfirmed",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Watch The Animation Workshop's ASF page for the next call",
+  "Prepare CV, motivation letter, portfolio and personal project samples",
+  "Non-EU places are capped at 30%"
+ ],
+ "programs": [
+  {
+   "institute": "The Animation Workshop, GOBELINS, Filmakademie Baden-Württemberg, MOME",
+   "city": "Viborg, Paris, Ludwigsburg, Budapest",
+   "course": "Animation Sans Frontières",
+   "duration": "4 modules over 6 months",
+   "language": "Not stated",
+   "tuition": "Not stated",
+   "entry": "Junior professional with a portfolio",
+   "link": "https://animationworkshop.via.dk/programmes-and-courses/professional-training-courses/animation-sans-frontieres",
+   "note": "Includes a hackathon and game jam",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits animators who want training at four of Europe's best animation schools, with travel and stays paid and no degree asked. It is mainly for EU citizens and was paused for review, so the next call is uncertain.",
+ "sources": [
+  {
+   "label": "The Animation Workshop: ASF",
+   "url": "https://animationworkshop.via.dk/programmes-and-courses/professional-training-courses/animation-sans-frontieres"
+  },
+  {
+   "label": "ASF site (status)",
+   "url": "https://animationsansfrontieres.eu"
+  }
+ ],
+ "unconfirmed": [
+  "Participation fee",
+  "Whether a 2026 or 2027 edition runs (site said it hoped to restart in 2026)",
+  "Language of teaching"
+ ],
+ "plan": {
+  "start": null,
+  "open": null,
+  "close": null,
+  "rolling": false
+ }
+}

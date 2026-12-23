@@ -1,0 +1,62 @@
+{
+ "id": "moe-taiwan",
+ "card_line": "Funds an English-taught MBA in Taiwan; NTHU's IMBA prefers but doesn't require work experience.",
+ "programs": [
+  {
+   "institute": "National Tsing Hua University (NTHU)",
+   "city": "Hsinchu",
+   "course": "International MBA (IMBA)",
+   "duration": "2 years",
+   "language": "English",
+   "tuition": "About NT$237,120 over two years (international, estimate)",
+   "entry": "Bachelor's; work experience preferred, not required; no minimum English score listed (assessed in review)",
+   "link": "https://imba.nthu.edu.tw/faq.html",
+   "note": "International applications 1 January – 15 March each year.",
+   "photo_file": null
+  },
+  {
+   "institute": "National Chengchi University (NCCU)",
+   "city": "Taipei",
+   "course": "International MBA (IMBA)",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "Minimum 2 years' full-time post-bachelor's work experience; English CEFR B2",
+   "link": "https://imba.nccu.edu.tw/en/news/Application-for-International-Students-2027-Spring-Fall-Entry-38896422",
+   "note": "Fall 2027 round 1 ran 22 Sep – 15 Oct 2026.",
+   "photo_file": null
+  },
+  {
+   "institute": "National Taiwan University (NTU)",
+   "city": "Taipei",
+   "course": "Global MBA (GMBA)",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "Unconfirmed",
+   "entry": "Bachelor's plus at least 2 years' work experience; TOEFL/IELTS/TOEIC preferred; GMAT/GRE strongly recommended",
+   "link": "https://gmba.ntu.edu.tw/en/applying/requirements_and_components",
+   "note": "Most prestigious, but the experience rule rules it out for now.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits recent business graduates aiming at NTHU's IMBA, where experience is only preferred; MOE Taiwan sets no percentage. NCCU and NTU both need two years' full-time work, which freelancing may not satisfy, and MOE's 'excellent record' wording leaves marks open.",
+ "sources": [
+  {
+   "label": "NTHU IMBA FAQ",
+   "url": "https://imba.nthu.edu.tw/faq.html"
+  },
+  {
+   "label": "NCCU IMBA 2027 application notice",
+   "url": "https://imba.nccu.edu.tw/en/news/Application-for-International-Students-2027-Spring-Fall-Entry-38896422"
+  },
+  {
+   "label": "NTU GMBA requirements",
+   "url": "https://gmba.ntu.edu.tw/en/applying/requirements_and_components"
+  }
+ ],
+ "unconfirmed": [
+  "Whether NTHU IMBA accepts MOE Taiwan Scholarship holders (page names only TaiwanICDF)",
+  "NCCU and NTU programme length and tuition",
+  "Whether freelance work counts as full-time experience for NCCU/NTU"
+ ]
+}

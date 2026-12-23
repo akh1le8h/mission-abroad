@@ -1,0 +1,66 @@
+{
+ "id": "extra-csc-china",
+ "card_line": "CSC can fund English MBAs at Tsinghua and Peking; both want years of work, Tsinghua's MiM doesn't.",
+ "programs": [
+  {
+   "institute": "Tsinghua University (School of Economics and Management)",
+   "city": "Beijing",
+   "course": "Global MBA",
+   "duration": "2 years full-time",
+   "language": "English",
+   "tuition": "RMB 198,000 (whole programme)",
+   "entry": "Bachelor's; at least 3 years' post-graduation work; GMAT/GRE or free Tsinghua MBA entrance exam; IELTS 6.5 or Duolingo 120",
+   "link": "https://gmba.sem.tsinghua.edu.cn/Admissions/International/Admissions_Calendar___Criteria.htm",
+   "note": "Must win pre-admission before CSC; rounds 1-2 (19 Oct, 14 Dec 2026) give better CSC odds.",
+   "photo_file": null
+  },
+  {
+   "institute": "Peking University (Guanghua School of Management)",
+   "city": "Beijing",
+   "course": "Guanghua Global MBA (full-time)",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "RMB 188,000 (whole programme)",
+   "entry": "Unconfirmed",
+   "link": "https://en.gsm.pku.edu.cn/mba/Admissions/Overseas_Application/Tuition_and_Scholarships.htm",
+   "note": "CGS waives RMB 60,000-188,000 of tuition, plus housing and allowance; apply via the Chinese Embassy.",
+   "photo_file": null
+  },
+  {
+   "institute": "Tsinghua University (School of Economics and Management)",
+   "city": "Beijing",
+   "course": "Master in Management (MiM)",
+   "duration": "Generally 2-3 years",
+   "language": "Unconfirmed (Chinese or English proficiency accepted)",
+   "tuition": "RMB 30,000 per year",
+   "entry": "Bachelor's; pre-experience; two recommendation letters; GRE waived; scholarship applicants must submit HSK reports",
+   "link": "https://masters.sem.tsinghua.edu.cn/en/qinghuadaxuejingjiguanlixueyuanquanrizhishuoshixiangmu2026nianzhaoshouguojiyanjiushengjianzhang-yingwenban.pdf",
+   "note": "2026-intake brochure; check teaching language and HSK rule before relying on it.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits experienced professionals for the MBAs, which need three years of full-time work (Tsinghua). Tsinghua's MiM needs no experience, but its scholarship asks for HSK scores, so some Chinese is needed. CSC sets no percentage; each university judges the academic record.",
+ "sources": [
+  {
+   "label": "Tsinghua Global MBA: calendar and criteria",
+   "url": "https://gmba.sem.tsinghua.edu.cn/Admissions/International/Admissions_Calendar___Criteria.htm"
+  },
+  {
+   "label": "Tsinghua Global MBA: expenses and scholarship",
+   "url": "https://gmba.sem.tsinghua.edu.cn/Admissions/International/Expenses_Scholarship.htm"
+  },
+  {
+   "label": "Peking Guanghua: tuition and scholarships",
+   "url": "https://en.gsm.pku.edu.cn/mba/Admissions/Overseas_Application/Tuition_and_Scholarships.htm"
+  },
+  {
+   "label": "Tsinghua SEM full-time Master's 2026 brochure",
+   "url": "https://masters.sem.tsinghua.edu.cn/en/qinghuadaxuejingjiguanlixueyuanquanrizhishuoshixiangmu2026nianzhaoshouguojiyanjiushengjianzhang-yingwenban.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Guanghua Global MBA length and work-experience rule",
+  "Tsinghua MiM teaching language",
+  "Whether CSC fully covers the RMB 198,000 Tsinghua MBA fee (page doesn't say)"
+ ]
+}

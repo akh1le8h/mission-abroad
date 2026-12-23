@@ -1,0 +1,54 @@
+{
+ "id": "nodeg-germany-ausbildung",
+ "card_line": "Paid 3-year apprenticeship in film/video or 3D and animation for immersive media, on a German training visa.",
+ "programs": [
+  {
+   "institute": "Any training company + vocational school",
+   "city": "Germany",
+   "course": "Gestalter/in für immersive Medien (Designer for Immersive Media)",
+   "duration": "36 months",
+   "language": "German",
+   "tuition": "None; the company pays a training salary",
+   "entry": "Training contract; German B1 normally",
+   "link": "https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/apprenticeship/gestim23",
+   "note": "BIBB profile names prototypes, 3D models, animations and virtual environments. Average pay for this trade is not yet in BIBB's tables.",
+   "photo_file": null
+  },
+  {
+   "institute": "Any training company + vocational school",
+   "city": "Germany",
+   "course": "Mediengestalter/in Bild und Ton (Media Designer Image and Sound)",
+   "duration": "36 months",
+   "language": "German",
+   "tuition": "None; the company pays a training salary",
+   "entry": "Training contract; German B1 normally",
+   "link": "https://www.bibb.de/de/berufeinfo.php/profile/apprenticeship/555114",
+   "note": "Camera, sound and post-production (editing). BIBB 2025 collectively agreed pay: €1,218 (year 1), €1,275 (year 2), €1,341 (year 3) a month. Animation is not named.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits people without a degree who want paid training in German media; the salary sits above the visa's €1,048 gross line. Immersive Media is the one that trains 3D and animation, while Bild und Ton suits video editors. The hard parts are German at B1 and convincing a German company to train you from abroad.",
+ "sources": [
+  {
+   "label": "BIBB: Gestalter/in für immersive Medien",
+   "url": "https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/apprenticeship/gestim23"
+  },
+  {
+   "label": "BIBB: Mediengestalter/in Bild und Ton",
+   "url": "https://www.bibb.de/de/berufeinfo.php/profile/apprenticeship/555114"
+  },
+  {
+   "label": "BIBB 2025 collectively agreed training pay overview (PDF)",
+   "url": "https://www.bibb.de/dokumente/pdf/2025_Dav-Gesamt%c3%bcbersicht_Ausbildungsverg%c3%bctungen_Bundesgebiet.pdf"
+  },
+  {
+   "label": "Make it in Germany: visa for vocational training",
+   "url": "https://www.make-it-in-germany.com/en/visa-residence/types/training"
+  }
+ ],
+ "unconfirmed": [
+  "Training pay for Gestalter/in für immersive Medien (not listed in BIBB's 2025 table)",
+  "How many studios take non-EU apprentices in either trade",
+  "Usual start month"
+ ]
+}

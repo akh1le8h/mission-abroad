@@ -1,0 +1,82 @@
+{
+ "id": "chevening",
+ "card_line": "Funds a one-year UK Master's: 3D computer animation, 2D/3D animation and VFX-led courses qualify.",
+ "programs": [
+  {
+   "institute": "Bournemouth University (National Centre for Computer Animation)",
+   "city": "Poole / Bournemouth",
+   "course": "MA 3D Computer Animation",
+   "duration": "1 year full-time (optional placement up to 3 months)",
+   "language": "English",
+   "tuition": "£19,750 per year (international, 2027 entry)",
+   "entry": "Honours degree 2:2 or above in any subject; experience-based routes considered; portfolio of artwork required (3D experience not needed); IELTS 6.5 (6.0 each)",
+   "link": "https://bmth.ac.uk/study/courses/ma-3d-computer-animation",
+   "note": "Next listed start is September 2027; no % minimum stated beyond a 2:2.",
+   "photo_file": "Bournemouth University Talbot Campus - geograph.org.uk - 1211919.jpg"
+  },
+  {
+   "institute": "University of the Arts London: London College of Communication",
+   "city": "London",
+   "course": "MA 3D Computer Animation",
+   "duration": "12 months full-time (from 2027/28; was 15 months)",
+   "language": "English",
+   "tuition": "£31,510 (international, 2027/28)",
+   "entry": "Honours degree, normally in animation, illustration or design (other subjects not excluded); APEL experience route in exceptional cases; 20-page portfolio with 5+ projects, 60s+ showreel and a 2-3 min video task; IELTS 6.5 (5.5 each)",
+   "link": "https://www.arts.ac.uk/lcc/courses/postgraduate/ma-3d-computer-animation/",
+   "note": "Most expensive option; Chevening tuition cover must stretch to this fee.",
+   "photo_file": "University of the Arts at the Elephant and Castle (geograph 4476299).jpg"
+  },
+  {
+   "institute": "University of Hertfordshire",
+   "city": "Hatfield",
+   "course": "MA Animation",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "£19,025 (international, 2027/28)",
+   "entry": "Degree, ideally relevant, at 2:2 or above; practitioners without a degree may have experience accredited; portfolio required; IELTS 6.5 (5.5 each)",
+   "link": "https://herts.ac.uk/courses/postgraduate-masters/ma-animation",
+   "note": "Broad 2D/3D animation MA; lowest fee of the four.",
+   "photo_file": "UHCollegeLaneCampus.jpg"
+  },
+  {
+   "institute": "Escape Studios (degree awarded by Coventry University)",
+   "city": "London",
+   "course": "MA 3D Animation",
+   "duration": "1 year",
+   "language": "English",
+   "tuition": "£19,995 (international, London campus)",
+   "entry": "Honours degree in a related subject or equivalent industry experience; creative portfolio required; IELTS for UKVI 6.0 (6.0 reading/writing, 5.5 speaking/listening)",
+   "link": "https://www.escapestudios.ac.uk/courses/postgraduate/3d-animation/",
+   "note": "Industry-style studio school; check it appears in Chevening's course search before choosing.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits career changers with a real animation portfolio: these MAs judge showreels more than marks, and two accept experience in place of a related degree. Chevening still needs a finished bachelor's plus its work-experience rule, and the leadership essays matter as much as a dedicated animation reel.",
+ "sources": [
+  {
+   "label": "Bournemouth MA 3D Computer Animation",
+   "url": "https://bmth.ac.uk/study/courses/ma-3d-computer-animation"
+  },
+  {
+   "label": "UAL LCC MA 3D Computer Animation",
+   "url": "https://www.arts.ac.uk/lcc/courses/postgraduate/ma-3d-computer-animation/"
+  },
+  {
+   "label": "Hertfordshire MA Animation",
+   "url": "https://herts.ac.uk/courses/postgraduate-masters/ma-animation"
+  },
+  {
+   "label": "Escape Studios MA 3D Animation",
+   "url": "https://www.escapestudios.ac.uk/courses/postgraduate/3d-animation/"
+  },
+  {
+   "label": "UAL CSM MA Character Animation (2 years, so not Chevening-eligible)",
+   "url": "https://www.arts.ac.uk/csm/courses/postgraduate/ma-character-animation"
+  }
+ ],
+ "unconfirmed": [
+  "Whether Escape Studios MA 3D Animation is listed in Chevening's eligible course search",
+  "Escape Studios fee may rise if a levy applies (page note)",
+  "2028 entry fees for all four courses (only 2027/28 published)"
+ ]
+}

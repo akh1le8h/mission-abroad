@@ -1,0 +1,79 @@
+{
+ "id": "daad-design",
+ "card_line": "Monthly stipend for postgraduate animation at German art and film schools, several near tuition-free.",
+ "programs": [
+  {
+   "institute": "Filmakademie Baden-Württemberg (Animationsinstitut)",
+   "city": "Ludwigsburg",
+   "course": "Animation, Project Studies (lateral entry; Diploma)",
+   "duration": "4 semesters + 1 diploma semester",
+   "language": "German and English (project studies mainly English)",
+   "tuition": "€1,500 per semester for non-EU students",
+   "entry": "Direct entry to project studies with sufficient evidence of qualification; practical film/media experience; entrance exam; English skills, no certificate; application deadline 15 February, portal opens January 2027",
+   "link": "https://www.filmakademie.de/en/studies/study-programmes/animation",
+   "note": "Specialise as animation director, concept artist or character animator. State film school of Baden-Württemberg.",
+   "photo_file": "Filmakademie Ludwigsburg DSC 3579.JPG"
+  },
+  {
+   "institute": "Kunsthochschule für Medien Köln (Academy of Media Arts Cologne)",
+   "city": "Cologne",
+   "course": "Diploma 2 Media Arts (postgraduate), Animation/3D focus",
+   "duration": "4 semesters",
+   "language": "German (B2 required)",
+   "tuition": "Tuition-free (about €375 per semester in fees and ticket)",
+   "entry": "Relevant degree (art, film, design) or at least 2 years of artistic/design work experience; work samples; German B2; applications end of October to mid-January",
+   "link": "https://en.khm.de/studium",
+   "note": "State university of North Rhine-Westphalia; the experience route fits creators without a degree, but German is a hard requirement.",
+   "photo_file": null
+  },
+  {
+   "institute": "ifs Internationale Filmschule Köln with TH Köln (Cologne Game Lab)",
+   "city": "Cologne",
+   "course": "MA 3D Animation for Film & Games",
+   "duration": "4 semesters",
+   "language": "English (B2)",
+   "tuition": "€2,500 per semester for non-EU (plus about €340 semester contribution)",
+   "entry": "First degree in film, games, design, architecture or equivalent; at least 12 months relevant creative-industry work; application tasks and interview; uni-assist evaluation",
+   "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5308/",
+   "note": "Best match for a game developer moving into 3D animation; DAAD does not pay tuition.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits graduates in fine art, design, visual communication or film, the first degrees this DAAD scheme asks for; others need a school that admits on portfolio and experience. Germany is the cheapest animation route, and DAAD pays living costs, not tuition. Strong 3D and game-art samples carry the application.",
+ "sources": [
+  {
+   "label": "DAAD Study Scholarships in Fine Art, Design, Visual Communication and Film",
+   "url": "https://daad.de/go/en/stipa57135742"
+  },
+  {
+   "label": "DAAD artists application: portfolio rules",
+   "url": "https://www.daad.de/en/studying-in-germany/scholarships/scholarship-database/information-fine-art/"
+  },
+  {
+   "label": "Filmakademie Animation programme",
+   "url": "https://www.filmakademie.de/en/studies/study-programmes/animation"
+  },
+  {
+   "label": "Animationsinstitut application",
+   "url": "https://animationsinstitut.de/en/studies/application"
+  },
+  {
+   "label": "Filmakademie study fees",
+   "url": "https://www.filmakademie.de/en/studium/application/general-information/study-fees/"
+  },
+  {
+   "label": "KHM studying",
+   "url": "https://en.khm.de/studium"
+  },
+  {
+   "label": "DAAD International Programmes: ifs MA 3D Animation",
+   "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5308/"
+  }
+ ],
+ "unconfirmed": [
+  "Whether DAAD accepts a bachelor's holder for this arts scheme (page asks for a first degree in fine art, design, visual communication or film)",
+  "Whether ifs Köln counts as a state-recognised host for DAAD (degree runs with TH Köln)",
+  "Whether KHM's Animation/3D field is open to Diploma 2 students",
+  "Exact entry rules for Filmakademie lateral entry into Animation project studies"
+ ]
+}

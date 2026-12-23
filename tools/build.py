@@ -86,8 +86,17 @@ PHOTO_KEYS = [
 ]
 PHOTOS = json.load(open(os.path.join(ROOT, "data", "photos.json"), encoding="utf-8"))
 
-def photo_for(institute):
+def photo_from_file(f, caption=""):
     from urllib.parse import quote
+    name = f.replace(" ", "_")
+    return {"src": "https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(name) + "?width=960",
+            "page": "https://commons.wikimedia.org/wiki/File:" + quote(name), "caption": caption}
+
+def photo_for(institute, photo_file=None):
+    import re
+    from urllib.parse import quote
+    if photo_file and re.search(r"\.(jpe?g|png|webp)$", photo_file, re.I):
+        return photo_from_file(photo_file)
     for frag, key in PHOTO_KEYS:
         if frag.lower() in institute.lower():
             f = (PHOTOS.get(key) or {}).get("file")
@@ -118,11 +127,13 @@ PLANS["nodeg-germany-ausbildung"] = dict(start="Aug", open=None, close=None, rol
 
 # Rupee values, mid-market rates from x-rates.com, 23 Dec 2026 05:18 UTC (INR per 1 unit).
 RATES_NOTE = "₹ at x-rates.com mid-market rates, 23 Dec 2026"
-RATES = {"EUR": 99.225333, "GBP": 118.562551, "USD": 92.889618, "JPY": 0.574618, "HUF": 0.269805,
-         "CNY": 13.848540, "TWD": 2.802899, "BND": 71.347773}
-SYMBOL = {"€": "EUR", "£": "GBP", "¥": "JPY", "NT$": "TWD", "US$": "USD"}
+RATES = {"EUR": 99.172374, "GBP": 118.536644, "USD": 92.892384, "JPY": 0.574651, "HUF": 0.269704,
+         "CNY": 13.848135, "TWD": 2.803076, "BND": 71.341988, "KRW": 0.069338, "SEK": 8.811693,
+         "CAD": 64.668404, "DKK": 13.266474, "AUD": 60.288547, "SGD": 71.341988, "CHF": 107.218234,
+         "THB": 2.720971, "PHP": 1.445682, "PLN": 22.330617, "CZK": 4.054668}
+SYMBOL = {"€": "EUR", "£": "GBP", "¥": "JPY", "NT$": "TWD", "US$": "USD", "C$": "CAD", "A$": "AUD", "RMB": "CNY"}
 import re
-CUR = re.compile(r"(?P<cur>NT\$|US\$|€|£|¥|(?:HUF|CNY|BND|USD|JPY|EUR|GBP|TWD)\s?)(?P<a>\d[\d,]*(?:\.\d+)?)"
+CUR = re.compile(r"(?P<cur>NT\$|US\$|C\$|A\$|€|£|¥|(?:HUF|CNY|RMB|BND|USD|JPY|EUR|GBP|TWD|KRW|SEK|CAD|DKK|AUD|SGD|CHF|THB|PHP|PLN|CZK)\s?)(?P<a>\d[\d,]*(?:\.\d+)?)"
                  r"(?:\s?(?:–|-|to)\s?(?:€|£|¥)?(?P<b>\d[\d,]*(?:\.\d+)?))?(?P<k>\s?(?:k|K|million)\b)?")
 
 def rupees(v):
@@ -169,36 +180,156 @@ PATCH = {
     "italy-dsu": {"cycle": {"status": "Unconfirmed"}},
 }
 
-def load(stem, short, iso, group):
-    d = json.load(open(os.path.join(ROOT, "data", stem + ".json"), encoding="utf-8"))
-    for k, v in PATCH.get(stem, {}).items():
-        if isinstance(v, dict):
-            d[k].update(v)
-        else:
-            d[k] = v
-    d["short"] = short
-    d["deadline_iso"] = iso
+
+FR = ["#0055A4", "#FFFFFF", "#EF4135"]
+COUNTRY_COLORS = [
+    ("France", FR), ("Denmark", ["#C8102E", "#FFFFFF"]), ("Japan", JP), ("Germany", DE), ("United Kingdom", UK),
+    ("UK", UK), ("Netherlands", ["#AE1C28", "#FFFFFF", "#21468B"]), ("Sweden", ["#006AA7", "#FECC00"]),
+    ("Finland", ["#FFFFFF", "#002F6C"]), ("Canada", ["#FF0000", "#FFFFFF", "#FF0000"]),
+    ("Australia", ["#012169", "#FFFFFF", "#E4002B"]), ("Austria", ["#ED2939", "#FFFFFF", "#ED2939"]),
+    ("United States", ["#B22234", "#FFFFFF", "#3C3B6E"]), ("Spain", ["#AA151B", "#F1BF00", "#AA151B"]),
+    ("Worldwide", ["#009EDB", "#FFFFFF"]),
+]
+SHORT = {
+    "animexp-annecy-residency": "Annecy Festival Residency", "animexp-folimage-residency": "Folimage Residency",
+    "animexp-fontevraud-residency": "Fontevraud Animation Residency", "animexp-taw-pair": "The Animation Workshop PAIR",
+    "route-animation-sans-frontieres": "Animation Sans Frontières", "route-ca-global-talent": "Canada Global Talent Stream",
+    "route-de-bluecard-it": "Germany Blue Card for IT", "route-fi-specialist": "Finland specialist permit",
+    "route-gdoc-gdc-scholarship": "Game Devs of Color GDC Scholarship", "route-jp-engineer-humanities": "Japan work visa",
+    "route-nl-highly-skilled-migrant": "Netherlands Highly Skilled Migrant", "route-se-work-permit": "Sweden work permit",
+    "route-uk-skilled-worker": "UK Skilled Worker visa", "route-wigi-get-in-the-game": "WIGI Get in the Game",
+    "route-xsolla-scholarship": "Xsolla Scholarship", "gen-asefyls": "ASEF Young Leaders Summit",
+    "gen-at-whv": "Austria Working Holiday", "gen-au-whv": "Australia Work and Holiday",
+    "gen-commonwealth-startup": "Commonwealth Startup Fellowship", "gen-de-it-bluecard": "Germany Blue Card for IT",
+    "gen-de-opportunity": "Germany Opportunity Card", "gen-jet": "JET Programme", "gen-jp-ssw": "Japan Specified Skilled Worker",
+    "gen-nl-hsm": "Netherlands Highly Skilled Migrant", "gen-oyw": "One Young World", "gen-swy": "Ship for World Youth",
+    "gen-uk-yps": "UK Young Professionals Scheme", "gen-unv": "UN Volunteers",
+    "mba-new-adb-jsp": "ADB–Japan Scholarship", "mba-new-daad-epos": "DAAD EPOS", "mba-new-erasmus-mundus": "Erasmus Mundus Business",
+    "mba-new-mext-ylp": "MEXT Young Leaders' Program", "psy-new-spot": "Erasmus Mundus SPOT", "psy-new-wopp": "Erasmus Mundus WOP-P",
+}
+SHORT.update({s: n for s, n, _ in PICKS + EXTRAS})
+SHORT.update({s: n for s, n, _, _ in EXPERIENCE})
+ISO = {s: i for s, _, i in PICKS + EXTRAS if i}
+
+def colors_for(stem, d):
+    if stem in COLORS:
+        return COLORS[stem]
+    c = d.get("country", "") + " " + d.get("region_label", "")
+    for k, v in COUNTRY_COLORS:
+        if k in c:
+            return v
+    if any(w in c for w in ("Europe", "Portugal", "Italy", "Belgium", "Multiple")):
+        return EU
+    return ["#3a35e0", "#111318"]
+
+def read(stem):
+    return json.load(open(os.path.join(ROOT, "data", stem + ".json"), encoding="utf-8"))
+
+BASE = {}
+def base(stem):
+    if stem not in BASE:
+        d = read(stem)
+        for k, v in PATCH.get(stem, {}).items():
+            if isinstance(v, dict):
+                d[k].update(v)
+            else:
+                d[k] = v
+        BASE[stem] = d
+    return json.loads(json.dumps(BASE[stem]))
+
+def make(stem, group, prefix=None, kind=None):
+    d = base(stem)
+    if prefix and os.path.exists(os.path.join(ROOT, "data", prefix + stem + ".json")):
+        o = read(prefix + stem)
+        if not o.get("programs"):
+            return None
+        old_links = {p.get("link") for p in d.get("programs", [])}
+        old_names = [" ".join(p["institute"].split()[:2]) for p in d.get("programs", [])]
+        d["card_line"] = o.get("card_line") or d["card_line"]
+        d["fit"] = o.get("fit") or d.get("fit")
+        d["programs"] = o.get("programs") or []
+        d["sources"] = [x for x in d.get("sources", []) if x.get("url") not in old_links] + o.get("sources", [])
+        d["unconfirmed"] = [u for u in d.get("unconfirmed", []) if u and not any(n and n in u for n in old_names)] + o.get("unconfirmed", [])
+    elif prefix and not stem.startswith(prefix):
+        return None
+    d["id"] = stem
+    d["short"] = SHORT.get(stem) or re.split(r" – | \(", d["name"])[0][:40]
+    d["deadline_iso"] = ISO.get(stem)
     d["group"] = group
     pl = dict(PLANS.get(stem) or d.get("plan") or {})
     pl["known"] = {str(k): v for k, v in pl.get("known", {}).items()}
+    if pl.get("start") in (None, "Flexible"):
+        pl["start"] = ""
     d["plan"] = pl
-    d["colors"] = COLORS[stem]
-    for pr in d["programs"]:
-        pr["photo"] = photo_for(pr["institute"])
-    return d
+    d["colors"] = colors_for(stem, d)
+    if kind or d.get("kind"):
+        d["kind"] = kind or d.get("kind")
+    for pr in d.get("programs", []):
+        pr["photo"] = photo_for(pr.get("institute", ""), pr.pop("photo_file", None))
+    return deep_inr(d)
 
-items = [load(s, n, i, "pick") for s, n, i in PICKS] + [load(s, n, i, "extra") for s, n, i in EXTRAS if s != "extra-mext-stc"]
-for s_, n_, i_, kind in EXPERIENCE:
-    it = load(s_, n_, i_, "exp")
-    it["kind"] = kind
-    items.append(it)
-items = [deep_inr(it) for it in items]
-masters = json.load(open(os.path.join(ROOT, "data", "nodeg-masters-by-experience.json"), encoding="utf-8"))["items"]
+def ids(prefix):
+    return sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(ROOT, "data", prefix + "*.json")))
+
+def routes(track, kinds):
+    return [s for s in ids("route-") if track in (read(s).get("tracks") or []) and read(s).get("kind") in kinds]
+
+def gen(kinds):
+    return [s for s in ids("gen-") if read(s).get("kind") in kinds]
+
+GAME_PICKS = [s for s, _, _ in PICKS]
+GAME_EXTRAS = [s for s, _, _ in EXTRAS if s != "extra-mext-stc"]
+GAME_EXP = [s for s, _, _, _ in EXPERIENCE]
+TRACKS = [
+    dict(id="games", title="Game Design & Dev", prefix=None, masters="nodeg-masters-by-experience", groups=[
+        ("Focused", GAME_PICKS),
+        ("Experience & training", GAME_EXP + routes("games", ["Traineeship"])),
+        ("Work abroad", routes("games", ["Job + visa"])),
+        ("Travel grants", routes("games", ["Travel grant"])),
+        ("Also worth a look", GAME_EXTRAS)]),
+    dict(id="animation", title="Animation", prefix="anim-", masters="anim-masters-by-experience", groups=[
+        ("Focused", ["extra-reanima", "stipendium-hungaricum", "chevening", "daad-design", "goi-ies", "charpak", "mext", "moe-taiwan", "italy-dsu"]),
+        ("Experience & training", ["extra-mext-stc", "nodeg-germany-ausbildung"] + ids("animexp-") +
+         ["nodeg-solitude-fellowship", "nodeg-tokas", "nodeg-delfina-india"] + routes("animation", ["Traineeship"])),
+        ("Work abroad", routes("animation", ["Job + visa"])),
+        ("Travel grants", routes("animation", ["Travel grant"])),
+        ("Also worth a look", ["extra-digicrea", "extra-csc-china", "extra-commonwealth-masters", "inlaks"])]),
+    dict(id="mba", title="MBA", prefix="mba-", masters=None, groups=[
+        ("Focused", ["chevening", "mba-new-erasmus-mundus", "stipendium-hungaricum", "goi-ies", "charpak", "moe-taiwan", "mext", "italy-dsu"]),
+        ("Also worth a look", ["mba-new-daad-epos", "mba-new-adb-jsp", "mba-new-mext-ylp", "extra-csc-china", "extra-commonwealth-masters"])]),
+    dict(id="psychology", title="Psychology", prefix="psy-", masters=None, groups=[
+        ("Focused", ["psy-new-spot", "chevening", "stipendium-hungaricum", "goi-ies", "charpak", "italy-dsu", "mext", "moe-taiwan", "inlaks"]),
+        ("Also worth a look", ["psy-new-wopp", "extra-csc-china", "extra-commonwealth-masters"])]),
+    dict(id="general", title="General", prefix=None, masters=None, groups=[
+        ("Work abroad", gen(["Job + visa"])),
+        ("Traineeships", gen(["Traineeship"])),
+        ("Fellowships", gen(["Fellowship", "Residency"])),
+        ("Travel grants", gen(["Travel grant"]))]),
+]
+KIND_FOR = {"extra-mext-stc": "Training", "nodeg-mext-kosen": "Training", "nodeg-germany-ausbildung": "Apprenticeship",
+            "nodeg-solitude-fellowship": "Residency", "nodeg-tokas": "Residency", "nodeg-delfina-india": "Residency"}
+
+def make_for(track, stem, title):
+    pre = track["prefix"]
+    # items native to a track (new/route/gen/animexp) never take an overlay
+    if any(stem.startswith(x) for x in ("mba-new-", "psy-new-", "route-", "gen-", "animexp-")):
+        return make(stem, title, None, KIND_FOR.get(stem))
+    return make(stem, title, pre, KIND_FOR.get(stem))
+
+out = []
+for t in TRACKS:
+    groups = []
+    for title, stems in t["groups"]:
+        items = [x for x in (make_for(t, s, title) for s in stems) if x]
+        if items:
+            groups.append({"title": title, "items": items})
+    masters = deep_inr(read(t["masters"])["items"]) if t["masters"] else []
+    out.append({"id": t["id"], "title": t["title"], "groups": groups, "masters": masters})
+
 with open(os.path.join(ROOT, "data.js"), "w", encoding="utf-8") as f:
     f.write("// Generated by tools/build.py from data/*.json. Researched 23 Dec 2026.\n")
-    f.write("window.SCHOLARSHIPS = ")
-    json.dump(items, f, ensure_ascii=False, indent=1)
-    f.write(";\nwindow.MASTERS_BY_EXPERIENCE = ")
-    json.dump(deep_inr(masters), f, ensure_ascii=False, indent=1)
+    f.write("window.TRACKS = ")
+    json.dump(out, f, ensure_ascii=False, indent=1)
     f.write(";\nwindow.RATES_NOTE = " + json.dumps(RATES_NOTE, ensure_ascii=False) + ";\n")
-print(len(items), "scholarships written to data.js")
+for t in out:
+    print(t["id"], [(g["title"], len(g["items"])) for g in t["groups"]], "masters", len(t["masters"]))

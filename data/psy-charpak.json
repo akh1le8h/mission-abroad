@@ -1,0 +1,63 @@
+{
+ "id": "charpak",
+ "card_line": "French government award for an English-taught cognitive science or psychology Master's in Paris or Nice.",
+ "programs": [
+  {
+   "institute": "École normale supérieure – PSL (Cogmaster, with EHESS and Université Paris Cité)",
+   "city": "Paris, France",
+   "course": "Master's in Cognitive Science (Cogmaster)",
+   "duration": "2 years (M1 + M2)",
+   "language": "English (no French needed)",
+   "tuition": "Unconfirmed",
+   "entry": "Any undergraduate degree; no cognitive-science background needed; no English test required; academic excellence valued. Apply on the PSL platform (not Mon Master); documents needed by end of February.",
+   "link": "https://master-cogsci.ens.psl.eu/en/applications/faq/",
+   "note": "Interdisciplinary: psychology, neuroscience, linguistics, philosophy and modelling.",
+   "photo_file": "Entrée ENS 45 rue d'ulm.JPG"
+  },
+  {
+   "institute": "Université Paris Cité (with Sorbonne Université)",
+   "city": "Paris, France",
+   "course": "Master in Cognitive Science Psychology (PSYCH)",
+   "duration": "2 years (M1 + M2)",
+   "language": "English (100%; C1 required)",
+   "tuition": "Unconfirmed",
+   "entry": "M1 entry: undergraduate diploma in psychology, cognitive science or similar; no minimum grade stated.",
+   "link": "https://u-paris.fr/master-in-cognitive-science-psychology-psych/",
+   "note": "Experimental and cognitive psychology; degree awarded is a Master Psychologie.",
+   "photo_file": null
+  },
+  {
+   "institute": "Université Côte d'Azur",
+   "city": "Nice, France",
+   "course": "Master in Cognitive Sciences",
+   "duration": "2 years",
+   "language": "French and English",
+   "tuition": "Unconfirmed",
+   "entry": "Undergraduate level; accepted subjects and grades not stated. Apply on Mon Master.",
+   "link": "https://univ-cotedazur.fr/formation/offre-de-formation/master-cognitive-sciences",
+   "note": "Draws on psychology, neuroscience, language sciences and behavioural economics; some French likely needed.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits psychology graduates up to age 30 who want English-taught study in Paris; Charpak sets no grade minimum. Cogmaster accepts any degree and asks no English test, while PSYCH needs C1 English. You must apply to the course first.",
+ "sources": [
+  {
+   "label": "ENS-PSL – Cogmaster FAQ",
+   "url": "https://master-cogsci.ens.psl.eu/en/applications/faq/"
+  },
+  {
+   "label": "Université Paris Cité – Master PSYCH",
+   "url": "https://u-paris.fr/master-in-cognitive-science-psychology-psych/"
+  },
+  {
+   "label": "Université Côte d'Azur – Master Cognitive Sciences",
+   "url": "https://univ-cotedazur.fr/formation/offre-de-formation/master-cognitive-sciences"
+  }
+ ],
+ "unconfirmed": [
+  "Tuition for non-EU students at all three",
+  "Exact 2027 application deadlines",
+  "Charpak's tuition coverage at these institutions",
+  "Campus photos for Université Paris Cité and Université Côte d'Azur"
+ ]
+}

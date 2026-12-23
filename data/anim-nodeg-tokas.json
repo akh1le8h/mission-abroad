@@ -1,0 +1,32 @@
+{
+ "id": "nodeg-tokas",
+ "card_line": "Three paid months in Tokyo; video and media art are listed, so animated film work can apply as visual art.",
+ "programs": [
+  {
+   "institute": "Tokyo Arts and Space (TOKAS)",
+   "city": "Tokyo",
+   "course": "International Creator Residency Program",
+   "duration": "3 months",
+   "language": "English",
+   "tuition": "None",
+   "entry": "5+ years in visual arts, design or architecture; not a student",
+   "link": "https://tokyoartsandspace.jp/en/archive/application/2026/20260430-317.html",
+   "note": "The outline lists media art and video under visual arts; film and animation are not named",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits moving-image artists, since video and media art sit inside visual arts here. Animation needs to read as art practice rather than commercial work, and the five years of practice required is the real hurdle.",
+ "sources": [
+  {
+   "label": "TOKAS ICR 2027 open call",
+   "url": "https://tokyoartsandspace.jp/en/archive/application/2026/20260430-317.html"
+  },
+  {
+   "label": "ICR 2027 outline (PDF)",
+   "url": "https://www.tokyoartsandspace.jp/static/file/open%20call/Residency/2027/Outline_ICR2027.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Whether TOKAS counts animation as visual arts (not named)"
+ ]
+}

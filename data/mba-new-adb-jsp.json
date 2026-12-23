@@ -1,0 +1,160 @@
+{
+ "id": "mba-new-adb-jsp",
+ "name": "ADB-Japan Scholarship Program (ADB-JSP)",
+ "country": "Japan, Singapore, Thailand, Philippines and others",
+ "region_label": "Asia-Pacific",
+ "card_line": "Full tuition, stipend and flights for an MBA at Kyoto, IUJ, NUS, AIT or AIM; needs 2 years' work.",
+ "level": "Master's (1-2 years)",
+ "funding": "Fully funded",
+ "funding_note": "Funded by Japan through the Asian Development Bank; covers full tuition, a monthly allowance with housing, books, medical insurance and travel. Scholars must return home and work there.",
+ "stipend": "About ¥147,000 per month at Kyoto GSM; varies by institution",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Full tuition (Kyoto also covers application and admission fees)"
+  },
+  {
+   "item": "Monthly allowance",
+   "detail": "Subsistence including housing; about ¥147,000 per month at Kyoto GSM"
+  },
+  {
+   "item": "Books",
+   "detail": "Books and instructional materials"
+  },
+  {
+   "item": "Insurance",
+   "detail": "Medical insurance"
+  },
+  {
+   "item": "Travel",
+   "detail": "Travel expenses"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "Bachelor's with a 'superior academic record'; no percentage stated."
+  },
+  {
+   "item": "Work experience",
+   "detail": "At least two years of full-time professional work after the degree, at the time of application."
+  },
+  {
+   "item": "Language",
+   "detail": "Set by each institution (English-taught courses)."
+  },
+  {
+   "item": "Age",
+   "detail": "35 or younger at application (waivable only in exceptional cases)."
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required."
+  }
+ ],
+ "academic_min": "'Superior academic record' (no % stated)",
+ "above_70": null,
+ "cycle": {
+  "intake": "Varies (Kyoto April; IUJ, NUS and AIT August-September)",
+  "opens": "Unconfirmed",
+  "deadline": "Per institution: IUJ early January, NUS MBA 31 January (scholarship round), AIT 31 March",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Choose an approved business programme from ADB's institutions list.",
+  "Apply for admission to that programme and request the ADB-JSP forms from the institution.",
+  "Submit the scholarship application through the institution by its deadline.",
+  "The institution and ADB select scholars; you agree to return home and work there afterwards."
+ ],
+ "programs": [
+  {
+   "institute": "International University of Japan (Graduate School of International Management)",
+   "city": "Minamiuonuma, Niigata",
+   "course": "MBA / Digital Management",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "Covered",
+   "entry": "Unconfirmed",
+   "link": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions",
+   "note": "ADB lists a September intake with an early-January deadline.",
+   "photo_file": null
+  },
+  {
+   "institute": "Kyoto University (Graduate School of Management)",
+   "city": "Kyoto",
+   "course": "International MBA (i-MBA)",
+   "duration": "2 years, April intake",
+   "language": "English",
+   "tuition": "Covered (incl. application and admission fees)",
+   "entry": "i-MBA admission plus ADB-JSP rules; 2026 application window was 18 Aug – 5 Sep 2025",
+   "link": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf",
+   "note": "About ¥147,000 a month; must return home and work over two years.",
+   "photo_file": null
+  },
+  {
+   "institute": "National University of Singapore (NUS Business School)",
+   "city": "Singapore",
+   "course": "MBA",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "Covered",
+   "entry": "Unconfirmed",
+   "link": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions",
+   "note": "August intake; round 1 (31 Jan) is the scholarship-qualifying round.",
+   "photo_file": null
+  },
+  {
+   "institute": "Asian Institute of Technology (School of Management)",
+   "city": "Pathum Thani (near Bangkok)",
+   "course": "Business Administration / International Business",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "Covered",
+   "entry": "Unconfirmed",
+   "link": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions",
+   "note": "August intake, 31 March deadline.",
+   "photo_file": null
+  },
+  {
+   "institute": "Asian Institute of Management",
+   "city": "Manila",
+   "course": "International MBA",
+   "duration": "Unconfirmed",
+   "language": "English",
+   "tuition": "Covered",
+   "entry": "Unconfirmed",
+   "link": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions",
+   "note": "January intake, August deadline.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits professionals with two years of full-time work after their bachelor's who want a fully funded MBA; it is open to Indians with no fixed percentage and a generous age limit. A job that builds a development or business story strengthens the case, and scholars agree to return home afterwards.",
+ "sources": [
+  {
+   "label": "ADB-JSP overview",
+   "url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program"
+  },
+  {
+   "label": "ADB-JSP designated institutions",
+   "url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions"
+  },
+  {
+   "label": "Kyoto GSM ADB-JSP guideline 2026",
+   "url": "https://www.gsm.kyoto-u.ac.jp/en/wp-content/uploads/ADB-JSP-Application-guideline-for-2026.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Programme lengths and entry rules at IUJ, NUS, AIT and AIM",
+  "Stipend amounts outside Kyoto",
+  "Whether freelance work counts as full-time professional experience",
+  "2028 deadlines"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": [
+   "Jan",
+   0
+  ]
+ }
+}

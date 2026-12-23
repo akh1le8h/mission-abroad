@@ -1,0 +1,111 @@
+{
+ "id": "route-jp-engineer-humanities",
+ "tracks": [
+  "games",
+  "animation"
+ ],
+ "name": "Japan Engineer / Specialist in Humanities / International Services",
+ "country": "Japan",
+ "region_label": "Asia",
+ "kind": "Job + visa",
+ "card_line": "No degree? 10 years' relevant experience works, or 3 years for fields like design and product development.",
+ "level": "Full-time job",
+ "funding": "Paid",
+ "funding_note": "Employer pays salary, which must equal what a Japanese worker would get. Some studios add visa and relocation help.",
+ "stipend": "Equal to or above a Japanese worker's pay for the same job",
+ "covers": [
+  {
+   "item": "Salary",
+   "detail": "At Japanese market rate"
+  },
+  {
+   "item": "Visa",
+   "detail": "PlatinumGames: case by case; Keywords/Wizcorp: visa sponsorship and Japanese lessons"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "University degree in a related field, or a Japanese vocational college course"
+  },
+  {
+   "item": "Experience",
+   "detail": "10+ years' relevant experience instead of a degree; 3+ years for fields like translation, PR, advertising and product development"
+  },
+  {
+   "item": "Language",
+   "detail": "Not set by the visa; studios often want Japanese (PlatinumGames: N3, N2 preferred)"
+  },
+  {
+   "item": "Age",
+   "detail": "None stated"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Studios hire on portfolio/showreel"
+  }
+ ],
+ "academic_min": "No degree needed with enough experience",
+ "above_70": false,
+ "cycle": {
+  "intake": "Year-round",
+  "opens": "Year-round",
+  "deadline": "None (apply to jobs)",
+  "status": "Year-round"
+ },
+ "how_to_apply": [
+  "Build years of documented work (10 years, or 3 for some fields)",
+  "Get a job offer; the employer usually applies for your Certificate of Eligibility",
+  "Learn Japanese: most studios expect it"
+ ],
+ "programs": [
+  {
+   "institute": "PlatinumGames",
+   "city": "Osaka",
+   "course": "Game dev roles",
+   "duration": "Permanent",
+   "language": "Japanese",
+   "tuition": "Paid job",
+   "entry": "Portfolio; JLPT N3+ advised",
+   "link": "https://www.platinumgames.com/official-blog/jobs/faqs",
+   "note": "Visa and relocation support case by case; no remote work",
+   "photo_file": null
+  },
+  {
+   "institute": "Wizcorp (Keywords Studios)",
+   "city": "Tokyo",
+   "course": "Experienced engineers and tech artists",
+   "duration": "Permanent",
+   "language": "English",
+   "tuition": "Paid job",
+   "entry": "Experience",
+   "link": "https://www.keywordsstudios.com/en/keywords-studios-relocate-to-apac",
+   "note": "Visa sponsorship and Japanese lessons",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits experienced professionals planning long term: without a degree, ten years of experience is the default bar, and Japanese is often expected. It is a long-term path, not a near-term one.",
+ "sources": [
+  {
+   "label": "Study in Japan (JASSO): Work visa requirements",
+   "url": "https://www.studyinjapan.go.jp/en/job/employment/general-info/status.html"
+  },
+  {
+   "label": "PlatinumGames jobs FAQ",
+   "url": "https://www.platinumgames.com/official-blog/jobs/faqs"
+  },
+  {
+   "label": "Keywords Studios: Relocate to APAC",
+   "url": "https://www.keywordsstudios.com/en/keywords-studios-relocate-to-apac"
+  }
+ ],
+ "unconfirmed": [
+  "Whether game design or animation counts under the 3-year rule (read only on JASSO, not the law text)"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": null,
+  "rolling": true
+ }
+}

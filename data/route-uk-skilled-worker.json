@@ -1,0 +1,129 @@
+{
+ "id": "route-uk-skilled-worker",
+ "tracks": [
+  "games",
+  "animation"
+ ],
+ "name": "UK Skilled Worker visa",
+ "country": "United Kingdom",
+ "region_label": "Europe",
+ "kind": "Job + visa",
+ "card_line": "A UK studio with a sponsor licence hires you; the visa rules ask for a job offer and salary, not a degree.",
+ "level": "Full-time job",
+ "funding": "Paid",
+ "funding_note": "The employer pays your salary. Visa fees and the healthcare surcharge are normally the worker's unless the employer agrees to cover them.",
+ "stipend": "At least £41,700 a year or the job's going rate, whichever is higher (£33,400 floor if you're under 26)",
+ "covers": [
+  {
+   "item": "Salary",
+   "detail": "Full salary from the sponsoring studio"
+  },
+  {
+   "item": "Visa",
+   "detail": "Studio issues the Certificate of Sponsorship; fees and healthcare surcharge are usually yours"
+  },
+  {
+   "item": "Relocation",
+   "detail": "Depends on the studio"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Degree",
+   "detail": "Not listed among the visa requirements on gov.uk"
+  },
+  {
+   "item": "Experience",
+   "detail": "None set by the visa; studios decide"
+  },
+  {
+   "item": "Language",
+   "detail": "Must speak, read, write and understand English (usually proved)"
+  },
+  {
+   "item": "Age",
+   "detail": "Under 26 can be paid 70% of the going rate, minimum £33,400"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Studios hire on portfolio/showreel"
+  }
+ ],
+ "academic_min": "No degree needed",
+ "above_70": false,
+ "cycle": {
+  "intake": "Year-round",
+  "opens": "Year-round",
+  "deadline": "None (apply to jobs)",
+  "status": "Year-round"
+ },
+ "how_to_apply": [
+  "Apply to UK studios that hold a sponsor licence; check each job ad says it can sponsor",
+  "Games design/programming roles sit under code 2134 (going rate £54,700; £40,000 lower rate)",
+  "Multimedia animators sit under code 2142 (going rate £33,400; £26,200 lower rate); hand-drawn animators (3411) are medium skilled and only eligible if on a shortage list",
+  "After the offer, the studio assigns a Certificate of Sponsorship and you apply online"
+ ],
+ "programs": [
+  {
+   "institute": "Sumo Digital",
+   "city": "Sheffield and other UK studios",
+   "course": "Game dev roles",
+   "duration": "Permanent",
+   "language": "English",
+   "tuition": "Paid job",
+   "entry": "Portfolio",
+   "link": "https://sumo-digital.com/careers?page=4",
+   "note": "Careers page offers relocation packages; visa sponsorship not stated",
+   "photo_file": null
+  },
+  {
+   "institute": "Cinesite",
+   "city": "London",
+   "course": "Animation and VFX roles",
+   "duration": "Permanent/contract",
+   "language": "English",
+   "tuition": "Paid job",
+   "entry": "Showreel",
+   "link": "https://cinesite.com/?p=4534",
+   "note": "FAQ says applicants needing a visa can apply, but not all jobs are eligible and most need a degree or several years' experience",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits developers and artists with shipped titles and a few years in industry. The visa doesn't ask for a degree, but junior roles checked at Frontier and Framestore said no sponsorship, and the £41,700 floor is high for a first job.",
+ "sources": [
+  {
+   "label": "gov.uk: Skilled Worker, your job and salary",
+   "url": "https://www.gov.uk/skilled-worker-visa/your-job"
+  },
+  {
+   "label": "gov.uk: When you can be paid less",
+   "url": "https://www.gov.uk/skilled-worker-visa/when-you-can-be-paid-less"
+  },
+  {
+   "label": "gov.uk: Going rates by occupation code",
+   "url": "https://www.gov.uk/government/publications/skilled-worker-visa-going-rates-for-eligible-occupations/skilled-worker-visa-going-rates-for-eligible-occupation-codes"
+  },
+  {
+   "label": "gov.uk: Eligible occupations",
+   "url": "https://www.gov.uk/government/publications/skilled-worker-visa-eligible-occupations/skilled-worker-visa-eligible-occupations-and-codes"
+  },
+  {
+   "label": "Frontier Graduate Game Designer ad (no sponsorship)",
+   "url": "https://jobs.eu.lever.co/frontier/2fcf39b2-d961-419a-8fc4-4500a29c9d56"
+  },
+  {
+   "label": "Framestore Vis Dev Artist ad (no visas)",
+   "url": "https://framestore.recruitee.com/o/vis-dev-artist"
+  }
+ ],
+ "unconfirmed": [
+  "Visa application fee and healthcare surcharge amounts (not read)",
+  "Whether Sumo Digital sponsors visas"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": null,
+  "rolling": true
+ }
+}

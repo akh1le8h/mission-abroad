@@ -1,0 +1,67 @@
+{
+ "id": "goi-ies",
+ "card_line": "€10,000 plus a fee waiver for a one-year psychology MSc in Ireland.",
+ "programs": [
+  {
+   "institute": "University of Limerick",
+   "city": "Limerick, Ireland",
+   "course": "MSc Psychological Science",
+   "duration": "1 year full-time",
+   "language": "English (UL English competency certificate; scores on a separate page)",
+   "tuition": "Unconfirmed",
+   "entry": "Bachelor's with at least a 2:2, in psychology; related fields such as sociology or economics with strong research methods may be considered. Interview possible. Starts September.",
+   "link": "https://www.ul.ie/study/postgraduate/psychological-science-msc-psychology/entry-requirements",
+   "note": "Research and applied skills; a route into research or a PhD.",
+   "photo_file": "Tierney Building, University of Limerick, May 2018.jpg"
+  },
+  {
+   "institute": "University of Limerick (Kemmy Business School)",
+   "city": "Limerick, Ireland",
+   "course": "MSc Work and Organisational Psychology",
+   "duration": "1 year full-time (2 years part-time; only full-time gets a study visa)",
+   "language": "English (UL English competency certificate)",
+   "tuition": "Unconfirmed",
+   "entry": "Ideally a 2:1 in psychology, HR or business (a 2:2 with 3+ years' work preferred); the Psychology title needs a degree accredited by the Psychological Society of Ireland or an international equivalent. Interview possible.",
+   "link": "https://www.ul.ie/study/postgraduate/work-and-organisational-psychology/work-and-organisational-behaviour-msc/entry-requirements",
+   "note": "Non-psychology graduates can take the Work and Organisational Behaviour title instead.",
+   "photo_file": "Tierney Building, University of Limerick, May 2018.jpg"
+  },
+  {
+   "institute": "Trinity College Dublin",
+   "city": "Dublin, Ireland",
+   "course": "MSc Applied Psychology",
+   "duration": "1 year full-time",
+   "language": "English (Trinity Band B)",
+   "tuition": "Unconfirmed",
+   "entry": "At least a 2.1 honours degree in psychology that gives eligibility for graduate registration with the Psychological Society of Ireland or an overseas equivalent. Closing date 31 March 2027 for September 2027.",
+   "link": "https://www.tcd.ie/courses/postgraduate/courses/applied-psychology-msc/",
+   "note": "Optional modules in health, organisational and clinical psychology; choose the non-clinical ones.",
+   "photo_file": "Front Square of Trinity College Dublin.jpg"
+  }
+ ],
+ "fit": "Suits psychology graduates with an offer in hand: GOI-IES has no grade floor and UL's Psychological Science MSc takes a 2:2. Trinity and UL's work psychology course want a 2:1 and a degree recognised by the Irish psychology body, which an Indian BA may not meet. The 2026 call closed in March.",
+ "sources": [
+  {
+   "label": "UL – Psychological Science MSc entry requirements",
+   "url": "https://www.ul.ie/study/postgraduate/psychological-science-msc-psychology/entry-requirements"
+  },
+  {
+   "label": "UL – Work and Organisational Psychology MSc entry requirements",
+   "url": "https://www.ul.ie/study/postgraduate/work-and-organisational-psychology/work-and-organisational-behaviour-msc/entry-requirements"
+  },
+  {
+   "label": "Trinity College Dublin – Applied Psychology MSc",
+   "url": "https://www.tcd.ie/courses/postgraduate/courses/applied-psychology-msc/"
+  },
+  {
+   "label": "DCU – Work & Organisational Psychology (part-time only, no study visa)",
+   "url": "https://business.dcu.ie/course/work-and-organisational-psychology-behaviour/"
+  }
+ ],
+ "unconfirmed": [
+  "Non-EU tuition fees for all three courses",
+  "Indian percentage equivalents for 2:1 and 2:2 at UL and Trinity",
+  "Whether an Indian psychology BA meets the PSI-equivalence rule",
+  "UL 2027 application deadline"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "extra-csc-china",
+ "card_line": "Full Chinese government award for an English-taught psychology or applied-psychology Master's.",
+ "programs": [
+  {
+   "institute": "Tsinghua University – Department of Psychological and Cognitive Sciences",
+   "city": "Beijing, China",
+   "course": "International Master of Applied Psychology (IMAP)",
+   "duration": "2 years (extendable to 3)",
+   "language": "English (all classes); GRE/TOEFL not required",
+   "tuition": "RMB 74,000 a year (2020 page; waived under a full CSC award if the programme takes CSC students)",
+   "entry": "Online application and document review, then interview. Aimed at product managers, designers, AI/ergonomics practitioners and graduate students in psychology, information science or design.",
+   "link": "https://www.pcs.tsinghua.edu.cn/xlxen/info/1037/1764.htm",
+   "note": "Human factors and user-experience psychology. Page last updated 2020.",
+   "photo_file": null
+  },
+  {
+   "institute": "Northeast Normal University – School of Psychology",
+   "city": "Changchun, China",
+   "course": "Master's Degree Program for International Students in Psychology (Applied, Basic, or Developmental and Educational Psychology)",
+   "duration": "3 years (2 minimum, 5 maximum)",
+   "language": "English-taught programme for international students",
+   "tuition": "Unconfirmed",
+   "entry": "Entry requirements not stated; graduation needs 32 credits, a defended thesis and an innovation output such as an indexed journal paper.",
+   "link": "https://iso.nenu.edu.cn/info/1057/2174.htm",
+   "note": "Degree awarded is a Master's in Education.",
+   "photo_file": null
+  },
+  {
+   "institute": "Central China Normal University – School of Psychology",
+   "city": "Wuhan, China",
+   "course": "International MSc in Psychology",
+   "duration": "2–3 years",
+   "language": "English (courses listed for international MSc students)",
+   "tuition": "Unconfirmed",
+   "entry": "Entry requirements not stated on the curriculum page (published 2018).",
+   "link": "https://psych.ccnu.edu.cn/info/1094/3329.htm",
+   "note": "Courses include cross-cultural psychology and statistics.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits psychology graduates with a UX or human-factors interest; Tsinghua's IMAP is the clearest fit. CSC sets no percentage and covers tuition, housing and a monthly stipend. Confirm with each university that its English psychology programme takes CSC students in 2027, since the pages found are dated.",
+ "sources": [
+  {
+   "label": "Tsinghua – International Master of Applied Psychology",
+   "url": "https://www.pcs.tsinghua.edu.cn/xlxen/info/1037/1764.htm"
+  },
+  {
+   "label": "Northeast Normal University – Psychology master's for international students",
+   "url": "https://iso.nenu.edu.cn/info/1057/2174.htm"
+  },
+  {
+   "label": "CCNU – International MSc in Psychology curriculum",
+   "url": "https://psych.ccnu.edu.cn/info/1094/3329.htm"
+  }
+ ],
+ "unconfirmed": [
+  "Whether each programme accepts CSC scholars for 2027",
+  "Current tuition, deadlines and entry rules at all three",
+  "NENU and CCNU English-language requirements",
+  "Campus photos for all three"
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "animexp-taw-pair",
+ "name": "PAIR Residency, The Animation Workshop (VIA University College)",
+ "country": "Denmark",
+ "region_label": "Europe",
+ "kind": "Residency",
+ "card_line": "3–4 months in Viborg for artists working in animation: DKK 25,000 stipend, an apartment and travel support.",
+ "level": "Professional residency (no degree)",
+ "funding": "Paid",
+ "funding_note": "Stipend for living and project costs, the TAW residency apartment, studio space at PLASTIC Collective, and support for travel expenses during the residency.",
+ "stipend": "DKK 25,000 (about €3,300) for the whole stay",
+ "covers": [
+  {
+   "item": "Stipend",
+   "detail": "DKK 25,000 for living and project costs"
+  },
+  {
+   "item": "Housing",
+   "detail": "One-room TAW residency apartment, The Cuckoo's Nest"
+  },
+  {
+   "item": "Travel",
+   "detail": "Support for travel expenses during the residency; amount not stated"
+  },
+  {
+   "item": "Studio",
+   "detail": "Studio space at PLASTIC Collective"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "None stated"
+  },
+  {
+   "item": "Work experience",
+   "detail": "Aimed at established visual artists working with animation"
+  },
+  {
+   "item": "Language",
+   "detail": "Not stated"
+  },
+  {
+   "item": "Age",
+   "detail": "None stated"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not listed; calls are announced on TAW's social channels"
+  }
+ ],
+ "academic_min": "None stated",
+ "above_70": null,
+ "cycle": {
+  "intake": "Unconfirmed",
+  "opens": "Unconfirmed",
+  "deadline": "Unconfirmed",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Follow The Animation Workshop's LinkedIn and Facebook for the next PAIR call",
+  "Each call sets its own rules, which may limit age or nationality",
+  "Prepare a digital art project that uses animation"
+ ],
+ "programs": [
+  {
+   "institute": "The Animation Workshop – VIA University College, with PLASTIC Collective",
+   "city": "Viborg",
+   "course": "PAIR Residency",
+   "duration": "3–4 months",
+   "language": "Not stated",
+   "tuition": "None",
+   "entry": "Established artist with an animation-based project",
+   "link": "https://animationworkshop.via.dk/animation-residency/professional-residencies/pair-residency",
+   "note": "TAW's other paid residencies (UNESCO, VFX) are for established or Nordic artists",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits established animation artists who want paid time at one of Europe's best-known animation schools; no degree is asked. The nationality rule is set per call and no call is open, so treat it as a later-stage goal.",
+ "sources": [
+  {
+   "label": "TAW: PAIR residency",
+   "url": "https://animationworkshop.via.dk/animation-residency/professional-residencies/pair-residency"
+  },
+  {
+   "label": "TAW: Professional residencies",
+   "url": "https://animationworkshop.via.dk/animation-residency/professional-residencies"
+  }
+ ],
+ "unconfirmed": [
+  "Whether Indian citizens are eligible (each call sets its own nationality rule)",
+  "Next call dates",
+  "Whether international flights are covered"
+ ],
+ "plan": {
+  "start": "Sep",
+  "open": null,
+  "close": null
+ }
+}

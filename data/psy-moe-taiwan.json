@@ -1,0 +1,63 @@
+{
+ "id": "moe-taiwan",
+ "card_line": "Taiwan stipend and tuition help for English-taught learning sciences or educational psychology.",
+ "programs": [
+  {
+   "institute": "National Tsing Hua University (NTHU) – Institute of Learning Sciences and Technologies",
+   "city": "Hsinchu, Taiwan",
+   "course": "Master's in Learning Sciences and Technologies",
+   "duration": "Unconfirmed",
+   "language": "English-taught (enough English courses to meet graduation requirements)",
+   "tuition": "Unconfirmed",
+   "entry": "Admission rules are on NTHU's international applicant pages; not read. About 24 master's students admitted a year.",
+   "link": "https://apply.nthu.edu.tw/en/department/123-learning-sciences-and-technologies",
+   "note": "Mixes education, psychology and technology: digital learning, HCI, VR/AR, games.",
+   "photo_file": null
+  },
+  {
+   "institute": "National Sun Yat-sen University (NSYSU) – International Graduate Program of Education and Human Development",
+   "city": "Kaohsiung, Taiwan",
+   "course": "M.A. in Education and Human Development (Educational Psychology; Human and Organizational Learning; Psychometrics)",
+   "duration": "Unconfirmed",
+   "language": "English (all courses, per the programme brochure)",
+   "tuition": "NT$53,760 per semester (2019 brochure; check current fee)",
+   "entry": "Online application with documents; fall intake applications ran 15 January – 31 March in the 2019 brochure. Degree and grade requirements not stated.",
+   "link": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/12/中山大學IGPEHD摺頁DM設計_28112019EH.pdf",
+   "note": "Brochure dates from 2019; confirm the programme still runs on NSYSU's own site.",
+   "photo_file": "NSYSU MS04.JPG"
+  },
+  {
+   "institute": "National Central University (NCU) – Graduate Institute of Cognitive Neuroscience",
+   "city": "Taoyuan, Taiwan",
+   "course": "Master's programme in Cognitive Neuroscience",
+   "duration": "Unconfirmed",
+   "language": "Unconfirmed (the institute site has an EMI section)",
+   "tuition": "Unconfirmed",
+   "entry": "International students apply through NCU's Office of International Affairs; background requirements not stated.",
+   "link": "https://icn.ncu.edu.tw/en-6-detail.php?id=4",
+   "note": "Brain and cognition research; check that enough courses are in English.",
+   "photo_file": null
+  }
+ ],
+ "fit": "Suits psychology graduates willing to check details course by course. MOE Taiwan sets no percentage, only an 'excellent record', and its English route needs IELTS 6.0. Few psychology Master's in Taiwan are taught in English; NTHU's learning sciences course is the clearest fit.",
+ "sources": [
+  {
+   "label": "NTHU – Institute of Learning Sciences and Technologies",
+   "url": "https://apply.nthu.edu.tw/en/department/123-learning-sciences-and-technologies"
+  },
+  {
+   "label": "NSYSU – IGPEHD brochure (2019)",
+   "url": "https://www.its.ac.id/international/wp-content/uploads/sites/66/2019/12/中山大學IGPEHD摺頁DM設計_28112019EH.pdf"
+  },
+  {
+   "label": "NCU – Institute of Cognitive Neuroscience programmes",
+   "url": "https://icn.ncu.edu.tw/en-6-detail.php?id=4"
+  }
+ ],
+ "unconfirmed": [
+  "Durations and entry requirements for all three",
+  "Whether NSYSU IGPEHD still admits master's students and its current fee and dates",
+  "Language of instruction at NCU's cognitive neuroscience master's",
+  "NTHU and NCU campus photos"
+ ]
+}

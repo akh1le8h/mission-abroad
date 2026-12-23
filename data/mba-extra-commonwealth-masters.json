@@ -1,0 +1,70 @@
+{
+ "id": "extra-commonwealth-masters",
+ "card_line": "No MBAs, but a UK MSc in entrepreneurship or innovation fits its 'innovation and entrepreneurship' theme.",
+ "programs": [
+  {
+   "institute": "University of York",
+   "city": "York",
+   "course": "MSc Entrepreneurship and Innovation",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "£32,900 (international, 2027/28)",
+   "entry": "2:2 degree or equivalent; IELTS 6.5 (6.0 each)",
+   "link": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-entrepreneurship-and-innovation/",
+   "note": "Lowest entry bar of the three.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Manchester (Alliance Manchester Business School)",
+   "city": "Manchester",
+   "course": "MSc Innovation Management and Entrepreneurship",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "£33,600 (international, Sept 2027)",
+   "entry": "First or 2:1 (60% average) or overseas equivalent; class rank and institution also weighed",
+   "link": "https://www.alliancembs.manchester.ac.uk/study/masters/msc-innovation-management-and-entrepreneurship/",
+   "note": "Fee may rise up to 7% a year.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Edinburgh (Business School)",
+   "city": "Edinburgh",
+   "course": "MSc Entrepreneurship and Innovation",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "Unconfirmed (deposit £2,500)",
+   "entry": "UK first or 2:1 in any discipline; IELTS 7.0 (6.0 each); experience helps but isn't required",
+   "link": "https://study.ed.ac.uk/programmes/postgraduate-taught/897-entrepreneurship-and-innovation",
+   "note": "Highest English bar.",
+   "photo_file": "Old College, University of Edinburgh (24923171570).jpg"
+  }
+ ],
+ "fit": "Suits entrepreneurial graduates whose plan shows impact in India, since the CSC excludes MBAs but entrepreneurship MSc courses match its innovation theme. The hurdles are the 2:1 rule (or a 2:2 plus a postgraduate qualification) and India's nomination step.",
+ "sources": [
+  {
+   "label": "CSC: Commonwealth Master's Scholarships (MBA exclusion)",
+   "url": "https://cscuk.fcdo.gov.uk/masters"
+  },
+  {
+   "label": "CSC development themes",
+   "url": "https://cscuk.fcdo.gov.uk/csc-development-themes"
+  },
+  {
+   "label": "York MSc Entrepreneurship and Innovation",
+   "url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-entrepreneurship-and-innovation/"
+  },
+  {
+   "label": "Manchester MSc Innovation Management and Entrepreneurship",
+   "url": "https://www.alliancembs.manchester.ac.uk/study/masters/msc-innovation-management-and-entrepreneurship/"
+  },
+  {
+   "label": "Edinburgh MSc Entrepreneurship and Innovation",
+   "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/897-entrepreneurship-and-innovation"
+  }
+ ],
+ "unconfirmed": [
+  "Whether India's nominator accepts business courses",
+  "Edinburgh 2027 fee",
+  "Indian percentage equal to a 2:1 under CSC rules"
+ ]
+}

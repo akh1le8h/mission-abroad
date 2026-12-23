@@ -1,0 +1,67 @@
+{
+ "id": "stipendium-hungaricum",
+ "card_line": "Tuition-free English MA/MSc in cognitive, social-organisational or HR psychology in Hungary.",
+ "programs": [
+  {
+   "institute": "University of Pécs, Faculty of Humanities and Social Sciences",
+   "city": "Pécs, Hungary",
+   "course": "MA Psychology (Cognitive Psychology, or Social and Organizational Psychology specialisation)",
+   "duration": "4 semesters (120 ECTS)",
+   "language": "English (minimum level not stated on the listing)",
+   "tuition": "Waived for Stipendium Hungaricum holders",
+   "entry": "BA/BSc in Psychology (180 credits); CV, motivation letter (3,000–3,500 characters), research proposal (4,000–6,000 characters), transcripts, medical certificate; entrance exam in person or on MS Teams.",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/1708",
+   "note": "A third specialisation, Counselling and School Psychology, is also offered.",
+   "photo_file": "Hungary Pecs 2005 June 076University.jpg"
+  },
+  {
+   "institute": "Eötvös Loránd University (ELTE), Faculty of Education and Psychology",
+   "city": "Budapest, Hungary",
+   "course": "MSc Computational and Cognitive Neuroscience",
+   "duration": "4 semesters (120 ECTS)",
+   "language": "English (IELTS 6.5, Cambridge B2 or TOEFL iBT 79–93; English-taught bachelor's also counts)",
+   "tuition": "Waived for Stipendium Hungaricum holders",
+   "entry": "Psychology bachelor's fully accepted (also computing, biology, philosophy); other degrees need about 12 ECTS across maths/statistics, informatics, logic, linguistics or physiology. Motivation letter and an English reference work up to 15 pages.",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/570",
+   "note": "Cognitive science with modelling; good for research or tech-side careers.",
+   "photo_file": "ELTE, Lágymányosi Campus.jpg"
+  },
+  {
+   "institute": "Eötvös Loránd University (ELTE), Faculty of Education and Psychology",
+   "city": "Budapest, Hungary",
+   "course": "MA Human Resource Counselling",
+   "duration": "4 semesters (120 ECTS)",
+   "language": "English (C1 oral and written)",
+   "tuition": "Waived for Stipendium Hungaricum holders",
+   "entry": "Psychology, education, special education or sociology bachelor's fully accepted; other degrees conditionally with 15 credits in listed social-science fields. Oral entrance exam (at least 10/20 on English communication).",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/405",
+   "note": "Workplace and career counselling, close to organisational psychology.",
+   "photo_file": "ELTE, Lágymányosi Campus.jpg"
+  }
+ ],
+ "fit": "Suits psychology graduates without top marks, since Hungary sets no grade floor, though India's UGC nomination has asked for 60%. Pécs needs a psychology BA and a research proposal; ELTE's neuroscience MSc is open to wider backgrounds. The stipend is small, so budget for living costs.",
+ "sources": [
+  {
+   "label": "Stipendium Hungaricum – Pécs MA Psychology",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/1708"
+  },
+  {
+   "label": "Stipendium Hungaricum – ELTE MSc Computational and Cognitive Neuroscience",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/570"
+  },
+  {
+   "label": "Stipendium Hungaricum – ELTE MA Human Resource Counselling",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/405"
+  },
+  {
+   "label": "ELTE – Psychology MA (clinical and counselling specialisations only)",
+   "url": "https://www.elte.hu/en/psychology-ma"
+  }
+ ],
+ "unconfirmed": [
+  "Whether each listing is open to Indian citizens in the 2027/28 call (check the SH annex)",
+  "Pécs minimum English score",
+  "Entrance exam dates for 2027",
+  "ELTE photo shows the Lágymányos campus, not the Faculty of Education and Psychology building"
+ ]
+}

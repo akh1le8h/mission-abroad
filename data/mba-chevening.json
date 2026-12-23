@@ -1,0 +1,83 @@
+{
+ "id": "chevening",
+ "card_line": "Funds a one-year UK MSc Management; MBAs are capped at £22,000 tuition, so you pay any excess.",
+ "programs": [
+  {
+   "institute": "Lancaster University (Management School)",
+   "city": "Lancaster",
+   "course": "MSc Management",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "£30,900 (international, 2027 entry)",
+   "entry": "2:2 honours degree in any subject, marks consistently 2:2 or higher; professional experience considered below that; IELTS 6.5 (6.0 each); no more than 2 years' managerial experience",
+   "link": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/management-msc/",
+   "note": "Pre-experience course: built for recent graduates.",
+   "photo_file": "Lancaster University House 2022.jpg"
+  },
+  {
+   "institute": "Durham University Business School",
+   "city": "Durham",
+   "course": "MSc Management",
+   "duration": "1 year full-time",
+   "language": "English",
+   "tuition": "£34,500 (international, 2027 entry)",
+   "entry": "UK first or 2:1 equivalent; for India, a 3-, 4- or 5-year bachelor's from an approved university with 55%-65% depending on institution",
+   "link": "https://dur.ac.uk/business/courses/management-n2p109/",
+   "note": "Only course here that states an Indian percentage; applications open 1 October.",
+   "photo_file": null
+  },
+  {
+   "institute": "University of Leeds (Business School)",
+   "city": "Leeds",
+   "course": "MSc Management",
+   "duration": "12 months full-time",
+   "language": "English",
+   "tuition": "£33,700 (international, 2027 entry)",
+   "entry": "2:1 honours in any subject (Indian equivalent not stated); IELTS 6.5 (6.0 each)",
+   "link": "https://courses.leeds.ac.uk/A078/management_msc",
+   "note": "Includes a 2-week online consultancy project on a live company brief.",
+   "photo_file": "Parkinson Building, University of Leeds.jpg"
+  },
+  {
+   "institute": "Loughborough University (Business School)",
+   "city": "Loughborough",
+   "course": "Full-Time MBA",
+   "duration": "1 year (or 2 years with self-sourced internship)",
+   "language": "English",
+   "tuition": "£34,000 (international, 2027-28)",
+   "entry": "2:2 honours or equivalent (or chartered-institute membership / DMS) plus at least 3 years' management or professional experience",
+   "link": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/",
+   "note": "Above Chevening's £22,000 MBA cap: about £12,000 would be yours to pay. Chevening courses must be 9-12 months, so only the 1-year route fits.",
+   "photo_file": "Loughborough University Library Loughborough University Library (3351378228).jpg"
+  }
+ ],
+ "fit": "Suits graduates with two years of work after a degree finished at least two years before the deadline. An MSc Management fits better than an MBA here: the courses need no experience and there is no fee cap. Recent graduates should plan for a later round.",
+ "sources": [
+  {
+   "label": "Chevening: choosing a UK course (MBA cap, course length)",
+   "url": "https://chevening.org/resource-hub/guidance/courses/"
+  },
+  {
+   "label": "Lancaster MSc Management",
+   "url": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/management-msc/"
+  },
+  {
+   "label": "Durham MSc Management",
+   "url": "https://dur.ac.uk/business/courses/management-n2p109/"
+  },
+  {
+   "label": "Leeds MSc Management",
+   "url": "https://courses.leeds.ac.uk/A078/management_msc"
+  },
+  {
+   "label": "Loughborough Full-Time MBA",
+   "url": "https://lboro.ac.uk/study/postgraduate/masters-degrees/a-z/full-time-mba/"
+  }
+ ],
+ "unconfirmed": [
+  "Whether each course appears in Chevening's course finder for 2028",
+  "Indian percentage equivalents for Lancaster (2:2) and Leeds (2:1)",
+  "Durham English requirement (not shown on page read)",
+  "2028 entry fees (only 2027 published)"
+ ]
+}

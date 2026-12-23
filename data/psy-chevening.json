@@ -1,0 +1,83 @@
+{
+ "id": "chevening",
+ "card_line": "Covers a one-year UK MSc in organisational, social or cognitive psychology after two years' work.",
+ "programs": [
+  {
+   "institute": "London School of Economics and Political Science (LSE)",
+   "city": "London, UK",
+   "course": "MSc Organisational and Social Psychology",
+   "duration": "12 months full-time",
+   "language": "English (LSE 'Higher' English requirement)",
+   "tuition": "Unconfirmed (overseas fee not read; Home fee £30,400 for 2027/28)",
+   "entry": "Upper second-class (2:1) degree or equivalent; no specific subject required, but a considered interest in the field. Rolling applications; starts 27 September 2027.",
+   "link": "https://www.lse.ac.uk/study-at-lse/graduate/msc-organisational-and-social-psychology",
+   "note": "Work, organisations and group behaviour from a social-psychology angle; non-clinical.",
+   "photo_file": "LSE Old Building Entrance, Houghton Street.jpg"
+  },
+  {
+   "institute": "University College London (UCL)",
+   "city": "London, UK",
+   "course": "MSc Cognitive and Decision Sciences",
+   "duration": "1 year full-time",
+   "language": "English (UCL Level 2)",
+   "tuition": "£40,800 a year (overseas, 2027/28)",
+   "entry": "Normally a 2:1 or overseas equivalent (UCL lists 60%, or CGPA 7.5/10, for Indian degrees, depending on the institution); any subject, psychology common. Visa applicants apply by 22 March 2027.",
+   "link": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cognitive-and-decision-sciences-msc",
+   "note": "Judgement, decision-making and cognition; suits behavioural-science and UX research careers.",
+   "photo_file": "Wilkins Building 1, UCL, London - Diliff.jpg"
+  },
+  {
+   "institute": "University College London (UCL)",
+   "city": "London, UK",
+   "course": "MSc Social Cognition: Research and Applications",
+   "duration": "1 year full-time",
+   "language": "English (UCL Level 2)",
+   "tuition": "£40,800 a year (overseas, 2027/28)",
+   "entry": "Minimum 2:1 or overseas equivalent (a 2:2 may be considered with relevant professional experience); usually psychology, education, social sciences or related. Visa applicants apply 19 Oct 2026 – 25 Jun 2027.",
+   "link": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/social-cognition-research-and-applications-msc",
+   "note": "How people understand others, applied to education, health and social settings.",
+   "photo_file": "Wilkins Building 1, UCL, London - Diliff.jpg"
+  },
+  {
+   "institute": "Loughborough University",
+   "city": "Loughborough, UK",
+   "course": "MSc Work and Organisational Psychology",
+   "duration": "1 year full-time",
+   "language": "English (university minimum; scores not stated on the course page)",
+   "tuition": "£27,000 a year (international, 2027-28)",
+   "entry": "2:2 (55%) in any discipline plus numerical proficiency; BPS Graduate Basis for Chartered Membership is not needed for entry, only for the chartered route. Starts September 2027.",
+   "link": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/a-z/work-organisational-psychology/",
+   "note": "Occupational psychology: selection, wellbeing at work, organisational change.",
+   "photo_file": "Loughborough University Library Loughborough University Library (3351378228).jpg"
+  }
+ ],
+ "fit": "Suits graduates with two years of work after their degree, as Chevening requires. These MSc courses accept a 2:1 or even a 2:2, and UCL treats about 60% from an Indian degree as a 2:1. Loughborough and UCL's decision-science course take non-psychology degrees too. Apply to three courses.",
+ "sources": [
+  {
+   "label": "LSE – MSc Organisational and Social Psychology",
+   "url": "https://www.lse.ac.uk/study-at-lse/graduate/msc-organisational-and-social-psychology"
+  },
+  {
+   "label": "UCL – Cognitive and Decision Sciences MSc",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cognitive-and-decision-sciences-msc"
+  },
+  {
+   "label": "UCL – Social Cognition: Research and Applications MSc",
+   "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/social-cognition-research-and-applications-msc"
+  },
+  {
+   "label": "UCL – India entry equivalents",
+   "url": "https://www.ucl.ac.uk/digital-presence-services/webapps/www/international-country-information.php?country=India"
+  },
+  {
+   "label": "Loughborough – Work and Organisational Psychology MSc",
+   "url": "https://www.lboro.ac.uk/study/postgraduate/masters-degrees/a-z/work-organisational-psychology/"
+  }
+ ],
+ "unconfirmed": [
+  "LSE overseas tuition fee for 2027/28",
+  "LSE and Loughborough English test scores",
+  "Indian percentage equivalents at LSE and Loughborough",
+  "Course pages are for 2027 entry; 2028 entry details not yet published"
+ ]
+}
