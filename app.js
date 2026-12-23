@@ -100,8 +100,8 @@
     const bg = `--c1:${c[0] || "#3a35e0"};--c2:${c[c.length - 1] || "#111318"}`;
     const ph = p && p.photo;
     const ov = cls === "cover" || cls === "banner" ? overlay(s) : "";
-    if (!ph || !safeUrl(ph.src)) return `<figure class="ph noimg ${cls}" style="${bg}"><span>${esc(initials(p ? p.institute : s.short))}</span>${ov}</figure>`;
-    return `<figure class="ph ${cls}" style="${bg}"><span>${esc(initials(p.institute))}</span>
+    if (!ph || !safeUrl(ph.src)) return `<figure class="ph noimg ${cls}" style="${bg}"><span class="ini">${esc(initials(p ? p.institute : s.short))}</span>${ov}</figure>`;
+    return `<figure class="ph ${cls}" style="${bg}"><span class="ini">${esc(initials(p.institute))}</span>
       <img src="${safeUrl(ph.src)}" alt="${esc(p.institute)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()">
       ${ov}${cls !== "banner" && cls !== "campus" ? "" : `<a class="credit" href="${safeUrl(ph.page)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>`}</figure>`;
   };
@@ -150,7 +150,7 @@
       <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
       <h3>${esc(s.short)}</h3>
       <p>${esc(s.card_line)}</p>
-      <div class="card-tags">${s.kind ? `<span class="pill kind">${esc(s.kind)}</span>` : ""}<span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${s.plan && s.plan.flag ? `<span class="pill flag" title="${esc(windowFor(s, year).rule)}">${esc(s.plan.flag)}</span>` : ""}${tLabel ? `<span class="pill track">${esc(tLabel)}</span>` : ""}</div>
+      <div class="card-tags">${s.kind ? `<span class="pill kind">${esc(s.kind)}</span>` : ""}${pctFlag(s)}${s.plan && s.plan.flag ? `<span class="pill flag" title="${esc(windowFor(s, year).rule)}">${esc(s.plan.flag)}</span>` : ""}${tLabel ? `<span class="pill track">${esc(tLabel)}</span>` : ""}</div>
       <ul class="facts">
         <li title="Stipend" aria-label="Stipend">${icon.money}<span>${val(short(s.stipend, 96))}</span></li>
         <li title="Deadline" aria-label="Deadline">${icon.cal}<span>${deadlineText(s)}</span></li>
@@ -206,7 +206,8 @@
   function groupsHTML() {
     const pass = (FILTERS.find((f) => f[0] === filter) || FILTERS[0])[2];
     const closeOf = (s) => { const c = windowFor(s, year).close; return c ? c.date : new Date(9e15); };
-    const order = (a, b) => (statusOf(a).rank === 4) - (statusOf(b).rank === 4) || closeOf(a) - closeOf(b);
+    const fund = (x) => ({ "Fully Funded": 0, "Partially Funded": 1 })[x.badge] ?? 2;
+    const order = (a, b) => fund(a) - fund(b) || (statusOf(a).rank === 4) - (statusOf(b).rank === 4) || closeOf(a) - closeOf(b);
     let n = 0;
     return TR.groups.map((g) => {
       const list = g.items.filter(pass).sort(order);
