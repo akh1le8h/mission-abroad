@@ -152,7 +152,24 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Erasmus Mundus REPLAY",
   "deadline_iso": "2027-01-08",
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Sep",
+   "open": [
+    "Oct",
+    -1
+   ],
+   "close": [
+    "Jan",
+    0
+   ],
+   "known": {
+    "2027": [
+     "2026-10-07",
+     "2027-01-08"
+    ]
+   }
+  }
  },
  {
   "id": "stipendium-hungaricum",
@@ -318,7 +335,25 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Stipendium Hungaricum",
   "deadline_iso": "2027-01-15",
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Sep",
+   "open": [
+    "Dec",
+    -1
+   ],
+   "close": [
+    "Jan",
+    0
+   ],
+   "known": {
+    "2027": [
+     "2026-12-14",
+     "2027-01-15"
+    ]
+   },
+   "rule": "Bachelor's degree in hand by 1 Aug {Y}. UGC asks for 60%."
+  }
  },
  {
   "id": "chevening",
@@ -525,7 +560,26 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Chevening",
   "deadline_iso": null,
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Sep",
+   "open": [
+    "Aug",
+    -1
+   ],
+   "close": [
+    "Oct",
+    -1
+   ],
+   "known": {
+    "2027": [
+     "2026-08-04",
+     "2026-10-06"
+    ]
+   },
+   "rule": "2,800 hours of work after your degree, done by Oct {Y-1}.",
+   "flag": "Work rule"
+  }
  },
  {
   "id": "italy-dsu",
@@ -708,7 +762,20 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Italy Regional DSU",
   "deadline_iso": null,
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Sep",
+   "open": [
+    "Jul",
+    0
+   ],
+   "close": [
+    "Sep",
+    0
+   ],
+   "rule": "Regional calls come out each summer; dates differ by region.",
+   "known": {}
+  }
  },
  {
   "id": "daad-design",
@@ -901,7 +968,20 @@ window.SCHOLARSHIPS = [
   ],
   "short": "DAAD Arts & Design",
   "deadline_iso": null,
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Oct",
+   "open": [
+    "Jun",
+    -1
+   ],
+   "close": [
+    "Nov",
+    -1
+   ],
+   "rule": "Work samples due by 10 Jan {Y}. Arts degree no older than 6 years.",
+   "known": {}
+  }
  },
  {
   "id": "goi-ies",
@@ -1094,7 +1174,16 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Government of Ireland IES",
   "deadline_iso": null,
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Sep",
+   "open": null,
+   "close": [
+    "Mar",
+    0
+   ],
+   "known": {}
+  }
  },
  {
   "id": "charpak",
@@ -1267,7 +1356,17 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Charpak Master's",
   "deadline_iso": null,
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Sep",
+   "open": null,
+   "close": [
+    "Feb",
+    0
+   ],
+   "rule": "Age 30 or under when applying.",
+   "known": {}
+  }
  },
  {
   "id": "moe-taiwan",
@@ -1433,7 +1532,19 @@ window.SCHOLARSHIPS = [
   ],
   "short": "MOE Taiwan",
   "deadline_iso": null,
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Sep",
+   "open": [
+    "Feb",
+    0
+   ],
+   "close": [
+    "Mar",
+    0
+   ],
+   "known": {}
+  }
  },
  {
   "id": "inlaks",
@@ -1610,7 +1721,17 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Inlaks Shivdasani",
   "deadline_iso": null,
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Sep",
+   "open": null,
+   "close": [
+    "Mar",
+    0
+   ],
+   "rule": "University offer needed before applying. 2026 round: born on or after 1 Jan 1996.",
+   "known": {}
+  }
  },
  {
   "id": "mext",
@@ -1779,7 +1900,17 @@ window.SCHOLARSHIPS = [
   ],
   "short": "MEXT Research Student",
   "deadline_iso": null,
-  "group": "pick"
+  "group": "pick",
+  "plan": {
+   "start": "Apr",
+   "open": null,
+   "close": [
+    "May",
+    -1
+   ],
+   "rule": "Embassy round runs about a year before the April or October start.",
+   "known": {}
+  }
  },
  {
   "id": "reanima",
@@ -1920,7 +2051,21 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Erasmus Mundus RE:ANIMA",
   "deadline_iso": "2027-01-27",
-  "group": "extra"
+  "group": "extra",
+  "plan": {
+   "start": "Sep",
+   "open": null,
+   "close": [
+    "Jan",
+    0
+   ],
+   "known": {
+    "2027": [
+     null,
+     "2027-01-27"
+    ]
+   }
+  }
  },
  {
   "id": "digicrea",
@@ -2056,7 +2201,24 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Erasmus Mundus DigiCrea",
   "deadline_iso": "2027-02-17",
-  "group": "extra"
+  "group": "extra",
+  "plan": {
+   "start": "Sep",
+   "open": [
+    "Nov",
+    -1
+   ],
+   "close": [
+    "Feb",
+    0
+   ],
+   "known": {
+    "2027": [
+     "2026-11-16",
+     "2027-02-17"
+    ]
+   }
+  }
  },
  {
   "id": "mext-stc",
@@ -2192,7 +2354,20 @@ window.SCHOLARSHIPS = [
   ],
   "short": "MEXT Specialized Training College",
   "deadline_iso": null,
-  "group": "extra"
+  "group": "extra",
+  "plan": {
+   "start": "Apr",
+   "open": [
+    "Apr",
+    -1
+   ],
+   "close": [
+    "May",
+    -1
+   ],
+   "rule": "Age limit moves each round (2027 round: born on or after 2 Apr 2002).",
+   "known": {}
+  }
  },
  {
   "id": "csc-china",
@@ -2330,7 +2505,20 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Chinese Government Scholarship",
   "deadline_iso": null,
-  "group": "extra"
+  "group": "extra",
+  "plan": {
+   "start": "Sep",
+   "open": [
+    "Oct",
+    -1
+   ],
+   "close": [
+    "Apr",
+    0
+   ],
+   "rule": "Each university runs its own round; some close by Dec {Y-1}.",
+   "known": {}
+  }
  },
  {
   "id": "brunei-bdgs",
@@ -2461,7 +2649,20 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Brunei Darussalam Government",
   "deadline_iso": null,
-  "group": "extra"
+  "group": "extra",
+  "plan": {
+   "start": "Aug",
+   "open": [
+    "Dec",
+    -1
+   ],
+   "close": [
+    "Feb",
+    0
+   ],
+   "rule": "Under 25 on 1 Jul {Y} for a bachelor's, under 35 for a Master's.",
+   "known": {}
+  }
  },
  {
   "id": "commonwealth-masters",
@@ -2580,6 +2781,20 @@ window.SCHOLARSHIPS = [
   ],
   "short": "Commonwealth Master's",
   "deadline_iso": null,
-  "group": "extra"
+  "group": "extra",
+  "plan": {
+   "start": "Sep",
+   "open": null,
+   "close": [
+    "Oct",
+    -1
+   ],
+   "known": {
+    "2027": [
+     null,
+     "2026-10-20"
+    ]
+   }
+  }
  }
 ];

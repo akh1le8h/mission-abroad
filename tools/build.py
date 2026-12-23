@@ -24,6 +24,30 @@ EXTRAS = [
     ("extra-brunei-bdgs", "Brunei Darussalam Government", None),
     ("extra-commonwealth-masters", "Commonwealth Master's", None),
 ]
+
+# Application windows for a chosen start year Y. open/close = (month, year offset from Y).
+# "known" holds dates read on official pages; every other year is shown as expected from past rounds.
+PLANS = {
+    "erasmus-replay": dict(start="Sep", open=("Oct", -1), close=("Jan", 0), known={2027: ("2026-10-07", "2027-01-08")}),
+    "stipendium-hungaricum": dict(start="Sep", open=("Dec", -1), close=("Jan", 0), known={2027: ("2026-12-14", "2027-01-15")},
+                                  rule="Bachelor's degree in hand by 1 Aug {Y}. UGC asks for 60%."),
+    "chevening": dict(start="Sep", open=("Aug", -1), close=("Oct", -1), known={2027: ("2026-08-04", "2026-10-06")},
+                      rule="2,800 hours of work after your degree, done by Oct {Y-1}.", flag="Work rule"),
+    "italy-dsu": dict(start="Sep", open=("Jul", 0), close=("Sep", 0), rule="Regional calls come out each summer; dates differ by region."),
+    "daad-design": dict(start="Oct", open=("Jun", -1), close=("Nov", -1), rule="Work samples due by 10 Jan {Y}. Arts degree no older than 6 years."),
+    "goi-ies": dict(start="Sep", open=None, close=("Mar", 0)),
+    "charpak": dict(start="Sep", open=None, close=("Feb", 0), rule="Age 30 or under when applying."),
+    "moe-taiwan": dict(start="Sep", open=("Feb", 0), close=("Mar", 0)),
+    "inlaks": dict(start="Sep", open=None, close=("Mar", 0), rule="University offer needed before applying. 2026 round: born on or after 1 Jan 1996."),
+    "mext": dict(start="Apr", open=None, close=("May", -1), rule="Embassy round runs about a year before the April or October start."),
+    "extra-reanima": dict(start="Sep", open=None, close=("Jan", 0), known={2027: (None, "2027-01-27")}),
+    "extra-digicrea": dict(start="Sep", open=("Nov", -1), close=("Feb", 0), known={2027: ("2026-11-16", "2027-02-17")}),
+    "extra-mext-stc": dict(start="Apr", open=("Apr", -1), close=("May", -1), rule="Age limit moves each round (2027 round: born on or after 2 Apr 2002)."),
+    "extra-csc-china": dict(start="Sep", open=("Oct", -1), close=("Apr", 0), rule="Each university runs its own round; some close by Dec {Y-1}."),
+    "extra-brunei-bdgs": dict(start="Aug", open=("Dec", -1), close=("Feb", 0), rule="Under 25 on 1 Jul {Y} for a bachelor's, under 35 for a Master's."),
+    "extra-commonwealth-masters": dict(start="Sep", open=None, close=("Oct", -1), known={2027: (None, "2026-10-20")}),
+}
+
 # Corrections made after review.
 PATCH = {
     "italy-dsu": {"cycle": {"status": "Unconfirmed"}},
@@ -39,6 +63,9 @@ def load(stem, short, iso, group):
     d["short"] = short
     d["deadline_iso"] = iso
     d["group"] = group
+    pl = dict(PLANS[stem])
+    pl["known"] = {str(k): v for k, v in pl.get("known", {}).items()}
+    d["plan"] = pl
     return d
 
 items = [load(s, n, i, "pick") for s, n, i in PICKS] + [load(s, n, i, "extra") for s, n, i in EXTRAS]

@@ -35,14 +35,40 @@
   const fmtDate = (iso) =>
     new Date(iso + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
 
+  // ---------- target year ----------
+  const YEAR_KEY = "sch-year-v1";
+  const YEARS = [2027, 2028, 2029, 2030];
+  let year = Number((() => { try { return localStorage.getItem(YEAR_KEY); } catch (e) { return null; } })()) || 2028;
+  if (!YEARS.includes(year)) year = 2028;
+  const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const parseIso = (iso) => { const [y, m, d] = iso.split("-").map(Number); return new Date(y, m - 1, d); };
+  const fill = (t, Y) => String(t || "").replace(/\{Y-1\}/g, Y - 1).replace(/\{Y\}/g, Y);
+
+  // Application window for a start year: {open, close: {date, label, exact}}
+  function windowFor(s, Y) {
+    const p = s.plan || {};
+    const k = (p.known || {})[String(Y)];
+    const mk = (pair, edge) => {
+      if (!pair) return null;
+      const m = MON.indexOf(pair[0]), y = Y + pair[1];
+      const date = edge === "end" ? new Date(y, m + 1, 0) : new Date(y, m, 1);
+      return { date, label: `~${pair[0]} ${y}`, exact: false };
+    };
+    const ex = (iso) => iso ? { date: parseIso(iso), label: fmtDate(iso), exact: true, iso } : null;
+    const open = k && k[0] ? ex(k[0]) : mk(p.open, "start");
+    const close = k && k[1] ? ex(k[1]) : mk(p.close, "end");
+    return { open, close, start: `${p.start || ""} ${Y}`, rule: fill(p.rule, Y), flag: p.flag || "" };
+  }
+
   const statusOf = (s) => {
-    const left = daysLeft(s.deadline_iso);
-    if (left != null && left < 0) return { cls: "closed", text: "Closed" };
-    const st = (s.cycle && s.cycle.status) || "";
-    if (/open now/i.test(st)) return { cls: "open", text: "Open now" };
-    if (/opens soon/i.test(st)) return { cls: "soon", text: "Opens soon" };
-    if (/closed/i.test(st)) return { cls: "closed", text: "Closed this round" };
-    return { cls: "unk", text: "Dates unconfirmed" };
+    const w = windowFor(s, year), now = today();
+    if (!w.close) return { cls: "unk", text: "Dates unconfirmed", rank: 3 };
+    if (w.close.date < now) return { cls: "closed", text: "Missed", rank: 4 };
+    if (!w.open) return { cls: "soon", text: "Closes " + w.close.label, rank: 2 };
+    if (w.open.date <= now) {
+      return w.close.exact ? { cls: "open", text: "Open now", rank: 0 } : { cls: "soon", text: "Open around now", rank: 1 };
+    }
+    return { cls: "soon", text: "Opens " + w.open.label, rank: 2 };
   };
   const fundCls = (f) => (/fully/i.test(f) ? "full" : /mostly/i.test(f) ? "mostly" : "partly");
 
@@ -59,9 +85,13 @@
   };
 
   const deadlineText = (s) => {
-    const left = daysLeft(s.deadline_iso);
-    if (left != null && left >= 0) return `<span class="v">${esc(fmtDate(s.deadline_iso))}</span> · ${left === 0 ? "today" : left + " days"}`;
-    return val(s.cycle && s.cycle.deadline);
+    const c = windowFor(s, year).close;
+    if (!c) return val("Unconfirmed");
+    if (c.exact) {
+      const left = daysLeft(c.iso);
+      return `<span class="v">${esc(c.label)}</span>${left >= 0 ? " · " + (left === 0 ? "today" : left + " days") : ""}`;
+    }
+    return `<span class="approx">${esc(c.label)}</span>`;
   };
   const short = (t, n) => { t = String(t || ""); return t.length > n ? t.slice(0, n - 1).replace(/[\s,;(]+\S*$/, "") + "…" : t; };
 
@@ -78,14 +108,14 @@
     const st = statusOf(s);
     const t = track[s.id];
     const tLabel = t ? (TRACK.find((x) => x[0] === t) || [])[1] : "";
-    return `<a class="card" href="#/${esc(s.id)}" style="animation-delay:${i * 70}ms">
+    return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(s.id)}" style="animation-delay:${i * 70}ms">
       <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
       <h3>${esc(s.short)}</h3>
       <p>${esc(s.card_line)}</p>
-      <div class="card-tags"><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${tLabel ? `<span class="pill track">${esc(tLabel)}</span>` : ""}</div>
+      <div class="card-tags"><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${s.plan && s.plan.flag ? `<span class="pill flag" title="${esc(windowFor(s, year).rule)}">${esc(s.plan.flag)}</span>` : ""}${tLabel ? `<span class="pill track">${esc(tLabel)}</span>` : ""}</div>
       <ul class="facts">
         <li title="Stipend" aria-label="Stipend">${icon.money}<span>${val(short(s.stipend, 70))}</span></li>
-        <li title="Deadline" aria-label="Deadline">${icon.cal}<span>${s.deadline_iso ? deadlineText(s) : val(short(s.cycle && s.cycle.deadline, 70))}</span></li>
+        <li title="Deadline" aria-label="Deadline">${icon.cal}<span>${deadlineText(s)}</span></li>
         <li title="Academic minimum" aria-label="Academic minimum">${icon.cap}<span>${val(short(s.academic_min, 70))}</span></li>
       </ul>
     </a>`;
@@ -94,18 +124,25 @@
   function renderHome() {
     document.title = "Game Design Scholarships";
     const pass = (FILTERS.find((f) => f[0] === filter) || FILTERS[0])[2];
-    const upcoming = DATA.filter((s) => { const l = daysLeft(s.deadline_iso); return l != null && l >= 0; })
-      .sort((a, b) => daysLeft(a.deadline_iso) - daysLeft(b.deadline_iso));
-    const picks = DATA.filter((s) => s.group === "pick" && pass(s));
-    const extras = DATA.filter((s) => s.group === "extra" && pass(s));
+    const now = today();
+    const closeOf = (s) => { const c = windowFor(s, year).close; return c ? c.date : new Date(9e15); };
+    const upcoming = DATA.filter((s) => { const c = windowFor(s, year).close; return c && c.date >= now; })
+      .sort((a, b) => closeOf(a) - closeOf(b)).slice(0, 8);
+    const order = (a, b) => (statusOf(a).rank === 4) - (statusOf(b).rank === 4) || closeOf(a) - closeOf(b);
+    const picks = DATA.filter((s) => s.group === "pick" && pass(s)).sort(order);
+    const extras = DATA.filter((s) => s.group === "extra" && pass(s)).sort(order);
     let n = 0;
     const grid = (list) => list.length ? `<div class="grid">${list.map((s) => card(s, n++)).join("")}</div>` : `<p class="empty">—</p>`;
 
     app.innerHTML = `<div class="wrap">
-      <div class="home-head"><h1>Game design, abroad, funded.</h1><span class="count">${DATA.length} scholarships</span></div>
+      <div class="home-head"><h1>Game design, abroad, funded.</h1>${yearPicker()}</div>
       ${upcoming.length ? `<div class="deadlines">${upcoming.map((s) => {
-        const l = daysLeft(s.deadline_iso);
-        return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(s.id)}"><div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(fmtDate(s.deadline_iso))}</div></div></a>`;
+        const c = windowFor(s, year).close;
+        if (c.exact) {
+          const l = daysLeft(c.iso);
+          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(s.id)}"><div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
+        }
+        return `<a class="dl approx-tile" href="#/${esc(s.id)}"><div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
       }).join("")}</div>` : ""}
       <div class="filters" role="group" aria-label="Filter">${FILTERS.map(([k, label, fn]) =>
         `<button class="chip" data-f="${k}" aria-pressed="${filter === k}">${label}<span class="n">${DATA.filter(fn).length}</span></button>`).join("")}</div>
@@ -116,6 +153,20 @@
 
     app.querySelectorAll(".chip").forEach((b) =>
       b.addEventListener("click", () => { filter = b.dataset.f; renderHome(); }));
+    wireYears();
+  }
+
+  function yearPicker() {
+    return `<div class="seg years" role="group" aria-label="Start year">${YEARS.map((y) =>
+      `<button data-y="${y}" aria-pressed="${y === year}">${y}</button>`).join("")}</div>`;
+  }
+  function wireYears() {
+    app.querySelectorAll(".years button").forEach((b) =>
+      b.addEventListener("click", () => {
+        year = Number(b.dataset.y);
+        try { localStorage.setItem(YEAR_KEY, String(year)); } catch (e) {}
+        const y = window.scrollY; route(); window.scrollTo(0, y);
+      }));
   }
 
   // ---------- detail ----------
@@ -140,26 +191,27 @@
   function renderDetail(s) {
     document.title = s.short + " · Game Design Scholarships";
     const st = statusOf(s);
-    const left = daysLeft(s.deadline_iso);
+    const w = windowFor(s, year);
+    const left = w.close && w.close.exact ? daysLeft(w.close.iso) : null;
     const c = s.cycle || {};
     const t = track[s.id] || "";
 
     app.innerHTML = `<div class="wrap">
-      <a class="back" href="#/">${icon.back}All scholarships</a>
+      <div class="d-top"><a class="back" href="#/">${icon.back}All scholarships</a>${yearPicker()}</div>
       <header class="d-head">
         <span class="region">${esc(s.region_label || s.country)} · ${esc(s.level)}</span>
         <h1>${esc(s.name)}</h1>
         <p class="lead">${esc(s.card_line)}</p>
-        <div class="tags"><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}</div>
+        <div class="tags"><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${w.flag ? `<span class="pill flag">${esc(w.flag)}</span>` : ""}</div>
       </header>
 
       <div class="kpis">
         <div class="kpi"><span class="k">Deadline</span>${left != null && left >= 0
-          ? `<span class="v big">${left} days</span><span class="v">${esc(fmtDate(s.deadline_iso))}</span>`
-          : `<span class="v">${val(c.deadline)}</span>`}</div>
+          ? `<span class="v big">${left} days</span><span class="v">${esc(w.close.label)}</span>`
+          : w.close ? `<span class="v ${w.close.exact ? "" : "approx"}">${esc(w.close.label)}</span>` : `<span class="v">${val("Unconfirmed")}</span>`}</div>
         <div class="kpi"><span class="k">Stipend</span><span class="v">${val(s.stipend)}</span></div>
         <div class="kpi"><span class="k">Academic minimum</span><span class="v">${val(s.academic_min)}</span></div>
-        <div class="kpi"><span class="k">Intake</span><span class="v">${val(c.intake)}</span></div>
+        <div class="kpi"><span class="k">Start</span><span class="v">${esc(w.start)}</span></div>
       </div>
 
       <div class="seg" role="group" aria-label="My progress">${TRACK.map(([k, label]) =>
@@ -174,7 +226,13 @@
         </div>
         <aside class="side">
           ${s.fit ? `<div class="panel fit"><h2>For you</h2><p>${esc(s.fit)}</p></div>` : ""}
-          <div class="panel"><h2>This round</h2><div class="cyc">
+          <div class="panel"><h2>For a ${year} start</h2><div class="cyc">
+            <div><span class="k">Opens</span><span class="v ${w.open && !w.open.exact ? "approx" : ""}">${w.open ? esc(w.open.label) : val("Unconfirmed")}</span></div>
+            <div><span class="k">Closes</span><span class="v ${w.close && !w.close.exact ? "approx" : ""}">${w.close ? esc(w.close.label) : val("Unconfirmed")}</span></div>
+            ${w.rule ? `<div><span class="k">Check</span><span class="v">${esc(w.rule)}</span></div>` : ""}
+          </div></div>
+          <div class="panel"><h2>Latest official round</h2><div class="cyc">
+            <div><span class="k">Start</span><span class="v">${val(c.intake)}</span></div>
             <div><span class="k">Opens</span><span class="v">${val(c.opens)}</span></div>
             <div><span class="k">Closes</span><span class="v">${val(c.deadline)}</span></div>
           </div></div>
@@ -188,11 +246,12 @@
       </div>
     </div>`;
 
-    app.querySelectorAll(".seg button").forEach((b) =>
+    wireYears();
+    app.querySelectorAll(".seg button[data-s]").forEach((b) =>
       b.addEventListener("click", () => {
         if (b.dataset.s) track[s.id] = b.dataset.s; else delete track[s.id];
         saveTrack(track);
-        app.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        app.querySelectorAll(".seg button[data-s]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
       }));
   }
 
