@@ -408,3 +408,11 @@ body { background: radial-gradient(1200px 600px at 85% -10%, #eceafe 0%, transpa
 .ph > .badge svg { width: 11px; height: 11px; }
 .ph.banner > .badge { top: 16px; right: 16px; height: 27px; font-size: .78rem; padding: 0 10px 0 8px; border-radius: 5px; }
 .ph.banner > .flag { width: 36px; }
+
+/* flag chip (top left) and funding chip (top right): same size */
+.ph > .flagchip { position: absolute; top: 10px; left: 10px; z-index: 3; display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 7px 0 5px; border-radius: 6px; background: rgba(255, 255, 255, .94); color: var(--ink); font-size: .68rem; font-weight: 700; letter-spacing: .03em; box-shadow: 0 0 0 1px rgba(0,0,0,.08), 0 2px 6px rgba(0,0,0,.2); }
+.ph > .flagchip img { position: static; display: block; width: 16px; height: 12px; object-fit: cover; border-radius: 2px; transform: none !important; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }
+.ph > .badge { top: 10px; right: 10px; z-index: 3; height: 22px; border-radius: 6px; }
+.ph.banner > .flagchip { top: 16px; left: 16px; height: 28px; font-size: .78rem; padding: 0 9px 0 7px; }
+.ph.banner > .flagchip img { width: 20px; height: 15px; }
+.ph.banner > .badge { height: 28px; border-radius: 7px; }

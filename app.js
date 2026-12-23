@@ -93,7 +93,7 @@
   };
   const overlay = (s, withFlag) => {
     const b = BADGE[s.badge] || "b-part";
-    return `${withFlag !== false ? `<img class="flag" src="https://flagcdn.com/w80/${esc(s.flag || "un")}.png" alt="${esc(s.country || "")}" width="28" height="21" loading="lazy">` : ""}<span class="badge ${b}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${BICON[b]}</svg>${esc(s.badge || "")}</span>`;
+    return `${withFlag !== false ? `<span class="flagchip" title="${esc(s.country || "")}"><img src="https://flagcdn.com/w40/${esc(s.flag || "un")}.png" alt="" width="16" height="12">${esc((s.flag || "").toUpperCase())}</span>` : ""}<span class="badge ${b}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${BICON[b]}</svg>${esc(s.badge || "")}</span>`;
   };
   const photo = (s, p, cls) => {
     const c = (s.colors || []).filter((x) => /^#[0-9a-f]{6}$/i.test(x));
