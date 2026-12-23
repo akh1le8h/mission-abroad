@@ -169,7 +169,11 @@ window.SCHOLARSHIPS = [
      "2027-01-08"
     ]
    }
-  }
+  },
+  "colors": [
+   "#003399",
+   "#FFCC00"
+  ]
  },
  {
   "id": "stipendium-hungaricum",
@@ -353,7 +357,12 @@ window.SCHOLARSHIPS = [
     ]
    },
    "rule": "Bachelor's degree in hand by 1 Aug {Y}. UGC asks for 60%."
-  }
+  },
+  "colors": [
+   "#CE2939",
+   "#FFFFFF",
+   "#477050"
+  ]
  },
  {
   "id": "chevening",
@@ -579,7 +588,12 @@ window.SCHOLARSHIPS = [
    },
    "rule": "2,800 hours of work after your degree, done by Oct {Y-1}.",
    "flag": "Work rule"
-  }
+  },
+  "colors": [
+   "#012169",
+   "#FFFFFF",
+   "#C8102E"
+  ]
  },
  {
   "id": "italy-dsu",
@@ -775,7 +789,12 @@ window.SCHOLARSHIPS = [
    ],
    "rule": "Regional calls come out each summer; dates differ by region.",
    "known": {}
-  }
+  },
+  "colors": [
+   "#009246",
+   "#FFFFFF",
+   "#CE2B37"
+  ]
  },
  {
   "id": "daad-design",
@@ -981,7 +1000,12 @@ window.SCHOLARSHIPS = [
    ],
    "rule": "Work samples due by 10 Jan {Y}. Arts degree no older than 6 years.",
    "known": {}
-  }
+  },
+  "colors": [
+   "#000000",
+   "#DD0000",
+   "#FFCE00"
+  ]
  },
  {
   "id": "goi-ies",
@@ -1183,7 +1207,12 @@ window.SCHOLARSHIPS = [
     0
    ],
    "known": {}
-  }
+  },
+  "colors": [
+   "#169B62",
+   "#FFFFFF",
+   "#FF883E"
+  ]
  },
  {
   "id": "charpak",
@@ -1366,7 +1395,12 @@ window.SCHOLARSHIPS = [
    ],
    "rule": "Age 30 or under when applying.",
    "known": {}
-  }
+  },
+  "colors": [
+   "#0055A4",
+   "#FFFFFF",
+   "#EF4135"
+  ]
  },
  {
   "id": "moe-taiwan",
@@ -1544,7 +1578,11 @@ window.SCHOLARSHIPS = [
     0
    ],
    "known": {}
-  }
+  },
+  "colors": [
+   "#FE0000",
+   "#000095"
+  ]
  },
  {
   "id": "inlaks",
@@ -1731,7 +1769,12 @@ window.SCHOLARSHIPS = [
    ],
    "rule": "University offer needed before applying. 2026 round: born on or after 1 Jan 1996.",
    "known": {}
-  }
+  },
+  "colors": [
+   "#FF9933",
+   "#FFFFFF",
+   "#138808"
+  ]
  },
  {
   "id": "mext",
@@ -1910,7 +1953,11 @@ window.SCHOLARSHIPS = [
    ],
    "rule": "Embassy round runs about a year before the April or October start.",
    "known": {}
-  }
+  },
+  "colors": [
+   "#FFFFFF",
+   "#BC002D"
+  ]
  },
  {
   "id": "reanima",
@@ -2065,7 +2112,11 @@ window.SCHOLARSHIPS = [
      "2027-01-27"
     ]
    }
-  }
+  },
+  "colors": [
+   "#003399",
+   "#FFCC00"
+  ]
  },
  {
   "id": "digicrea",
@@ -2218,7 +2269,11 @@ window.SCHOLARSHIPS = [
      "2027-02-17"
     ]
    }
-  }
+  },
+  "colors": [
+   "#003399",
+   "#FFCC00"
+  ]
  },
  {
   "id": "mext-stc",
@@ -2367,7 +2422,11 @@ window.SCHOLARSHIPS = [
    ],
    "rule": "Age limit moves each round (2027 round: born on or after 2 Apr 2002).",
    "known": {}
-  }
+  },
+  "colors": [
+   "#FFFFFF",
+   "#BC002D"
+  ]
  },
  {
   "id": "csc-china",
@@ -2518,7 +2577,11 @@ window.SCHOLARSHIPS = [
    ],
    "rule": "Each university runs its own round; some close by Dec {Y-1}.",
    "known": {}
-  }
+  },
+  "colors": [
+   "#EE1C25",
+   "#FFDE00"
+  ]
  },
  {
   "id": "brunei-bdgs",
@@ -2662,7 +2725,12 @@ window.SCHOLARSHIPS = [
    ],
    "rule": "Under 25 on 1 Jul {Y} for a bachelor's, under 35 for a Master's.",
    "known": {}
-  }
+  },
+  "colors": [
+   "#F7E017",
+   "#FFFFFF",
+   "#000000"
+  ]
  },
  {
   "id": "commonwealth-masters",
@@ -2795,6 +2863,11 @@ window.SCHOLARSHIPS = [
      "2026-10-20"
     ]
    }
-  }
+  },
+  "colors": [
+   "#012169",
+   "#FFFFFF",
+   "#C8102E"
+  ]
  }
 ];
