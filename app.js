@@ -135,15 +135,17 @@
   let filter = "all";
   const FILTERS = [
     ["all", "All", () => true],
-    ["open", "Open now", (s) => statusOf(s).cls === "open"],
-    ["full", "Fully funded", (s) => /fully|paid/i.test(s.funding)],
+    ["open", "Open now", (s) => statusOf(s).cls === "open" || /^Open/.test(statusOf(s).text)],
+    ["full", "Fully funded", (s) => s.badge === "Fully Funded"],
+    ["paid", "Paid", (s) => s.badge === "Paid"],
+    ["part", "Partially funded", (s) => s.badge === "Partially Funded"],
   ];
 
   function card(s, i) {
     const st = statusOf(s);
     const t = track[tkey(s)];
     const tLabel = t ? (TRACK.find((x) => x[0] === t) || [])[1] : "";
-    return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}" style="animation-delay:${i * 70}ms">
+    return `<a class="card${st.cls === "closed" ? " missed" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}" style="animation-delay:${Math.min(i, 8) * 50}ms">
       ${photo(s, firstPhoto(s), "cover")}
       <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
       <h3>${esc(s.short)}</h3>
@@ -159,15 +161,10 @@
 
   function renderHome() {
     document.title = TR.title + " · Mission abroad";
-    const pass = (FILTERS.find((f) => f[0] === filter) || FILTERS[0])[2];
     const now = today();
     const closeOf = (s) => { const c = windowFor(s, year).close; return c ? c.date : new Date(9e15); };
     const upcoming = DATA.filter((s) => { const c = windowFor(s, year).close; return c && c.date >= now; })
       .sort((a, b) => closeOf(a) - closeOf(b)).slice(0, 8);
-    const order = (a, b) => (statusOf(a).rank === 4) - (statusOf(b).rank === 4) || closeOf(a) - closeOf(b);
-    const masters = TR.masters || [];
-    let n = 0;
-    const grid = (list) => list.length ? `<div class="grid">${list.map((s) => card(s, n++)).join("")}</div>` : `<p class="empty">—</p>`;
 
     app.innerHTML = `<div class="wrap">
       <section class="hero">
@@ -175,8 +172,8 @@
         <div class="hero-top"><h1><span class="h-icon">${ticon(TR.id, 34)}</span>${esc(TR.title)}</h1>${yearPicker()}</div>
         <dl class="stats">
           <div><dt>Options</dt><dd>${DATA.length}</dd></div>
-          <div><dt>Fully funded</dt><dd>${DATA.filter((s) => /fully|paid/i.test(s.funding)).length}</dd></div>
-          <div><dt>Open now</dt><dd>${DATA.filter((s) => statusOf(s).cls === "open").length}</dd></div>
+          <div><dt>Fully funded</dt><dd>${DATA.filter(FILTERS[2][2]).length}</dd></div>
+          <div><dt>Open now</dt><dd>${DATA.filter(FILTERS[1][2]).length}</dd></div>
           <div><dt>${TR.id === "general" ? "Routes" : "Programs"}</dt><dd>${TR.id === "general" ? TR.groups.length : DATA.reduce((n, s) => n + (s.programs || []).length, 0)}</dd></div>
         </dl>
       </section>
@@ -188,22 +185,48 @@
         }
         return `<a class="dl approx-tile" href="#/${esc(TR.id)}/${esc(s.id)}"><img class="dl-flag" src="https://flagcdn.com/w40/${esc(s.flag || "un")}.png" alt="" width="20" height="15" loading="lazy"><div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
       }).join("")}</div>` : ""}
-      <div class="filters" role="group" aria-label="Filter">${FILTERS.map(([k, label, fn]) =>
-        `<button class="chip" data-f="${k}" aria-pressed="${filter === k}">${label}<span class="n">${DATA.filter(fn).length}</span></button>`).join("")}</div>
-      ${TR.groups.map((g) => {
-        const list = g.items.filter(pass).sort(order);
-        const mx = g.title === "Experience & training" && masters.length ? `<div class="mx"><h3>Master's on experience, no bachelor's</h3>${masters.map((m) => {
-          const u = safeUrl(m.link);
-          return `<div class="mx-row"><div class="mx-name">${u ? `<a href="${u}" target="_blank" rel="noopener noreferrer">${esc(m.course)}</a>` : esc(m.course)}<span>${esc(m.institute)}</span></div><p>${val(m.rule)}</p><p class="mx-fund">${val(m.funding_without_degree)}</p></div>`;
-        }).join("")}</div>` : "";
-        return `<section class="group"><h2>${esc(g.title)} <span class="n">${list.length}</span></h2>${grid(list)}${mx}</section>`;
-      }).join("")}
+      <div class="filters" role="group" aria-label="Filter">${chipsHTML()}</div>
+      <div id="groups">${groupsHTML()}</div>
       <footer class="foot">Checked ${CHECKED} · ${esc(window.RATES_NOTE || "")}</footer>
     </div>`;
 
-    app.querySelectorAll(".chip").forEach((b) =>
-      b.addEventListener("click", () => { filter = b.dataset.f; renderHome(); }));
+    wireFilters();
     wireYears();
+  }
+
+  function activeFilters() {
+    const list = FILTERS.filter(([k, , fn]) => k === "all" || DATA.some(fn));
+    if (!list.some((f) => f[0] === filter)) filter = "all";
+    return list;
+  }
+  function chipsHTML() {
+    return activeFilters().map(([k, label, fn]) =>
+      `<button type="button" class="chip" data-f="${k}" aria-pressed="${filter === k}">${label}<span class="n">${DATA.filter(fn).length}</span></button>`).join("");
+  }
+  function groupsHTML() {
+    const pass = (FILTERS.find((f) => f[0] === filter) || FILTERS[0])[2];
+    const closeOf = (s) => { const c = windowFor(s, year).close; return c ? c.date : new Date(9e15); };
+    const order = (a, b) => (statusOf(a).rank === 4) - (statusOf(b).rank === 4) || closeOf(a) - closeOf(b);
+    let n = 0;
+    return TR.groups.map((g) => {
+      const list = g.items.filter(pass).sort(order);
+      if (!list.length && filter !== "all") return "";
+      const grid = list.length ? `<div class="grid">${list.map((s) => card(s, n++)).join("")}</div>` : `<p class="empty">—</p>`;
+      return `<section class="group"><h2>${esc(g.title)} <span class="n">${list.length}</span></h2>${grid}</section>`;
+    }).join("");
+  }
+  function wireFilters() {
+    const box = app.querySelector(".filters");
+    if (!box) return;
+    box.addEventListener("click", (e) => {
+      const b = e.target.closest(".chip");
+      if (!b || b.dataset.f === filter) return;
+      filter = b.dataset.f;
+      box.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b)));
+      const g = app.querySelector("#groups");
+      g.classList.add("still");
+      g.innerHTML = groupsHTML();
+    });
   }
 
   function yearPicker() {
@@ -343,7 +366,7 @@
         const lead = items.find((s) => (s.programs || []).some((p) => p.photo)) || items[0];
         const p = lead && (lead.programs || []).find((x) => x.photo);
         const full = items.filter((s) => /fully|paid/i.test(s.funding)).length;
-        return `<a class="track t-${esc(t.id)}" href="#/${esc(t.id)}" style="animation-delay:${i * 70}ms">
+        return `<a class="track t-${esc(t.id)}" href="#/${esc(t.id)}" style="animation-delay:${Math.min(i, 8) * 50}ms">
           ${lead ? photo(lead, p, "cover tile") : ""}
           <div class="track-body">
             <span class="track-icon">${ticon(t.id, 22)}</span>
