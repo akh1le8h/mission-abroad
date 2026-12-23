@@ -320,7 +320,7 @@ ANIM_DROP = ["Trinity College Dublin", "Politecnico di Torino", "Southern Taiwan
              "Hungarian University of Agricu"]
 UNVERIFIED = {"gen-at-whv", "route-animation-sans-frontieres", "animexp-taw-pair"}
 SELF_FUNDED = {"mx-nfts-games", "mx-nfts-animation", "mx-filmakademie", "mx-gobelins"}
-FLAG_FOR = {"inlaks": "in", "nodeg-delfina-india": "gb", "extra-commonwealth-masters": "gb", "gen-unv": "un",
+FLAG_FOR = {"inlaks": "gb", "nodeg-delfina-india": "gb", "extra-commonwealth-masters": "gb", "gen-unv": "un",
             "gen-oyw": "jp", "gen-asefyls": "eu", "erasmus-replay": "eu", "extra-reanima": "eu", "extra-digicrea": "eu",
             "mba-new-erasmus-mundus": "eu", "psy-new-spot": "eu", "psy-new-wopp": "eu", "mba-new-adb-jsp": "jp",
             "route-animation-sans-frontieres": "eu", "route-wigi-get-in-the-game": "us", "route-xsolla-scholarship": "us",

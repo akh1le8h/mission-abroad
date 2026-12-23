@@ -93,7 +93,7 @@
   };
   const overlay = (s, withFlag) => {
     const b = BADGE[s.badge] || "b-part";
-    return `${withFlag !== false ? `<span class="flagchip" title="${esc(s.country || "")}"><img src="https://flagcdn.com/w40/${esc(s.flag || "un")}.png" alt="" width="16" height="12">${esc((s.flag || "").toUpperCase())}</span>` : ""}<span class="badge ${b}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${BICON[b]}</svg>${esc(s.badge || "")}</span>`;
+    return `${withFlag !== false ? `<img class="flagchip" src="flags/${esc(s.flag || "un")}.svg" alt="${esc(s.country || "")}" title="${esc(s.country || "")}" width="28" height="21">` : ""}<span class="badge ${b}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${BICON[b]}</svg>${esc(s.badge || "")}</span>`;
   };
   const photo = (s, p, cls) => {
     const c = (s.colors || []).filter((x) => /^#[0-9a-f]{6}$/i.test(x));
@@ -181,9 +181,9 @@
         const c = windowFor(s, year).close;
         if (c.exact) {
           const l = daysLeft(c.iso);
-          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}"><img class="dl-flag" src="https://flagcdn.com/w40/${esc(s.flag || "un")}.png" alt="" width="20" height="15" loading="lazy"><div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
+          return `<a class="dl ${l <= 30 ? "soon" : ""}" href="#/${esc(TR.id)}/${esc(s.id)}"><img class="dl-flag" src="flags/${esc(s.flag || "un")}.svg" alt="" width="20" height="15" loading="lazy"><div class="days">${l}<small>days</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(c.label)}</div></div></a>`;
         }
-        return `<a class="dl approx-tile" href="#/${esc(TR.id)}/${esc(s.id)}"><img class="dl-flag" src="https://flagcdn.com/w40/${esc(s.flag || "un")}.png" alt="" width="20" height="15" loading="lazy"><div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
+        return `<a class="dl approx-tile" href="#/${esc(TR.id)}/${esc(s.id)}"><img class="dl-flag" src="flags/${esc(s.flag || "un")}.svg" alt="" width="20" height="15" loading="lazy"><div class="days">${MON[c.date.getMonth()]}<small>~${c.date.getFullYear()}</small></div><div><div class="dl-name">${esc(s.short)}</div><div class="dl-date">${esc(windowFor(s, year).open ? "from " + windowFor(s, year).open.label : c.label)}</div></div></a>`;
       }).join("")}</div>` : ""}
       <div class="filters" role="group" aria-label="Filter">${chipsHTML()}</div>
       <div id="groups">${groupsHTML()}</div>
