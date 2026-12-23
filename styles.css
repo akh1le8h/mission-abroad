@@ -398,3 +398,7 @@ body { background: radial-gradient(1200px 600px at 85% -10%, #eceafe 0%, transpa
 .card > .strip, .d-head > .strip { display: none; }
 .dl { padding-left: 18px; }
 .dl-flag { position: absolute; top: 10px; right: 10px; width: 20px; height: auto; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0,0,0,.1); }
+
+.gh { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; color: var(--ink-2); transition: background .15s ease, color .15s ease; }
+.gh:hover { background: var(--muted-soft); color: var(--ink); }
+#tracknav:empty + .gh { margin-left: auto; }
