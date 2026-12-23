@@ -62,6 +62,7 @@
 
   const statusOf = (s) => {
     const w = windowFor(s, year), now = today();
+    if (s.plan && s.plan.rolling) return { cls: "open", text: "Year-round", rank: 1 };
     if (!w.close) return { cls: "unk", text: "Dates unconfirmed", rank: 3 };
     if (w.close.date < now) return { cls: "closed", text: "Missed", rank: 4 };
     if (!w.open) return { cls: "soon", text: "Closes " + w.close.label, rank: 2 };
@@ -99,6 +100,7 @@
 
   const deadlineText = (s) => {
     const c = windowFor(s, year).close;
+    if (s.plan && s.plan.rolling) return `<span class="v">Year-round</span>`;
     if (!c) return val("Unconfirmed");
     if (c.exact) {
       const left = daysLeft(c.iso);
@@ -114,7 +116,6 @@
     ["all", "All", () => true],
     ["open", "Open now", (s) => statusOf(s).cls === "open"],
     ["full", "Fully funded", (s) => /fully/i.test(s.funding)],
-    ["mine", "My list", (s) => !!track[s.id]],
   ];
 
   function card(s, i) {
@@ -127,9 +128,9 @@
       <div class="card-top"><span class="region">${esc(s.region_label || s.country)}</span><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span></div>
       <h3>${esc(s.short)}</h3>
       <p>${esc(s.card_line)}</p>
-      <div class="card-tags"><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${s.plan && s.plan.flag ? `<span class="pill flag" title="${esc(windowFor(s, year).rule)}">${esc(s.plan.flag)}</span>` : ""}${tLabel ? `<span class="pill track">${esc(tLabel)}</span>` : ""}</div>
+      <div class="card-tags">${s.kind ? `<span class="pill kind">${esc(s.kind)}</span>` : ""}<span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${s.plan && s.plan.flag ? `<span class="pill flag" title="${esc(windowFor(s, year).rule)}">${esc(s.plan.flag)}</span>` : ""}${tLabel ? `<span class="pill track">${esc(tLabel)}</span>` : ""}</div>
       <ul class="facts">
-        <li title="Stipend" aria-label="Stipend">${icon.money}<span>${val(short(s.stipend, 70))}</span></li>
+        <li title="Stipend" aria-label="Stipend">${icon.money}<span>${val(short(s.stipend, 96))}</span></li>
         <li title="Deadline" aria-label="Deadline">${icon.cal}<span>${deadlineText(s)}</span></li>
         <li title="Academic minimum" aria-label="Academic minimum">${icon.cap}<span>${val(short(s.academic_min, 70))}</span></li>
       </ul>
@@ -146,6 +147,8 @@
     const order = (a, b) => (statusOf(a).rank === 4) - (statusOf(b).rank === 4) || closeOf(a) - closeOf(b);
     const picks = DATA.filter((s) => s.group === "pick" && pass(s)).sort(order);
     const extras = DATA.filter((s) => s.group === "extra" && pass(s)).sort(order);
+    const exp = DATA.filter((s) => s.group === "exp" && pass(s)).sort(order);
+    const masters = window.MASTERS_BY_EXPERIENCE || [];
     let n = 0;
     const grid = (list) => list.length ? `<div class="grid">${list.map((s) => card(s, n++)).join("")}</div>` : `<p class="empty">—</p>`;
 
@@ -170,8 +173,14 @@
       <div class="filters" role="group" aria-label="Filter">${FILTERS.map(([k, label, fn]) =>
         `<button class="chip" data-f="${k}" aria-pressed="${filter === k}">${label}<span class="n">${DATA.filter(fn).length}</span></button>`).join("")}</div>
       <section class="group"><h2>Focused <span class="n">${picks.length}</span></h2>${grid(picks)}</section>
+      <section class="group"><h2>Experience &amp; training <span class="n">${exp.length}</span></h2>${grid(exp)}
+        ${masters.length ? `<div class="mx"><h3>Master's on experience, no bachelor's</h3>${masters.map((m) => {
+          const u = safeUrl(m.link);
+          return `<div class="mx-row"><div class="mx-name">${u ? `<a href="${u}" target="_blank" rel="noopener noreferrer">${esc(m.course)}</a>` : esc(m.course)}<span>${esc(m.institute)}</span></div><p>${val(m.rule)}</p><p class="mx-fund">${val(m.funding_without_degree)}</p></div>`;
+        }).join("")}</div>` : ""}
+      </section>
       <section class="group"><h2>Also worth a look <span class="n">${extras.length}</span></h2>${grid(extras)}</section>
-      <footer class="foot">Checked ${CHECKED}</footer>
+      <footer class="foot">Checked ${CHECKED} · ${esc(window.RATES_NOTE || "")}</footer>
     </div>`;
 
     app.querySelectorAll(".chip").forEach((b) =>
@@ -232,7 +241,7 @@
         <span class="region">${esc(s.region_label || s.country)} · ${esc(s.level)}</span>
         <h1>${esc(s.name)}</h1>
         <p class="lead">${esc(s.card_line)}</p>
-        <div class="tags"><span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${w.flag ? `<span class="pill flag">${esc(w.flag)}</span>` : ""}</div>
+        <div class="tags">${s.kind ? `<span class="pill kind">${esc(s.kind)}</span>` : ""}<span class="pill ${st.cls}"><span class="dot"></span>${st.text}</span><span class="pill ${fundCls(s.funding)}">${esc(s.funding)}</span>${pctFlag(s)}${w.flag ? `<span class="pill flag">${esc(w.flag)}</span>` : ""}</div>
       </header>
 
       <div class="kpis">

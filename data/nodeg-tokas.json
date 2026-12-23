@@ -1,0 +1,108 @@
+{
+ "id": "nodeg-tokas",
+ "name": "TOKAS International Creator Residency",
+ "country": "Japan",
+ "region_label": "Tokyo, Japan",
+ "kind": "Residency",
+ "card_line": "Three months in Tokyo with airfare, a room, a daily allowance and a creative fee paid",
+ "level": "3-month residency",
+ "funding": "Fully funded",
+ "funding_note": "Airfare, living expenses, creative fee, single room and shared studio are covered. 20.42% Japanese income tax is deducted from the allowance and fee.",
+ "stipend": "JPY 4,200 per day living expenses plus JPY 300,000 creative fee",
+ "covers": [
+  {
+   "item": "Travel",
+   "detail": "Round-trip economy airfare from your nearest airport to Tokyo"
+  },
+  {
+   "item": "Living",
+   "detail": "JPY 4,200 per day"
+  },
+  {
+   "item": "Creative fee",
+   "detail": "JPY 300,000"
+  },
+  {
+   "item": "Housing",
+   "detail": "Single 25 m² room"
+  },
+  {
+   "item": "Workspace",
+   "detail": "Shared studio"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "No degree required; students are not eligible (PhD candidates excepted)"
+  },
+  {
+   "item": "Work experience",
+   "detail": "At least 5 years of experience in visual arts (including media art), design or architecture"
+  },
+  {
+   "item": "Language",
+   "detail": "Enough English to communicate with residents and staff"
+  },
+  {
+   "item": "Age",
+   "detail": "No age limit stated"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "PDF portfolio, max 6 A4 pages, up to 3 projects, plus two recommendation letters"
+  }
+ ],
+ "academic_min": "None stated",
+ "above_70": null,
+ "cycle": {
+  "intake": "May 2027 to Mar 2028 (2027 programme)",
+  "opens": "19 May 2026 (2027 call)",
+  "deadline": "16 Jun 2026 (2027 call)",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Download the ICR application package and outline from the TOKAS open call page",
+  "Fill in the PDF application form in English",
+  "Upload the form, two recommendation letters and a portfolio through the online form"
+ ],
+ "programs": [
+  {
+   "institute": "Tokyo Arts and Space (TOKAS)",
+   "city": "Tokyo",
+   "course": "International Creator Residency Program",
+   "duration": "3 months (period assigned by TOKAS)",
+   "language": "English",
+   "tuition": "None",
+   "entry": "5+ years of practice, not a student",
+   "link": "https://tokyoartsandspace.jp/en/archive/application/2026/20260430-317.html",
+   "note": "6 creators a year, 2 per period; no commercial activity allowed during the stay"
+  }
+ ],
+ "fit": "Suits media artists or designers with interactive work who want fully paid time in Tokyo to research and show at an open studio. Games are not named, and the five-year practice rule is the hard part.",
+ "sources": [
+  {
+   "label": "TOKAS ICR 2027 open call",
+   "url": "https://tokyoartsandspace.jp/en/archive/application/2026/20260430-317.html"
+  },
+  {
+   "label": "ICR 2027 outline (PDF)",
+   "url": "https://www.tokyoartsandspace.jp/static/file/open%20call/Residency/2027/Outline_ICR2027.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Dates of the 2028 call",
+  "Whether game or interactive work is accepted as media art or design"
+ ],
+ "plan": {
+  "start": "May",
+  "open": [
+   "May",
+   -1
+  ],
+  "close": [
+   "Jun",
+   -1
+  ]
+ }
+}

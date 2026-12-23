@@ -1,0 +1,101 @@
+{
+ "id": "nodeg-delfina-india",
+ "name": "Delfina Foundation Residency for Artists Based in India",
+ "country": "United Kingdom",
+ "region_label": "London, UK",
+ "kind": "Residency",
+ "card_line": "Twelve weeks in London with flights, a room, £40 a day and a materials budget, for India-based artists",
+ "level": "12-week residency",
+ "funding": "Fully funded",
+ "funding_note": "Supported by the Charles Wallace India Trust and the Inlaks Shivdasani Foundation. Flights, visa fees, housing, daily allowance, travel pass and materials are covered.",
+ "stipend": "£40 per day living allowance plus £1,200 materials budget",
+ "covers": [
+  {
+   "item": "Travel",
+   "detail": "Return economy flight, UK airport transfers, London travel pass"
+  },
+  {
+   "item": "Visa",
+   "detail": "Visa fees reimbursed"
+  },
+  {
+   "item": "Living",
+   "detail": "£40 per day"
+  },
+  {
+   "item": "Production",
+   "detail": "£1,200 materials budget"
+  },
+  {
+   "item": "Housing",
+   "detail": "Single bedroom at Delfina House, shared with up to 8 residents"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "None stated"
+  },
+  {
+   "item": "Work experience",
+   "detail": "Must be a contemporary visual artist able to explain the benefit to you and your local network"
+  },
+  {
+   "item": "Language",
+   "detail": "Confident spoken English; interviews in English"
+  },
+  {
+   "item": "Age",
+   "detail": "Under 40"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Online application with work samples"
+  }
+ ],
+ "academic_min": "None stated",
+ "above_70": null,
+ "cycle": {
+  "intake": "5 Jan to 28 Mar 2027 (last call)",
+  "opens": "Unconfirmed",
+  "deadline": "5 Apr 2026 (last call)",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Watch Delfina Foundation, Charles Wallace India Trust and Inlaks for the next India open call",
+  "Read the guidance notes",
+  "Submit the online application form"
+ ],
+ "programs": [
+  {
+   "institute": "Delfina Foundation",
+   "city": "London",
+   "course": "Open call for artists based in India",
+   "duration": "12 weeks",
+   "language": "English",
+   "tuition": "None",
+   "entry": "Indian, living in India, under 40, no CWIT grant in last 5 years, no earlier Inlaks overseas award",
+   "link": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf",
+   "note": "Programme of studio visits, mentoring and crits"
+  }
+ ],
+ "fit": "Suits Indian contemporary visual artists and is fully paid, with no degree asked. Game makers fit only if their work reads as art practice: experimental, interactive or narrative pieces rather than commercial titles.",
+ "sources": [
+  {
+   "label": "Delfina India open call guidance notes 2026",
+   "url": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf"
+  }
+ ],
+ "unconfirmed": [
+  "Whether the call repeats for 2028 and its dates",
+  "Whether digital or game-based practice is accepted"
+ ],
+ "plan": {
+  "start": "Jan",
+  "open": null,
+  "close": [
+   "Apr",
+   -1
+  ]
+ }
+}

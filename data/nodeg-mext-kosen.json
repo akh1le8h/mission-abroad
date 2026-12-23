@@ -1,0 +1,108 @@
+{
+ "id": "nodeg-mext-kosen",
+ "name": "MEXT Scholarship: College of Technology (KOSEN)",
+ "country": "Japan",
+ "region_label": "East Asia",
+ "kind": "Diploma",
+ "card_line": "4 years in Japan with ¥117,000 a month, no fees and airfare; needs 65% in Class 10, not Class 12.",
+ "level": "Associate diploma (1-year Japanese prep + years 3-5 of a KOSEN)",
+ "funding": "Fully funded",
+ "funding_note": "Tuition, entrance and matriculation fees waived, monthly stipend and an economy return ticket. Accommodation is paid by the student from the stipend.",
+ "stipend": "¥117,000 a month (about Rs 68,800, per the Embassy of Japan in India), plus ¥2,000–3,000 in some regions",
+ "covers": [
+  {
+   "item": "Tuition",
+   "detail": "Entrance exam, matriculation and tuition fees waived at the KOSEN and the prep school"
+  },
+  {
+   "item": "Stipend",
+   "detail": "¥117,000 a month"
+  },
+  {
+   "item": "Travel",
+   "detail": "Economy ticket from the nearest international airport to Japan"
+  },
+  {
+   "item": "Not covered",
+   "detail": "Accommodation, domestic travel and airport fees"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "At least 65% in Grade 10 (Embassy of Japan in India). Guidelines ask for 11 years of schooling; Class 12 marks are not the bar."
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required"
+  },
+  {
+   "item": "Language",
+   "detail": "Must be willing to learn Japanese and study in Japanese; no score required, Japanese ability preferred"
+  },
+  {
+   "item": "Age",
+   "detail": "Born on or after 2 April 2002 for the 2027 round; the 2028 cut-off is Unconfirmed"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required"
+  }
+ ],
+ "academic_min": "65% in Grade 10",
+ "above_70": false,
+ "cycle": {
+  "intake": "April (2027 round: April 2027 to March 2031)",
+  "opens": "Unconfirmed",
+  "deadline": "25 May 2026 for the 2027 intake; the 2028 round's deadline is Unconfirmed",
+  "status": "Closed for this cycle"
+ },
+ "how_to_apply": [
+  "Watch the Embassy of Japan in India education page for the next College of Technology round",
+  "Send the application by post or courier to the embassy or consulate before the deadline (email not accepted)",
+  "Sit the written exam and online interview",
+  "Pick up to three fields; choose (C) Information, Communication and Network Engineering for software and games"
+ ],
+ "programs": [
+  {
+   "institute": "A KOSEN (National Institute of Technology) chosen by MEXT",
+   "city": "Japan (placed by MEXT)",
+   "course": "Field (C): Information, Communication and Network Engineering",
+   "duration": "4 years incl. 1-year Japanese prep",
+   "language": "Japanese",
+   "tuition": "Waived",
+   "entry": "65% in Grade 10, born on/after 2 Apr 2002 (2027 round)",
+   "link": "https://www.in.emb-japan.go.jp/Education/Technology_Student.html",
+   "note": "Not a game course; a bachelor's needs a further 2-year advanced course and the NIAD-QE exam"
+  }
+ ],
+ "fit": "Suits young school leavers who want a fully funded government route that ignores Class 12 marks; at least 65% in Grade 10 is needed. It is engineering, not game design, taught in Japanese, and ends in an associate diploma. The 2028 age cut-off still needs checking.",
+ "sources": [
+  {
+   "label": "Embassy of Japan in India: College of Technology",
+   "url": "https://www.in.emb-japan.go.jp/Education/Technology_Student.html"
+  },
+  {
+   "label": "MEXT 2027 College of Technology guidelines",
+   "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_CofTechnology_E.pdf"
+  },
+  {
+   "label": "Consulate-General of Japan in Chennai: 2027 KOSEN",
+   "url": "https://www.chennai.in.emb-japan.go.jp/itpr_ja/11_000001_00448.html"
+  }
+ ],
+ "unconfirmed": [
+  "Birth-date cut-off for the 2028 round",
+  "Opening and closing dates of the 2028 round",
+  "Whether a field covering game development is offered at any KOSEN",
+  "Written exam date (Delhi page says 12 July 2026, Chennai page says 21 June 2026)"
+ ],
+ "plan": {
+  "start": "Apr",
+  "open": null,
+  "close": [
+   "May",
+   -1
+  ]
+ }
+}

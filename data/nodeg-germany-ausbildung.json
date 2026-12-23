@@ -1,0 +1,97 @@
+{
+ "id": "nodeg-germany-ausbildung",
+ "name": "German apprenticeship (Ausbildung) with training visa",
+ "country": "Germany",
+ "region_label": "Europe",
+ "kind": "Diploma",
+ "card_line": "Paid 3-year apprenticeship, e.g. Designer for Immersive Media (3D, AR/VR), on a training visa.",
+ "level": "State-recognised vocational qualification (dual apprenticeship)",
+ "funding": "Paid",
+ "funding_note": "The company pays a training salary; €1,048 gross a month counts as enough for the visa (2026 figure). No tuition.",
+ "stipend": "Training salary set by the company; €1,048 gross / €822 net a month is the visa's sufficiency line (2026)",
+ "covers": [
+  {
+   "item": "Salary",
+   "detail": "Monthly training pay from the employer"
+  },
+  {
+   "item": "Tuition",
+   "detail": "None charged; vocational school is part of the apprenticeship"
+  },
+  {
+   "item": "After",
+   "detail": "Up to 18 months to look for work; settlement possible after 2 years of work"
+  }
+ ],
+ "eligibility": [
+  {
+   "item": "Academic minimum",
+   "detail": "A training contract; the job-search visa needs a school certificate that gives access to higher education"
+  },
+  {
+   "item": "Work experience",
+   "detail": "Not required"
+  },
+  {
+   "item": "Language",
+   "detail": "German B1 normally"
+  },
+  {
+   "item": "Age",
+   "detail": "Under 35 for the visa to search for a training place; none stated for the training visa"
+  },
+  {
+   "item": "Portfolio",
+   "detail": "Not required by law; useful when applying to companies"
+  }
+ ],
+ "academic_min": "Training place offered by a company",
+ "above_70": false,
+ "cycle": {
+  "intake": "Set by each company",
+  "opens": "Year-round (company hiring)",
+  "deadline": "Set by each company",
+  "status": "Unconfirmed"
+ },
+ "how_to_apply": [
+  "Reach German B1",
+  "Find a company offering an Ausbildung place, e.g. Gestalter/in für immersive Medien or Fachinformatiker/in",
+  "Sign the training contract, then apply for the vocational training visa",
+  "Or apply first for the 9-month visa to search for a training place (under 35, B1, blocked account)"
+ ],
+ "programs": [
+  {
+   "institute": "Any training company + vocational school (e.g. OSZ Kommunikation, Information- und Medientechnik, Berlin)",
+   "city": "Germany",
+   "course": "Gestalter/in für immersive Medien (Designer for Immersive Media)",
+   "duration": "3 years",
+   "language": "German",
+   "tuition": "None",
+   "entry": "Training contract, German B1",
+   "link": "https://www.ihk.de/berlin/ausbildung/ausbildungsberufe-von-a-bis-z/gestaltung-immersive-medien-5688836",
+   "note": "Covers 3D models, animation, virtual environments, AR/VR/XR; games are not named"
+  }
+ ],
+ "fit": "Suits people without a degree who want paid training in German media and XR studios, with a path to staying and working. You need German at B1 and a company willing to train you from abroad. It is not a game design course, though immersive media sits close.",
+ "sources": [
+  {
+   "label": "Make it in Germany: visa for vocational training",
+   "url": "https://www.make-it-in-germany.com/en/visa-residence/types/training"
+  },
+  {
+   "label": "IHK Berlin: Gestalter/in für immersive Medien",
+   "url": "https://www.ihk.de/berlin/ausbildung/ausbildungsberufe-von-a-bis-z/gestaltung-immersive-medien-5688836"
+  }
+ ],
+ "unconfirmed": [
+  "Typical training pay for this trade",
+  "Whether an Indian Class 12 counts as giving access to higher education",
+  "Usual start month (often August or September)",
+  "How many companies take non-EU apprentices in this trade"
+ ],
+ "plan": {
+  "start": "Aug",
+  "open": null,
+  "close": null
+ }
+}

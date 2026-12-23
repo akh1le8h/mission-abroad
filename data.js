@@ -8,16 +8,16 @@ window.SCHOLARSHIPS = [
   "card_line": "Two-year joint Master's in game design across Lisbon, Genk and Helsinki, with EU scholarships.",
   "level": "Master's (2 years, 120 ECTS)",
   "funding": "Fully funded",
-  "funding_note": "Scholarship holders pay no tuition and get €1,400 a month for up to 24 months, but only part of the 24 places per intake get a scholarship.",
-  "stipend": "€1,400/month (up to 24 months)",
+  "funding_note": "Scholarship holders pay no tuition and get €1,400 (≈₹1.39 lakh) a month for up to 24 months, but only part of the 24 places per intake get a scholarship.",
+  "stipend": "€1,400 (≈₹1.39 lakh)/month (up to 24 months)",
   "covers": [
    {
     "item": "Tuition",
-    "detail": "Full participation fee covered for Erasmus Mundus scholarship holders (non-scholarship fee is €15,000 for the four semesters)."
+    "detail": "Full participation fee covered for Erasmus Mundus scholarship holders (non-scholarship fee is €15,000 (≈₹14.9 lakh) for the four semesters)."
    },
    {
     "item": "Monthly allowance",
-    "detail": "€1,400 per month for the academic period, up to 24 months, meant for installation, travel and subsistence."
+    "detail": "€1,400 (≈₹1.39 lakh) per month for the academic period, up to 24 months, meant for installation, travel and subsistence."
    },
    {
     "item": "Travel",
@@ -29,7 +29,7 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Housing",
-    "detail": "Not provided; paid from the allowance. The consortium estimates living costs at €600–1,000 per month."
+    "detail": "Not provided; paid from the allowance. The consortium estimates living costs at €600–1,000 (≈₹59,500–₹99,200) per month."
    },
    {
     "item": "Other",
@@ -93,7 +93,7 @@ window.SCHOLARSHIPS = [
     "course": "REPLAY Semester 1 – Critical Play, Design Sprints, Experimental Play Lab",
     "duration": "Semester 1 (from Sept 2027)",
     "language": "English",
-    "tuition": "Covered for scholarship holders; €15,000 total otherwise",
+    "tuition": "Covered for scholarship holders; €15,000 (≈₹14.9 lakh) total otherwise",
     "entry": "Single joint application to REPLAY",
     "link": "https://www.cup.ulusofona.pt/en/lisboa/erasmus-mundus/replay-erasmus-mundus-master-in-videogames",
     "note": "Coordinating university; issues the joint degree with partners.",
@@ -195,7 +195,7 @@ window.SCHOLARSHIPS = [
   "level": "Master's (2 years, 4 semesters)",
   "funding": "Mostly funded",
   "funding_note": "Tuition, a dorm place or housing contribution and health insurance are covered; the stipend is small and international travel is not paid by Hungary.",
-  "stipend": "HUF 43,700/month (about €120), paid 12 months a year",
+  "stipend": "HUF 43,700 (≈₹11,800)/month (about €120 (≈₹11,900)), paid 12 months a year",
   "covers": [
    {
     "item": "Tuition",
@@ -203,15 +203,15 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Monthly stipend",
-    "detail": "HUF 43,700 (about €120) per month, 12 months a year, for bachelor's and master's students (2027/28 call; rate as of 9 Oct 2026)."
+    "detail": "HUF 43,700 (≈₹11,800) (about €120 (≈₹11,900)) per month, 12 months a year, for bachelor's and master's students (2027/28 call; rate as of 9 Oct 2026)."
    },
    {
     "item": "Housing",
-    "detail": "Free dormitory place subject to capacity, or HUF 40,000/month (about €110) towards rent. May not cover full rent in Budapest."
+    "detail": "Free dormitory place subject to capacity, or HUF 40,000 (≈₹10,800)/month (about €110 (≈₹10,900)) towards rent. May not cover full rent in Budapest."
    },
    {
     "item": "Insurance",
-    "detail": "Hungarian public healthcare plus supplementary insurance up to HUF 65,000 (about €178) per year."
+    "detail": "Hungarian public healthcare plus supplementary insurance up to HUF 65,000 (≈₹17,500) (about €178 (≈₹17,700)) per year."
    },
    {
     "item": "Travel",
@@ -219,7 +219,7 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Hungarian language course",
-    "detail": "Compulsory Hungarian-as-a-foreign-language course in year one; failing its exam cuts the stipend to HUF 30,000/month."
+    "detail": "Compulsory Hungarian-as-a-foreign-language course in year one; failing its exam cuts the stipend to HUF 30,000 (≈₹8,100)/month."
    }
   ],
   "eligibility": [
@@ -275,7 +275,7 @@ window.SCHOLARSHIPS = [
     "course": "Animation MA (in English)",
     "duration": "2 years (4 semesters)",
     "language": "English",
-    "tuition": "Free under Stipendium Hungaricum (self-funded non-EU: €12,000 per semester)",
+    "tuition": "Free under Stipendium Hungaricum (self-funded non-EU: €12,000 (≈₹11.9 lakh) per semester)",
     "entry": "Any bachelor's (BA or BSc) judged equivalent, B2 English, portfolio review then online interview in April.",
     "link": "https://apply.stipendiumhungaricum.hu/courses/course/4058",
     "note": "Graduates go into video game design and game graphics; MOME accepts video games and interactive work in the portfolio. India is on the eligible list.",
@@ -403,7 +403,7 @@ window.SCHOLARSHIPS = [
   "covers": [
    {
     "item": "Tuition",
-    "detail": "Paid in full for an eligible one-year taught Master's (a £22,000 cap applies only to MBA awards)."
+    "detail": "Paid in full for an eligible one-year taught Master's (a £22,000 (≈₹26.1 lakh) cap applies only to MBA awards)."
    },
    {
     "item": "Monthly stipend",
@@ -415,7 +415,7 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Visa",
-    "detail": "Cost of the entry clearance (visa) application; TB test up to £75 if required."
+    "detail": "Cost of the entry clearance (visa) application; TB test up to £75 (≈₹8,900) if required."
    },
    {
     "item": "Allowances",
@@ -483,7 +483,7 @@ window.SCHOLARSHIPS = [
     "course": "MA Games Design",
     "duration": "12 months, full-time (from 2027/28)",
     "language": "English",
-    "tuition": "£31,510 (international, 2027/28)",
+    "tuition": "£31,510 (≈₹37.4 lakh) (international, 2027/28)",
     "entry": "Honours degree or equivalent in a design-related subject; related backgrounds or industry experience considered; portfolio and project proposal; basic coding; IELTS 6.5 (5.5 each)",
     "link": "https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc",
     "note": "Accepts prior experiential learning (APEL) in exceptional cases.",
@@ -499,10 +499,10 @@ window.SCHOLARSHIPS = [
     "course": "MA Game Design",
     "duration": "1 year, full-time, on campus",
     "language": "English",
-    "tuition": "£19,950 (international, Sept 2027)",
+    "tuition": "£19,950 (≈₹23.7 lakh) (international, Sept 2027)",
     "entry": "Typically 2:2 or equivalent experience; digital portfolio of about three pieces; IELTS 6.5 (6.0 speaking, 5.5 others)",
     "link": "https://www.falmouth.ac.uk/game-design-ma",
-    "note": "Acceptance fee of £500–£2,500 deducted from tuition.",
+    "note": "Acceptance fee of £500–£2,500 (≈₹59,300–₹2.96 lakh) deducted from tuition.",
     "photo": {
      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Penryn_Campus.jpg?width=960",
      "page": "https://commons.wikimedia.org/wiki/File:Penryn_Campus.jpg",
@@ -515,7 +515,7 @@ window.SCHOLARSHIPS = [
     "course": "Professional Masters in Games Development (MProf)",
     "duration": "12 months, full-time (Sept start)",
     "language": "English",
-    "tuition": "£19,950 (international, 2027/28)",
+    "tuition": "£19,950 (≈₹23.7 lakh) (international, 2027/28)",
     "entry": "2:1 in art, code, design, production or audio; 2:2 considered with a strong Portfolio of Evidence; personal statement",
     "link": "https://www.abertay.ac.uk/studying/postgraduate/mprof-professional-masters-in-games-development",
     "note": "Studio-style course with coding, art, design, audio and production roles.",
@@ -531,7 +531,7 @@ window.SCHOLARSHIPS = [
     "course": "MA Games and Playful Design",
     "duration": "1 year, full-time",
     "language": "English",
-    "tuition": "£21,850 (international, 2027/28)",
+    "tuition": "£21,850 (≈₹25.9 lakh) (international, 2027/28)",
     "entry": "Degree of at least second-class standard; two creative projects; IELTS 6.5 (6.0 each); strong practitioners considered in exceptional cases",
     "link": "https://www.gold.ac.uk/pg/ma-games-playful-design/",
     "note": "Applications open from October for September entry.",
@@ -547,7 +547,7 @@ window.SCHOLARSHIPS = [
     "course": "Game Design MA",
     "duration": "12 months, full-time",
     "language": "English",
-    "tuition": "£29,000 (international, 2027/28)",
+    "tuition": "£29,000 (≈₹34.4 lakh) (international, 2027/28)",
     "entry": "2:2 or equivalent in a related subject (e.g. Computer Science, Media Production); non-traditional applicants may interview or send work; IELTS 6.5 (5.5 each)",
     "link": "https://www.liverpool.ac.uk/courses/game-design-ma/2027",
     "note": "International applications close 23 August 2027; content under review for 2027.",
@@ -655,11 +655,11 @@ window.SCHOLARSHIPS = [
   "level": "Any degree level, renewed yearly (Master's: 2 years)",
   "funding": "Mostly funded",
   "funding_note": "Gives a yearly cash grant, a daily free meal and tuition exemption, but housing in residences is deducted from the grant and the amount falls as family income rises.",
-  "stipend": "€5,028–€7,419/year cash + free meal (UniMi, off-campus, 2026/27)",
+  "stipend": "€5,028–€7,419 (≈₹4.99 lakh–₹7.36 lakh)/year cash + free meal (UniMi, off-campus, 2026/27)",
   "covers": [
    {
     "item": "Cash grant",
-    "detail": "University of Milan 2026/27, off-campus: €7,419 (ISEE up to €13,443.97), €6,343 or €5,028 in higher bands, plus a free daily meal (totals €8,248 / €7,172 / €5,857). Lazio DiSCo 2026/27 off-campus base: €6,571.11 plus meals worth €600. EDISU Piemonte 2026/27 off-campus: up to €8,455.33."
+    "detail": "University of Milan 2026/27, off-campus: €7,419 (≈₹7.36 lakh) (ISEE up to €13,443.97 (≈₹13.3 lakh)), €6,343 (≈₹6.29 lakh) or €5,028 (≈₹4.99 lakh) in higher bands, plus a free daily meal (totals €8,248 (≈₹8.18 lakh) / €7,172 (≈₹7.12 lakh) / €5,857 (≈₹5.81 lakh)). Lazio DiSCo 2026/27 off-campus base: €6,571.11 (≈₹6.52 lakh) plus meals worth €600 (≈₹59,500). EDISU Piemonte 2026/27 off-campus: up to €8,455.33 (≈₹8.39 lakh)."
    },
    {
     "item": "Tuition",
@@ -675,7 +675,7 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Mobility",
-    "detail": "UniMi adds an international mobility allowance of €600/month for up to 10 months if you go on exchange."
+    "detail": "UniMi adds an international mobility allowance of €600 (≈₹59,500)/month for up to 10 months if you go on exchange."
    },
    {
     "item": "Travel and insurance",
@@ -689,7 +689,7 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Income",
-    "detail": "UniMi 2026/27: ISEE up to €26,887.93 and ISPE up to €58,452.06. Lazio: ISEE up to €28,339.88 and ISPE up to €61,608.48. EDISU: ISEE up to €26,306.25 and ISPE up to €57,187.53."
+    "detail": "UniMi 2026/27: ISEE up to €26,887.93 (≈₹26.7 lakh) and ISPE up to €58,452.06 (≈₹58 lakh). Lazio: ISEE up to €28,339.88 (≈₹28.1 lakh) and ISPE up to €61,608.48 (≈₹61.1 lakh). EDISU: ISEE up to €26,306.25 (≈₹26.1 lakh) and ISPE up to €57,187.53 (≈₹56.7 lakh)."
    },
    {
     "item": "Family income abroad",
@@ -739,7 +739,7 @@ window.SCHOLARSHIPS = [
     "course": "Computer Science (LM-18) – Interaction and Multimedia pillar: AI for Video Games, 3D Video Games, Online Game Design, Real-Time Graphics Programming",
     "duration": "2 years (120 ECTS)",
     "language": "English and Italian (per course)",
-    "tuition": "First instalment €146; second instalment fixed by country group (max €3,204 or €4,101.12, 2026/27); DSU winners exempt from the second",
+    "tuition": "First instalment €146 (≈₹14,500); second instalment fixed by country group (max €3,204 (≈₹3.18 lakh) or €4,101.12 (≈₹4.07 lakh), 2026/27); DSU winners exempt from the second",
     "entry": "Degree in Computer Science (L-31), or at least 48 credits in computer science (INF/01 or ING-INF/05) and 12 in mathematics",
     "link": "https://www.unimi.it/en/education/master-programme/computer-science-master",
     "note": "2026/27 admission window was 22 Jan to 30 Oct 2026; DSU via UniMi's regional call.",
@@ -755,7 +755,7 @@ window.SCHOLARSHIPS = [
     "course": "MSc Computer Science and Engineering – Games, Entertainment and Learning track",
     "duration": "2 years (120 ECTS)",
     "language": "English",
-    "tuition": "€157.04 to €3,943.04 per year (2026/27)",
+    "tuition": "€157.04 to €3,943.04 (≈₹15,600–₹3.91 lakh) per year (2026/27)",
     "entry": "Bachelor's with fundamental courses in computer science, basic sciences and engineering; minimum grade average required; extra courses often assigned",
     "link": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering",
     "note": "DSU via PoliMi's own call (2026/27 first-year deadline 5 Aug 2026).",
@@ -838,7 +838,7 @@ window.SCHOLARSHIPS = [
    "Whether India is on the MUR list of particularly poor countries (simpler income documents).",
    "Admission windows for 2027/28 at University of Milan and Politecnico di Milano.",
    "Politecnico di Torino Cinema and Media Engineering tuition and entry rules.",
-   "Lazio DiSCo's document gives two different 15% ISEE thresholds (€13,974.30 and €14,169.94)."
+   "Lazio DiSCo's document gives two different 15% ISEE thresholds (€13,974.30 (≈₹13.9 lakh) and €14,169.94 (≈₹14.1 lakh))."
   ],
   "short": "Italy Regional DSU",
   "deadline_iso": null,
@@ -867,19 +867,19 @@ window.SCHOLARSHIPS = [
   "name": "DAAD Study Scholarships - Fine Art, Design, Visual Communication and Film",
   "country": "Germany",
   "region_label": "Germany",
-  "card_line": "€992/month DAAD stipend for an arts or design master's at a German state university.",
+  "card_line": "€992 (≈₹98,400)/month DAAD stipend for an arts or design master's at a German state university.",
   "level": "Master's (10-24 months of funding)",
   "funding": "Mostly funded",
   "funding_note": "Pays living costs, travel and insurance but not tuition, so it only works with tuition-free state programmes (semester contribution still applies).",
-  "stipend": "€992/month",
+  "stipend": "€992 (≈₹98,400)/month",
   "covers": [
    {
     "item": "Monthly stipend",
-    "detail": "€992 per month for 10 to 24 months, matching the programme's standard length; progress is reviewed after year one."
+    "detail": "€992 (≈₹98,400) per month for 10 to 24 months, matching the programme's standard length; progress is reviewed after year one."
    },
    {
     "item": "Tuition",
-    "detail": "Not covered: DAAD states it does not pay tuition fees. Most state programmes are free but charge a semester contribution (about €353 at TH Köln)."
+    "detail": "Not covered: DAAD states it does not pay tuition fees. Most state programmes are free but charge a semester contribution (about €353 (≈₹35,000) at TH Köln)."
    },
    {
     "item": "Travel",
@@ -950,7 +950,7 @@ window.SCHOLARSHIPS = [
     "course": "Digital Games (M.A.)",
     "duration": "3 semesters (90 ECTS)",
     "language": "English",
-    "tuition": "None; semester contribution about €353",
+    "tuition": "None; semester contribution about €353 (≈₹35,000)",
     "entry": "Degree of at least 210 ECTS in Digital Games or closely related field (180 ECTS with conditions), aptitude test, B2 English.",
     "link": "https://www.th-koeln.de/en/academics/digital-games-masters-program--how-to-apply_51469.php",
     "note": "International applicants registered with Cologne Game Lab by 31 March and applied via uni-assist mid-February to 31 March in 2026. A bachelor's is not a games-related degree.",
@@ -966,10 +966,10 @@ window.SCHOLARSHIPS = [
     "course": "Game Development and Research (M.A.)",
     "duration": "4 semesters",
     "language": "English",
-    "tuition": "€2,500 per semester for non-EU students, plus about €353 semester contribution",
+    "tuition": "€2,500 (≈₹2.48 lakh) per semester for non-EU students, plus about €353 (≈₹35,000) semester contribution",
     "entry": "Bachelor's in any field, 12 months of relevant work after the first degree, portfolio (art, code, writing or game prototypes), B2 English.",
     "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4247/",
-    "note": "Open to any degree, but DAAD would not cover the €2,500 fee.",
+    "note": "Open to any degree, but DAAD would not cover the €2,500 (≈₹2.48 lakh) fee.",
     "photo": {
      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Altbau_Campus_Deutz_TH_K%C3%B6ln%2C_Bauingenieurwesen_und_Architektur_-_7341.jpg?width=960",
      "page": "https://commons.wikimedia.org/wiki/File:Altbau_Campus_Deutz_TH_K%C3%B6ln%2C_Bauingenieurwesen_und_Architektur_-_7341.jpg",
@@ -1014,7 +1014,7 @@ window.SCHOLARSHIPS = [
     "course": "MA 3D Animation for Film & Games",
     "duration": "4 semesters",
     "language": "English",
-    "tuition": "€2,500 per semester for non-EU students, plus about €340 semester contribution",
+    "tuition": "€2,500 (≈₹2.48 lakh) per semester for non-EU students, plus about €340 (≈₹33,700) semester contribution",
     "entry": "First degree in film, games, design, architecture or equivalent, 12 months of creative-industry work, interview.",
     "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5308/",
     "note": "Fees not covered by DAAD.",
@@ -1099,19 +1099,19 @@ window.SCHOLARSHIPS = [
   "name": "Government of Ireland International Education Scholarships (GOI-IES)",
   "country": "Ireland",
   "region_label": "Ireland",
-  "card_line": "Full one-year fee waiver plus a €10,000 stipend for a master's at an Irish university.",
+  "card_line": "Full one-year fee waiver plus a €10,000 (≈₹9.92 lakh) stipend for a master's at an Irish university.",
   "level": "Master's (1 year)",
   "funding": "Mostly funded",
-  "funding_note": "Tuition and registration are waived for one year and €10,000 helps with living costs; travel, visa and insurance are not covered, and €10,000 will not cover a full year in Dublin.",
-  "stipend": "€10,000 for the year (two €5,000 instalments, or monthly)",
+  "funding_note": "Tuition and registration are waived for one year and €10,000 (≈₹9.92 lakh) helps with living costs; travel, visa and insurance are not covered, and €10,000 (≈₹9.92 lakh) will not cover a full year in Dublin.",
+  "stipend": "€10,000 (≈₹9.92 lakh) for the year (two €5,000 (≈₹4.96 lakh) instalments, or monthly)",
   "covers": [
    {
     "item": "Tuition",
-    "detail": "Full tuition fee and registration charge waived by the host institution for the scholarship year. For 3-semester courses the institution may extend the waiver; the stipend stays €10,000."
+    "detail": "Full tuition fee and registration charge waived by the host institution for the scholarship year. For 3-semester courses the institution may extend the waiver; the stipend stays €10,000 (≈₹9.92 lakh)."
    },
    {
     "item": "Stipend",
-    "detail": "€10,000 for one year, paid via the host institution in two €5,000 instalments (or smaller monthly amounts); first payment expected end of October."
+    "detail": "€10,000 (≈₹9.92 lakh) for one year, paid via the host institution in two €5,000 (≈₹4.96 lakh) instalments (or smaller monthly amounts); first payment expected end of October."
    },
    {
     "item": "Travel",
@@ -1198,7 +1198,7 @@ window.SCHOLARSHIPS = [
     "course": "MSc Creative Digital Media and UX",
     "duration": "1.5 years (3 semesters, 90 ECTS)",
     "language": "English",
-    "tuition": "€20,250 total (non-EU)",
+    "tuition": "€20,250 (≈₹20.1 lakh) total (non-EU)",
     "entry": "Honours bachelor's at 2.2 or higher in a relevant field (design, humanities, computer science etc.), statement of purpose, possible interview, IELTS 6.0.",
     "link": "https://www.tudublin.ie/study/postgraduate/courses/creative-digital-media/",
     "note": "Conversion course that includes building small mobile apps and games; GOI-IES fee waiver for the third semester is at TU Dublin's discretion.",
@@ -1214,7 +1214,7 @@ window.SCHOLARSHIPS = [
     "course": "MSc Interactive Media",
     "duration": "1 year full-time",
     "language": "English",
-    "tuition": "€29,614 (non-EU)",
+    "tuition": "€29,614 (≈₹29.4 lakh) (non-EU)",
     "entry": "Any discipline with at least a 2.2 honours degree (NFQ level 8) or equivalent.",
     "link": "https://www.ucc.ie/en/ckr05/",
     "note": "Modules include 3D graphics and modelling, mobile multimedia and HCI; non-EU closing date 15 June.",
@@ -1230,7 +1230,7 @@ window.SCHOLARSHIPS = [
     "course": "Interaction and Experience Design MA/MSc",
     "duration": "1 year full-time, in person",
     "language": "English",
-    "tuition": "€21,500 per year (non-EU)",
+    "tuition": "€21,500 (≈₹21.3 lakh) per year (non-EU)",
     "entry": "Unconfirmed",
     "link": "https://www.ul.ie/study/postgraduate/interaction-and-experience-design-ma-or-msc",
     "note": "Interaction design, prototyping, VR and IoT; no games module listed.",
@@ -1335,11 +1335,11 @@ window.SCHOLARSHIPS = [
   "level": "Master's (1–2 years)",
   "funding": "Partly funded",
   "funding_note": "Pays a monthly living allowance, health cover and visa fees, but tuition is not guaranteed and travel to France is not covered.",
-  "stipend": "€860/month",
+  "stipend": "€860 (≈₹85,300)/month",
   "covers": [
    {
     "item": "Monthly allowance",
-    "detail": "Living allowance of €860 per month (Campus France India)."
+    "detail": "Living allowance of €860 (≈₹85,300) per month (Campus France India)."
    },
    {
     "item": "Tuition",
@@ -1359,7 +1359,7 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Meals",
-    "detail": "University restaurant meals at €1."
+    "detail": "University restaurant meals at €1 (≈₹99)."
    },
    {
     "item": "Travel",
@@ -1414,7 +1414,7 @@ window.SCHOLARSHIPS = [
     "course": "Master JMIN – Video Games and Digital Interactive Media (tracks: Game Design, Game Art, Sound Design, UX/UR, Game Programming, Project Management)",
     "duration": "2 years",
     "language": "French (year 1); Semester 3 in English",
-    "tuition": "€3,950/year for non-EU students + €105 CVEC (2026/27)",
+    "tuition": "€3,950 (≈₹3.92 lakh)/year for non-EU students + €105 (≈₹10,400) CVEC (2026/27)",
     "entry": "Bachelor's or equivalent at French Bac+3 level (ENIC-NARIC comparability statement if needed); French B2 proof; creative dossier; written test 27 Mar 2027; interviews 24–28 May 2027",
     "link": "https://enjmin-en.cnam.fr/applying-to-the-master-jmin-1036413.kjsp",
     "note": "Applications for 2027 open 16 Dec 2026 to 19 Jan 2027, 3pm (UTC+1). No application fee.",
@@ -1426,7 +1426,7 @@ window.SCHOLARSHIPS = [
     "course": "International Master's in Video Games and Digital Interactive Media (taught in English)",
     "duration": "Unconfirmed",
     "language": "English",
-    "tuition": "€17,000/year (inter-institutional agreement rate)",
+    "tuition": "€17,000 (≈₹16.9 lakh)/year (inter-institutional agreement rate)",
     "entry": "Bachelor's or current enrolment; TOEFL iBT 80 / IELTS 6.5 / TOEIC 785 or online B2 test; creative dossier; online interview",
     "link": "https://enjmin.cnam.fr/formations/international-master-s-degree-taught-in-english-/how-to-apply/",
     "note": "Only open through inter-institutional agreements, not individual applications, so it is not a direct option.",
@@ -1534,16 +1534,16 @@ window.SCHOLARSHIPS = [
   "card_line": "Taiwan government stipend plus tuition support for a Master's at a Taiwanese university.",
   "level": "Master's (up to 2 years)",
   "funding": "Mostly funded",
-  "funding_note": "Pays a monthly allowance and up to NT$40,000 per semester of tuition; housing, insurance, admin fees and airfare are not covered.",
-  "stipend": "NT$20,000/month",
+  "funding_note": "Pays a monthly allowance and up to NT$40,000 (≈₹1.12 lakh) per semester of tuition; housing, insurance, admin fees and airfare are not covered.",
+  "stipend": "NT$20,000 (≈₹56,100)/month",
   "covers": [
    {
     "item": "Monthly allowance",
-    "detail": "NT$20,000 per month for Master's and doctoral students (about 1 NTD = 2.93 INR per the guide)."
+    "detail": "NT$20,000 (≈₹56,100) per month for Master's and doctoral students (about 1 NTD = 2.93 INR per the guide)."
    },
    {
     "item": "Tuition",
-    "detail": "MOE pays up to NT$40,000 per semester for tuition and miscellaneous fees; any excess is paid by the student. Some universities may give extra discounts."
+    "detail": "MOE pays up to NT$40,000 (≈₹1.12 lakh) per semester for tuition and miscellaneous fees; any excess is paid by the student. Some universities may give extra discounts."
    },
    {
     "item": "Not covered",
@@ -1729,15 +1729,15 @@ window.SCHOLARSHIPS = [
   "name": "Inlaks Shivdasani Foundation Scholarship",
   "country": "UK, Europe or USA",
   "region_label": "UK · Europe · USA",
-  "card_line": "Up to USD 120,000 for young Indians admitted to top Master's courses in the UK, Europe or USA.",
+  "card_line": "Up to USD 120,000 (≈₹1.11 crore) for young Indians admitted to top Master's courses in the UK, Europe or USA.",
   "level": "Master's or degree course (9 months – 4 years)",
   "funding": "Fully funded",
-  "funding_note": "Covers tuition, living, one-way travel, visa and health allowance up to a USD 120,000 cap; courses costing more need proof of extra funds.",
-  "stipend": "Unconfirmed (living costs included within USD 120,000 total)",
+  "funding_note": "Covers tuition, living, one-way travel, visa and health allowance up to a USD 120,000 (≈₹1.11 crore) cap; courses costing more need proof of extra funds.",
+  "stipend": "Unconfirmed (living costs included within USD 120,000 (≈₹1.11 crore) total)",
   "covers": [
    {
     "item": "Total value",
-    "detail": "Up to USD 120,000 (2026 cycle)."
+    "detail": "Up to USD 120,000 (≈₹1.11 crore) (2026 cycle)."
    },
    {
     "item": "Tuition",
@@ -1808,7 +1808,7 @@ window.SCHOLARSHIPS = [
     "course": "MA Information Experience Design",
     "duration": "1 year (45 weeks)",
     "language": "English",
-    "tuition": "£40,200 (overseas, September 2027 entry)",
+    "tuition": "£40,200 (≈₹47.7 lakh) (overseas, September 2027 entry)",
     "entry": "Selected on merit; IELTS Academic 6.5 (5.5 each); portfolio PDF of up to two projects, 300-word statement, 2-minute video",
     "link": "https://www.rca.ac.uk/study/schools/school-of-communication/ied",
     "note": "Deadline 8 January 2027, 12 noon. Interactive and experiential design rather than pure games; programme under revalidation.",
@@ -1824,7 +1824,7 @@ window.SCHOLARSHIPS = [
     "course": "MFA Games Design and Development",
     "duration": "2 years",
     "language": "English",
-    "tuition": "£27,600/year (international, January 2027 intake)",
+    "tuition": "£27,600 (≈₹32.7 lakh)/year (international, January 2027 intake)",
     "entry": "Degree not strictly required if portfolio and track record are strong; online digital portfolio",
     "link": "https://nfts.co.uk/games-design-and-development",
     "note": "Industry-facing games school. Check that Inlaks does not treat it as 'Film'.",
@@ -1843,7 +1843,7 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Accredited bachelor's; portfolio of work with design statements, resume, statement, critical analysis, 2 recommendations; competitive TOEFL 100+ or IELTS equivalent; no GRE",
     "link": "https://gamecenter.nyu.edu/academics/game-design-mfa/apply/",
-    "note": "Fall 2026 deadline was 1 December 2025; Fall 2027 date not shown. Two-year New York costs may exceed the USD 120,000 cap.",
+    "note": "Fall 2026 deadline was 1 December 2025; Fall 2027 date not shown. Two-year New York costs may exceed the USD 120,000 (≈₹1.11 crore) cap.",
     "photo": {
      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tisch_School_of_the_Arts_NYU.jpg?width=960",
      "page": "https://commons.wikimedia.org/wiki/File:Tisch_School_of_the_Arts_NYU.jpg",
@@ -1875,7 +1875,7 @@ window.SCHOLARSHIPS = [
     "tuition": "Unconfirmed",
     "entry": "Relevant bachelor's; any bachelor's can apply for the major (per older programme page)",
     "link": "https://www.aalto.fi/en/study-options/masters-programme-in-new-media-game-design-and-production",
-    "note": "Strong European game school. The page read showed old fees (€15,000/year) and dates; check the current page.",
+    "note": "Strong European game school. The page read showed old fees (€15,000 (≈₹14.9 lakh)/year) and dates; check the current page.",
     "photo": {
      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg?width=960",
      "page": "https://commons.wikimedia.org/wiki/File:Aalto_University_Undergraduate_Centre%2C_Otaniemi%2C_Espoo_%28January_2020%29.jpg",
@@ -1946,15 +1946,15 @@ window.SCHOLARSHIPS = [
   "name": "MEXT Research Student Scholarship (Embassy Recommendation)",
   "country": "Japan",
   "region_label": "Japan",
-  "card_line": "Japanese government pays tuition, flights and ¥144,000 a month for graduate study in Japan.",
+  "card_line": "Japanese government pays tuition, flights and ¥144,000 (≈₹82,700) a month for graduate study in Japan.",
   "level": "Research student, then Master's (about 2–2.5 years)",
   "funding": "Fully funded",
   "funding_note": "Tuition, entrance and matriculation fees are waived, round-trip economy airfare is paid and a monthly allowance is given; domestic travel and insurance are on you.",
-  "stipend": "¥144,000/month (Master's); ¥143,000/month in preparatory or non-regular period",
+  "stipend": "¥144,000 (≈₹82,700)/month (Master's); ¥143,000 (≈₹82,200)/month in preparatory or non-regular period",
   "covers": [
    {
     "item": "Monthly allowance",
-    "detail": "¥143,000 during Japanese preparatory education and non-regular (research student) status; ¥144,000 as a regular Master's student; regional supplement of ¥2,000 or ¥3,000 in some areas."
+    "detail": "¥143,000 (≈₹82,200) during Japanese preparatory education and non-regular (research student) status; ¥144,000 (≈₹82,700) as a regular Master's student; regional supplement of ¥2,000 (≈₹1,100) or ¥3,000 (≈₹1,700) in some areas."
    },
    {
     "item": "Tuition",
@@ -2021,7 +2021,7 @@ window.SCHOLARSHIPS = [
     "course": "Department of Games and Interactive Arts (Master's)",
     "duration": "2 years",
     "language": "Japanese (exams in Japanese)",
-    "tuition": "¥642,960/year + ¥338,400 admission (waived for MEXT scholars)",
+    "tuition": "¥642,960 (≈₹3.69 lakh)/year + ¥338,400 (≈₹1.94 lakh) admission (waived for MEXT scholars)",
     "entry": "Bachelor's or 16 years of schooling (age-22 screening route); JLPT N1/N2, but MEXT scholarship recipients are exempt; portfolio PDF and research/production plan in Japanese",
     "link": "https://www.geidai.ac.jp/english/film/games",
     "note": "Japan's top arts university; game department opened April 2026 with 20 places.",
@@ -2038,7 +2038,7 @@ window.SCHOLARSHIPS = [
     "duration": "Unconfirmed",
     "language": "English (all classes)",
     "tuition": "Unconfirmed",
-    "entry": "No minimum GPA or English score; TOEFL/IELTS/PTE accepted; ¥35,000 application fee",
+    "entry": "No minimum GPA or English score; TOEFL/IELTS/PTE accepted; ¥35,000 (≈₹20,100) application fee",
     "link": "https://www.kmd.keio.ac.jp/admissions",
     "note": "From AY2027 KMD will not nominate for MEXT University Recommendation, but Embassy Recommendation applicants can still choose it. Period III for 2027 entry closed 10 Dec 2026.",
     "photo": {
@@ -2069,7 +2069,7 @@ window.SCHOLARSHIPS = [
     "course": "Master's in Design (Media Design or Strategic Design – Media Contents Design)",
     "duration": "2 years",
     "language": "Exam and interview can be in English",
-    "tuition": "¥535,800/year + ¥282,000 enrolment (2027 guidelines)",
+    "tuition": "¥535,800 (≈₹3.08 lakh)/year + ¥282,000 (≈₹1.62 lakh) enrolment (2027 guidelines)",
     "entry": "TOEFL iBT 44+ or IELTS 4+; 2027 exam held 28 Aug 2026",
     "link": "https://www.design.kyushu-u.ac.jp/_cms_dir/wp-content/uploads/2026/03/01-Application-Guidelines-for-2027-Masters-Program-General-Entrance-ExaminationApril-or-October-2027-Admission.pdf",
     "note": "National university; no dedicated game course, but media content and interaction design fit.",
@@ -2149,19 +2149,19 @@ window.SCHOLARSHIPS = [
   "name": "Erasmus Mundus RE:ANIMA – European Master in Animation",
   "country": "Portugal, Belgium, Ireland",
   "region_label": "Europe",
-  "card_line": "Two-year joint animation Master's in Lisbon, Genk and Dublin, full tuition plus €1,400 a month.",
+  "card_line": "Two-year joint animation Master's in Lisbon, Genk and Dublin, full tuition plus €1,400 (≈₹1.39 lakh) a month.",
   "level": "Master's (2 years, 120 ECTS)",
   "funding": "Fully funded",
-  "funding_note": "15 to 18 Erasmus Mundus scholarships per intake cover the full tuition fee plus a €1,400 monthly allowance for installation, travel and living, for up to 24 months. Without a scholarship the programme fee is €15,000 for four semesters.",
-  "stipend": "€1,400 per month, up to 24 months",
+  "funding_note": "15 to 18 Erasmus Mundus scholarships per intake cover the full tuition fee plus a €1,400 (≈₹1.39 lakh) monthly allowance for installation, travel and living, for up to 24 months. Without a scholarship the programme fee is €15,000 (≈₹14.9 lakh) for four semesters.",
+  "stipend": "€1,400 (≈₹1.39 lakh) per month, up to 24 months",
   "covers": [
    {
     "item": "Tuition",
-    "detail": "Full tuition fee covered for scholarship holders (programme fee is €15,000 for the whole course otherwise)"
+    "detail": "Full tuition fee covered for scholarship holders (programme fee is €15,000 (≈₹14.9 lakh) for the whole course otherwise)"
    },
    {
     "item": "Monthly allowance",
-    "detail": "€1,400 per month during academic activities, max 24 months"
+    "detail": "€1,400 (≈₹1.39 lakh) per month during academic activities, max 24 months"
    },
    {
     "item": "Travel and installation",
@@ -2219,7 +2219,7 @@ window.SCHOLARSHIPS = [
     "course": "RE:ANIMA – European Master in Animation",
     "duration": "Part of 2-year joint programme",
     "language": "Unconfirmed (application requires English B2)",
-    "tuition": "Covered for scholarship holders; €15,000 total otherwise",
+    "tuition": "Covered for scholarship holders; €15,000 (≈₹14.9 lakh) total otherwise",
     "entry": "Animation/film BA or animation experience, portfolio, showreel",
     "link": "https://www.reanima.eu/about/about-the-master",
     "note": "Focus on animation creativity, storytelling and artistic research",
@@ -2315,11 +2315,11 @@ window.SCHOLARSHIPS = [
   "name": "Erasmus Mundus DigiCrea – Digital Creativity Arts & Science",
   "country": "France, Portugal, Poland",
   "region_label": "Europe",
-  "card_line": "Two-year joint Master's in digital creation across France, Portugal and Poland, no tuition, €1,400 a month.",
+  "card_line": "Two-year joint Master's in digital creation across France, Portugal and Poland, no tuition, €1,400 (≈₹1.39 lakh) a month.",
   "level": "Master's (2 years, 120 ECTS, multiple diploma)",
   "funding": "Fully funded",
-  "funding_note": "Erasmus Mundus scholarship holders get €1,400 a month for 24 months (max €33,600). No student, scholarship holder or not, pays tuition. The allowance is meant to cover travel, visa, installation and living costs, paid into the student's account. About 16 scholarships per cohort.",
-  "stipend": "€1,400 per month for 24 months",
+  "funding_note": "Erasmus Mundus scholarship holders get €1,400 (≈₹1.39 lakh) a month for 24 months (max €33,600 (≈₹33.3 lakh)). No student, scholarship holder or not, pays tuition. The allowance is meant to cover travel, visa, installation and living costs, paid into the student's account. About 16 scholarships per cohort.",
+  "stipend": "€1,400 (≈₹1.39 lakh) per month for 24 months",
   "covers": [
    {
     "item": "Tuition",
@@ -2327,7 +2327,7 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Monthly allowance",
-    "detail": "€1,400 per month for 24 months, up to €33,600 in total"
+    "detail": "€1,400 (≈₹1.39 lakh) per month for 24 months, up to €33,600 (≈₹33.3 lakh) in total"
    },
    {
     "item": "Travel, visa, installation",
@@ -2483,175 +2483,15 @@ window.SCHOLARSHIPS = [
   ]
  },
  {
-  "id": "mext-stc",
-  "name": "MEXT Scholarship – Specialized Training College Students",
-  "country": "Japan",
-  "region_label": "East Asia",
-  "card_line": "A Japanese language year, then a 2-year senmon gakko course; tuition waived plus ¥117,000 a month.",
-  "level": "Vocational (specialized training college, 2-year course after 1 preparatory year)",
-  "funding": "Fully funded",
-  "funding_note": "Japanese government scholarship. Entrance, matriculation and tuition fees are waived at the preparatory school and the college, with a monthly allowance of ¥117,000 and a flight to Japan. Dormitory housing is generally available in the preparatory year, but rent is paid from the allowance.",
-  "stipend": "¥117,000 per month (about Rs.68,800 per the Embassy), plus ¥2,000–3,000 in designated regions",
-  "covers": [
-   {
-    "item": "Tuition",
-    "detail": "Entrance exam, matriculation and tuition fees waived at the preparatory institution and the specialized training college"
-   },
-   {
-    "item": "Monthly allowance",
-    "detail": "¥117,000 per month, plus a ¥2,000 or ¥3,000 regional supplement in designated areas; amounts may change by fiscal year"
-   },
-   {
-    "item": "Travel",
-    "detail": "Economy ticket to Japan; return ticket only if you graduate and go home at the end of the scholarship"
-   },
-   {
-    "item": "Housing",
-    "detail": "Dormitory generally available during the preparatory year; no separate housing allowance stated"
-   },
-   {
-    "item": "Language training",
-    "detail": "One-year intensive Japanese and preparatory course at a MEXT-designated institution"
-   }
-  ],
-  "eligibility": [
-   {
-    "item": "Academic minimum",
-    "detail": "India Embassy: at least 60% in Grade 12 (or 60% in Grade 10 plus expected 60%+ in Grade 12). Completion of 12 years of schooling."
-   },
-   {
-    "item": "Work experience",
-    "detail": "Not required"
-   },
-   {
-    "item": "Language",
-    "detail": "No Japanese certificate required, but you must be willing to study in Japanese; all college classes are in Japanese. The written test covers Japanese, English and Mathematics."
-   },
-   {
-    "item": "Age",
-    "detail": "2027 cycle: born on or after 2 April 2002. The 2028 cycle limit is not published yet."
-   },
-   {
-    "item": "Portfolio",
-    "detail": "Not required"
-   }
-  ],
-  "academic_min": "60% in Grade 12",
-  "above_70": false,
-  "cycle": {
-   "intake": "April 2028 (2028 programme)",
-   "opens": "Around April 2027 (Study in Japan says recruitment runs April to May of the year before arrival)",
-   "deadline": "Unconfirmed (2027 cycle closed 25 May 2026)",
-   "status": "Opens soon"
-  },
-  "how_to_apply": [
-   "Watch the Embassy of Japan in India's Specialized Training College page from about April 2027 for the 2028 forms.",
-   "Choose field A (Technology) or F (Culture and General Education) and up to two subjects such as Computer, Information Processing, Animation or Design.",
-   "Send the application form, documents, health certificate and recommendation by post, courier or in person to the office for your state (email not accepted).",
-   "Shortlisted candidates sit a written test (Japanese, English, Mathematics, no calculators) and an online interview.",
-   "Passing candidates are recommended to MEXT, which picks grantees and assigns the college; you cannot choose or object to the placement."
-  ],
-  "programs": [
-   {
-    "institute": "Nippon Engineering College (Nihon Kogakuin)",
-    "city": "Tokyo (Kamata)",
-    "course": "Game Creator Department (ゲームクリエイター科)",
-    "duration": "2 years",
-    "language": "Japanese",
-    "tuition": "Waived under MEXT",
-    "entry": "MEXT placement after the preparatory year",
-    "link": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_gamecreator_2years.pdf",
-    "note": "Game programming, game graphics, game maths, game design, game engines, graduation project. MEXT assigns the college, so placement here is not guaranteed.",
-    "photo": {
-     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamata_Campus_of_Nihon_Kogakuin_College_and_Tokyo_University_of_Technology_2023-12-10.jpg?width=960",
-     "page": "https://commons.wikimedia.org/wiki/File:Kamata_Campus_of_Nihon_Kogakuin_College_and_Tokyo_University_of_Technology_2023-12-10.jpg",
-     "caption": "Kamata campus of Nihon Kogakuin College, Tokyo"
-    }
-   },
-   {
-    "institute": "Japan Electronics College (日本電子専門学校)",
-    "city": "Tokyo",
-    "course": "Game Production (ゲーム制作科)",
-    "duration": "2 years",
-    "language": "Japanese",
-    "tuition": "Waived under MEXT",
-    "entry": "MEXT placement after the preparatory year",
-    "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004671/index.html",
-    "note": "The school also has a 2-year Game Planning course; only 2-year courses qualify for this scholarship",
-    "photo": null
-   },
-   {
-    "institute": "Japan Electronics College (日本電子専門学校)",
-    "city": "Tokyo",
-    "course": "Game Planning (ゲーム企画科)",
-    "duration": "2 years",
-    "language": "Japanese",
-    "tuition": "Waived under MEXT",
-    "entry": "MEXT placement after the preparatory year",
-    "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004673/index.html",
-    "note": "Game design and planning track",
-    "photo": null
-   }
-  ],
-  "fit": "Suits school leavers who want fully funded training for Japan's game industry: only 60% in Grade 12 is needed and no portfolio. It is a vocational certificate, not a Master's, everything is taught in Japanese, MEXT picks the college, and four-year game courses such as HAL's are not eligible.",
-  "sources": [
-   {
-    "label": "Embassy of Japan in India – Specialized Training College (2027)",
-    "url": "https://www.in.emb-japan.go.jp/Education/Specialised_Student.html"
-   },
-   {
-    "label": "Study in Japan – Specialized Training College applications",
-    "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-specialized.html"
-   },
-   {
-    "label": "MEXT 2027 Guidelines – Specialized Training College (PDF)",
-    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_SpecializedTraining_E.pdf"
-   },
-   {
-    "label": "MEXT 2027 Majors list – Specialized Training College (PDF)",
-    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Majors_SpecializedTraining.pdf"
-   },
-   {
-    "label": "Nippon Engineering College – Game Creator (PDF)",
-    "url": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_gamecreator_2years.pdf"
-   }
-  ],
-  "unconfirmed": [
-   "2028 cycle dates and birth-date limit (2027 limit: born on or after 2 April 2002)",
-   "Whether MEXT would place a scholar in a game course (games are not named in the majors list; closest are Computer, Information Processing, Animation, Design)",
-   "Whether holders of a bachelor's degree are treated differently in India's screening"
-  ],
-  "short": "MEXT Specialized Training College",
-  "deadline_iso": null,
-  "group": "extra",
-  "plan": {
-   "start": "Apr",
-   "open": [
-    "Apr",
-    -1
-   ],
-   "close": [
-    "May",
-    -1
-   ],
-   "rule": "Age limit moves each round (2027 round: born on or after 2 Apr 2002).",
-   "known": {}
-  },
-  "colors": [
-   "#FFFFFF",
-   "#BC002D"
-  ]
- },
- {
   "id": "csc-china",
   "name": "Chinese Government Scholarship (CSC)",
   "country": "China",
   "region_label": "East Asia",
-  "card_line": "Full CSC award: tuition, campus housing, insurance and CNY 3,000 a month for an English-taught Master's.",
+  "card_line": "Full CSC award: tuition, campus housing, insurance and CNY 3,000 (≈₹41,500) a month for an English-taught Master's.",
   "level": "Master's (usually 2 years); also bachelor's via the bilateral route",
   "funding": "Fully funded",
   "funding_note": "The full Chinese Government Scholarship waives tuition and gives free on-campus housing (or a housing subsidy), comprehensive medical insurance and a monthly stipend. Partial awards also exist, so check which one is offered. Airfare is not listed as covered on the pages read.",
-  "stipend": "CNY 3,000 per month for Master's (CNY 2,500 bachelor's, CNY 3,500 doctoral)",
+  "stipend": "CNY 3,000 (≈₹41,500) per month for Master's (CNY 2,500 (≈₹34,600) bachelor's, CNY 3,500 (≈₹48,500) doctoral)",
   "covers": [
    {
     "item": "Tuition",
@@ -2659,11 +2499,11 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Housing",
-    "detail": "Free university dormitory (usually twin room), or CNY 700 per month subsidy for Master's students if off-campus living is allowed"
+    "detail": "Free university dormitory (usually twin room), or CNY 700 (≈₹9,700) per month subsidy for Master's students if off-campus living is allowed"
    },
    {
     "item": "Monthly stipend",
-    "detail": "CNY 3,000 per month for Master's students"
+    "detail": "CNY 3,000 (≈₹41,500) per month for Master's students"
    },
    {
     "item": "Insurance",
@@ -2817,11 +2657,11 @@ window.SCHOLARSHIPS = [
   "name": "Brunei Darussalam Government Scholarship (BDGS)",
   "country": "Brunei",
   "region_label": "Southeast Asia",
-  "card_line": "Brunei government award with tuition, housing, flights and BND 650 a month; UTB offers game development.",
+  "card_line": "Brunei government award with tuition, housing, flights and BND 650 (≈₹46,400) a month; UTB offers game development.",
   "level": "Bachelor's, diploma or Master's",
   "funding": "Fully funded",
   "funding_note": "Covers programme fees, a room in the university residential college, one economy flight each way, comprehensive insurance and monthly personal and meal allowances, plus a yearly book allowance. No family allowances.",
-  "stipend": "BND 500 personal + BND 150 meals per month; BND 600 books per year",
+  "stipend": "BND 500 (≈₹35,700) personal + BND 150 (≈₹10,700) meals per month; BND 600 (≈₹42,800) books per year",
   "covers": [
    {
     "item": "Tuition",
@@ -2833,15 +2673,15 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Monthly allowance",
-    "detail": "BND 500 personal allowance and BND 150 meals allowance"
+    "detail": "BND 500 (≈₹35,700) personal allowance and BND 150 (≈₹10,700) meals allowance"
    },
    {
     "item": "Books",
-    "detail": "BND 600 per year"
+    "detail": "BND 600 (≈₹42,800) per year"
    },
    {
     "item": "Travel",
-    "detail": "One economy ticket to Brunei and one home after completion; baggage shipment home up to BND 500 for non-ASEAN scholars"
+    "detail": "One economy ticket to Brunei and one home after completion; baggage shipment home up to BND 500 (≈₹35,700) for non-ASEAN scholars"
    },
    {
     "item": "Insurance",
@@ -2972,11 +2812,11 @@ window.SCHOLARSHIPS = [
   "name": "Commonwealth Master's Scholarships (UK)",
   "country": "United Kingdom",
   "region_label": "UK",
-  "card_line": "UK-funded one-year Master's: tuition, flights and £1,712–£2,000 a month, for development-linked study.",
+  "card_line": "UK-funded one-year Master's: tuition, flights and £1,712–£2,000 (≈₹2.03 lakh–₹2.37 lakh) a month, for development-linked study.",
   "level": "Master's (usually 1 year, taught)",
   "funding": "Fully funded",
   "funding_note": "Funded by the UK Foreign, Commonwealth and Development Office through the Commonwealth Scholarship Commission. Covers full approved tuition, return airfare, a monthly stipend and a study travel grant. Applicants must show their study supports development in their home country.",
-  "stipend": "£1,712 per month (£2,000 in the London area)",
+  "stipend": "£1,712 (≈₹2.03 lakh) per month (£2,000 (≈₹2.37 lakh) in the London area)",
   "covers": [
    {
     "item": "Tuition",
@@ -2984,7 +2824,7 @@ window.SCHOLARSHIPS = [
    },
    {
     "item": "Monthly stipend",
-    "detail": "£1,712 per month, or £2,000 per month at universities in the London area"
+    "detail": "£1,712 (≈₹2.03 lakh) per month, or £2,000 (≈₹2.37 lakh) per month at universities in the London area"
    },
    {
     "item": "Travel",
@@ -3042,7 +2882,7 @@ window.SCHOLARSHIPS = [
     "course": "Professional Masters in Games Development (MProf)",
     "duration": "12 months full-time (September start)",
     "language": "English",
-    "tuition": "£19,950 per year (2026/27 and 2027/28); would be covered by the scholarship",
+    "tuition": "£19,950 (≈₹23.7 lakh) per year (2026/27 and 2027/28); would be covered by the scholarship",
     "entry": "2:1 honours in art, code, design, game production or audio (2:2 considered with a strong Portfolio of Evidence), personal statement, portfolio",
     "link": "https://www.abertay.ac.uk/studying/postgraduate/mprof-professional-masters-in-games-development",
     "note": "Portfolio must show a core games role such as programming or design",
@@ -3058,7 +2898,7 @@ window.SCHOLARSHIPS = [
     "course": "MA Games Design",
     "duration": "1 year full-time (September) or 16 months (January)",
     "language": "English",
-    "tuition": "£17,000 per year (2026-27, international); would be covered by the scholarship",
+    "tuition": "£17,000 (≈₹20.2 lakh) per year (2026-27, international); would be covered by the scholarship",
     "entry": "2:2 minimum, normally in games design, development, programming or computer science; IELTS 6.0",
     "link": "https://tees.ac.uk/postgraduate_courses/Computer_Games/MA_Games_Design.cfm",
     "note": "A non-computing bachelor's may need a strong portfolio to be considered relevant",
@@ -3114,5 +2954,759 @@ window.SCHOLARSHIPS = [
    "#FFFFFF",
    "#C8102E"
   ]
+ },
+ {
+  "id": "mext-stc",
+  "name": "MEXT Scholarship – Specialized Training College Students",
+  "country": "Japan",
+  "region_label": "East Asia",
+  "card_line": "A Japanese language year, then a 2-year senmon gakko course; tuition waived plus ¥117,000 (≈₹67,200) a month.",
+  "level": "Vocational (specialized training college, 2-year course after 1 preparatory year)",
+  "funding": "Fully funded",
+  "funding_note": "Japanese government scholarship. Entrance, matriculation and tuition fees are waived at the preparatory school and the college, with a monthly allowance of ¥117,000 (≈₹67,200) and a flight to Japan. Dormitory housing is generally available in the preparatory year, but rent is paid from the allowance.",
+  "stipend": "¥117,000 (≈₹67,200) per month (about Rs.68,800 per the Embassy), plus ¥2,000–3,000 (≈₹1,100–₹1,700) in designated regions",
+  "covers": [
+   {
+    "item": "Tuition",
+    "detail": "Entrance exam, matriculation and tuition fees waived at the preparatory institution and the specialized training college"
+   },
+   {
+    "item": "Monthly allowance",
+    "detail": "¥117,000 (≈₹67,200) per month, plus a ¥2,000 (≈₹1,100) or ¥3,000 (≈₹1,700) regional supplement in designated areas; amounts may change by fiscal year"
+   },
+   {
+    "item": "Travel",
+    "detail": "Economy ticket to Japan; return ticket only if you graduate and go home at the end of the scholarship"
+   },
+   {
+    "item": "Housing",
+    "detail": "Dormitory generally available during the preparatory year; no separate housing allowance stated"
+   },
+   {
+    "item": "Language training",
+    "detail": "One-year intensive Japanese and preparatory course at a MEXT-designated institution"
+   }
+  ],
+  "eligibility": [
+   {
+    "item": "Academic minimum",
+    "detail": "India Embassy: at least 60% in Grade 12 (or 60% in Grade 10 plus expected 60%+ in Grade 12). Completion of 12 years of schooling."
+   },
+   {
+    "item": "Work experience",
+    "detail": "Not required"
+   },
+   {
+    "item": "Language",
+    "detail": "No Japanese certificate required, but you must be willing to study in Japanese; all college classes are in Japanese. The written test covers Japanese, English and Mathematics."
+   },
+   {
+    "item": "Age",
+    "detail": "2027 cycle: born on or after 2 April 2002. The 2028 cycle limit is not published yet."
+   },
+   {
+    "item": "Portfolio",
+    "detail": "Not required"
+   }
+  ],
+  "academic_min": "60% in Grade 12",
+  "above_70": false,
+  "cycle": {
+   "intake": "April 2028 (2028 programme)",
+   "opens": "Around April 2027 (Study in Japan says recruitment runs April to May of the year before arrival)",
+   "deadline": "Unconfirmed (2027 cycle closed 25 May 2026)",
+   "status": "Opens soon"
+  },
+  "how_to_apply": [
+   "Watch the Embassy of Japan in India's Specialized Training College page from about April 2027 for the 2028 forms.",
+   "Choose field A (Technology) or F (Culture and General Education) and up to two subjects such as Computer, Information Processing, Animation or Design.",
+   "Send the application form, documents, health certificate and recommendation by post, courier or in person to the office for your state (email not accepted).",
+   "Shortlisted candidates sit a written test (Japanese, English, Mathematics, no calculators) and an online interview.",
+   "Passing candidates are recommended to MEXT, which picks grantees and assigns the college; you cannot choose or object to the placement."
+  ],
+  "programs": [
+   {
+    "institute": "Nippon Engineering College (Nihon Kogakuin)",
+    "city": "Tokyo (Kamata)",
+    "course": "Game Creator Department (ゲームクリエイター科)",
+    "duration": "2 years",
+    "language": "Japanese",
+    "tuition": "Waived under MEXT",
+    "entry": "MEXT placement after the preparatory year",
+    "link": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_gamecreator_2years.pdf",
+    "note": "Game programming, game graphics, game maths, game design, game engines, graduation project. MEXT assigns the college, so placement here is not guaranteed.",
+    "photo": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamata_Campus_of_Nihon_Kogakuin_College_and_Tokyo_University_of_Technology_2023-12-10.jpg?width=960",
+     "page": "https://commons.wikimedia.org/wiki/File:Kamata_Campus_of_Nihon_Kogakuin_College_and_Tokyo_University_of_Technology_2023-12-10.jpg",
+     "caption": "Kamata campus of Nihon Kogakuin College, Tokyo"
+    }
+   },
+   {
+    "institute": "Japan Electronics College (日本電子専門学校)",
+    "city": "Tokyo",
+    "course": "Game Production (ゲーム制作科)",
+    "duration": "2 years",
+    "language": "Japanese",
+    "tuition": "Waived under MEXT",
+    "entry": "MEXT placement after the preparatory year",
+    "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004671/index.html",
+    "note": "The school also has a 2-year Game Planning course; only 2-year courses qualify for this scholarship",
+    "photo": null
+   },
+   {
+    "institute": "Japan Electronics College (日本電子専門学校)",
+    "city": "Tokyo",
+    "course": "Game Planning (ゲーム企画科)",
+    "duration": "2 years",
+    "language": "Japanese",
+    "tuition": "Waived under MEXT",
+    "entry": "MEXT placement after the preparatory year",
+    "link": "https://manabi.benesse.ne.jp/senmon/school/7J56/dept/00000000000004673/index.html",
+    "note": "Game design and planning track",
+    "photo": null
+   }
+  ],
+  "fit": "Suits school leavers who want fully funded training for Japan's game industry: only 60% in Grade 12 is needed and no portfolio. It is a vocational certificate, not a Master's, everything is taught in Japanese, MEXT picks the college, and four-year game courses such as HAL's are not eligible.",
+  "sources": [
+   {
+    "label": "Embassy of Japan in India – Specialized Training College (2027)",
+    "url": "https://www.in.emb-japan.go.jp/Education/Specialised_Student.html"
+   },
+   {
+    "label": "Study in Japan – Specialized Training College applications",
+    "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-specialized.html"
+   },
+   {
+    "label": "MEXT 2027 Guidelines – Specialized Training College (PDF)",
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_SpecializedTraining_E.pdf"
+   },
+   {
+    "label": "MEXT 2027 Majors list – Specialized Training College (PDF)",
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Majors_SpecializedTraining.pdf"
+   },
+   {
+    "label": "Nippon Engineering College – Game Creator (PDF)",
+    "url": "https://www.neec.ac.jp/common/pdf/announcement/3220/neec/creators_gamecreator_2years.pdf"
+   }
+  ],
+  "unconfirmed": [
+   "2028 cycle dates and birth-date limit (2027 limit: born on or after 2 April 2002)",
+   "Whether MEXT would place a scholar in a game course (games are not named in the majors list; closest are Computer, Information Processing, Animation, Design)",
+   "Whether holders of a bachelor's degree are treated differently in India's screening"
+  ],
+  "short": "MEXT Specialized Training College",
+  "deadline_iso": null,
+  "group": "exp",
+  "plan": {
+   "start": "Apr",
+   "open": [
+    "Apr",
+    -1
+   ],
+   "close": [
+    "May",
+    -1
+   ],
+   "rule": "Age limit moves each round (2027 round: born on or after 2 Apr 2002).",
+   "known": {}
+  },
+  "colors": [
+   "#FFFFFF",
+   "#BC002D"
+  ],
+  "kind": "Training"
+ },
+ {
+  "id": "nodeg-mext-kosen",
+  "name": "MEXT Scholarship: College of Technology (KOSEN)",
+  "country": "Japan",
+  "region_label": "East Asia",
+  "kind": "Training",
+  "card_line": "4 years in Japan with ¥117,000 (≈₹67,200) a month, no fees and airfare; needs 65% in Class 10, not Class 12.",
+  "level": "Associate diploma (1-year Japanese prep + years 3-5 of a KOSEN)",
+  "funding": "Fully funded",
+  "funding_note": "Tuition, entrance and matriculation fees waived, monthly stipend and an economy return ticket. Accommodation is paid by the student from the stipend.",
+  "stipend": "¥117,000 (≈₹67,200) a month (about Rs 68,800, per the Embassy of Japan in India), plus ¥2,000–3,000 (≈₹1,100–₹1,700) in some regions",
+  "covers": [
+   {
+    "item": "Tuition",
+    "detail": "Entrance exam, matriculation and tuition fees waived at the KOSEN and the prep school"
+   },
+   {
+    "item": "Stipend",
+    "detail": "¥117,000 (≈₹67,200) a month"
+   },
+   {
+    "item": "Travel",
+    "detail": "Economy ticket from the nearest international airport to Japan"
+   },
+   {
+    "item": "Not covered",
+    "detail": "Accommodation, domestic travel and airport fees"
+   }
+  ],
+  "eligibility": [
+   {
+    "item": "Academic minimum",
+    "detail": "At least 65% in Grade 10 (Embassy of Japan in India). Guidelines ask for 11 years of schooling; Class 12 marks are not the bar."
+   },
+   {
+    "item": "Work experience",
+    "detail": "Not required"
+   },
+   {
+    "item": "Language",
+    "detail": "Must be willing to learn Japanese and study in Japanese; no score required, Japanese ability preferred"
+   },
+   {
+    "item": "Age",
+    "detail": "Born on or after 2 April 2002 for the 2027 round; the 2028 cut-off is Unconfirmed"
+   },
+   {
+    "item": "Portfolio",
+    "detail": "Not required"
+   }
+  ],
+  "academic_min": "65% in Grade 10",
+  "above_70": false,
+  "cycle": {
+   "intake": "April (2027 round: April 2027 to March 2031)",
+   "opens": "Unconfirmed",
+   "deadline": "25 May 2026 for the 2027 intake; the 2028 round's deadline is Unconfirmed",
+   "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+   "Watch the Embassy of Japan in India education page for the next College of Technology round",
+   "Send the application by post or courier to the embassy or consulate before the deadline (email not accepted)",
+   "Sit the written exam and online interview",
+   "Pick up to three fields; choose (C) Information, Communication and Network Engineering for software and games"
+  ],
+  "programs": [
+   {
+    "institute": "A KOSEN (National Institute of Technology) chosen by MEXT",
+    "city": "Japan (placed by MEXT)",
+    "course": "Field (C): Information, Communication and Network Engineering",
+    "duration": "4 years incl. 1-year Japanese prep",
+    "language": "Japanese",
+    "tuition": "Waived",
+    "entry": "65% in Grade 10, born on/after 2 Apr 2002 (2027 round)",
+    "link": "https://www.in.emb-japan.go.jp/Education/Technology_Student.html",
+    "note": "Not a game course; a bachelor's needs a further 2-year advanced course and the NIAD-QE exam",
+    "photo": null
+   }
+  ],
+  "fit": "Suits young school leavers who want a fully funded government route that ignores Class 12 marks; at least 65% in Grade 10 is needed. It is engineering, not game design, taught in Japanese, and ends in an associate diploma. The 2028 age cut-off still needs checking.",
+  "sources": [
+   {
+    "label": "Embassy of Japan in India: College of Technology",
+    "url": "https://www.in.emb-japan.go.jp/Education/Technology_Student.html"
+   },
+   {
+    "label": "MEXT 2027 College of Technology guidelines",
+    "url": "https://www.studyinjapan.go.jp/en/_mt/2026/04/2027_Guidelines_CofTechnology_E.pdf"
+   },
+   {
+    "label": "Consulate-General of Japan in Chennai: 2027 KOSEN",
+    "url": "https://www.chennai.in.emb-japan.go.jp/itpr_ja/11_000001_00448.html"
+   }
+  ],
+  "unconfirmed": [
+   "Birth-date cut-off for the 2028 round",
+   "Opening and closing dates of the 2028 round",
+   "Whether a field covering game development is offered at any KOSEN",
+   "Written exam date (Delhi page says 12 July 2026, Chennai page says 21 June 2026)"
+  ],
+  "plan": {
+   "start": "Apr",
+   "open": null,
+   "close": [
+    "May",
+    -1
+   ],
+   "known": {}
+  },
+  "short": "MEXT KOSEN",
+  "deadline_iso": null,
+  "group": "exp",
+  "colors": [
+   "#FFFFFF",
+   "#BC002D"
+  ]
+ },
+ {
+  "id": "nodeg-germany-ausbildung",
+  "name": "German apprenticeship (Ausbildung) with training visa",
+  "country": "Germany",
+  "region_label": "Europe",
+  "kind": "Apprenticeship",
+  "card_line": "Paid 3-year apprenticeship, e.g. Designer for Immersive Media (3D, AR/VR), on a training visa.",
+  "level": "State-recognised vocational qualification (dual apprenticeship)",
+  "funding": "Paid",
+  "funding_note": "The company pays a training salary; €1,048 (≈₹1.04 lakh) gross a month counts as enough for the visa (2026 figure). No tuition.",
+  "stipend": "Training salary set by the company; €1,048 (≈₹1.04 lakh) gross / €822 (≈₹81,600) net a month is the visa's sufficiency line (2026)",
+  "covers": [
+   {
+    "item": "Salary",
+    "detail": "Monthly training pay from the employer"
+   },
+   {
+    "item": "Tuition",
+    "detail": "None charged; vocational school is part of the apprenticeship"
+   },
+   {
+    "item": "After",
+    "detail": "Up to 18 months to look for work; settlement possible after 2 years of work"
+   }
+  ],
+  "eligibility": [
+   {
+    "item": "Academic minimum",
+    "detail": "A training contract; the job-search visa needs a school certificate that gives access to higher education"
+   },
+   {
+    "item": "Work experience",
+    "detail": "Not required"
+   },
+   {
+    "item": "Language",
+    "detail": "German B1 normally"
+   },
+   {
+    "item": "Age",
+    "detail": "Under 35 for the visa to search for a training place; none stated for the training visa"
+   },
+   {
+    "item": "Portfolio",
+    "detail": "Not required by law; useful when applying to companies"
+   }
+  ],
+  "academic_min": "Training place offered by a company",
+  "above_70": false,
+  "cycle": {
+   "intake": "Set by each company",
+   "opens": "Year-round (company hiring)",
+   "deadline": "Set by each company",
+   "status": "Unconfirmed"
+  },
+  "how_to_apply": [
+   "Reach German B1",
+   "Find a company offering an Ausbildung place, e.g. Gestalter/in für immersive Medien or Fachinformatiker/in",
+   "Sign the training contract, then apply for the vocational training visa",
+   "Or apply first for the 9-month visa to search for a training place (under 35, B1, blocked account)"
+  ],
+  "programs": [
+   {
+    "institute": "Any training company + vocational school (e.g. OSZ Kommunikation, Information- und Medientechnik, Berlin)",
+    "city": "Germany",
+    "course": "Gestalter/in für immersive Medien (Designer for Immersive Media)",
+    "duration": "3 years",
+    "language": "German",
+    "tuition": "None",
+    "entry": "Training contract, German B1",
+    "link": "https://www.ihk.de/berlin/ausbildung/ausbildungsberufe-von-a-bis-z/gestaltung-immersive-medien-5688836",
+    "note": "Covers 3D models, animation, virtual environments, AR/VR/XR; games are not named",
+    "photo": null
+   }
+  ],
+  "fit": "Suits people without a degree who want paid training in German media and XR studios, with a path to staying and working. You need German at B1 and a company willing to train you from abroad. It is not a game design course, though immersive media sits close.",
+  "sources": [
+   {
+    "label": "Make it in Germany: visa for vocational training",
+    "url": "https://www.make-it-in-germany.com/en/visa-residence/types/training"
+   },
+   {
+    "label": "IHK Berlin: Gestalter/in für immersive Medien",
+    "url": "https://www.ihk.de/berlin/ausbildung/ausbildungsberufe-von-a-bis-z/gestaltung-immersive-medien-5688836"
+   }
+  ],
+  "unconfirmed": [
+   "Typical training pay for this trade",
+   "Whether an Indian Class 12 counts as giving access to higher education",
+   "Usual start month (often August or September)",
+   "How many companies take non-EU apprentices in this trade"
+  ],
+  "plan": {
+   "start": "Aug",
+   "open": null,
+   "close": null,
+   "rolling": true,
+   "rule": "German B1 and a training contract with a company before the visa.",
+   "known": {}
+  },
+  "short": "Paid apprenticeship in Germany",
+  "deadline_iso": null,
+  "group": "exp",
+  "colors": [
+   "#000000",
+   "#DD0000",
+   "#FFCE00"
+  ]
+ },
+ {
+  "id": "nodeg-solitude-fellowship",
+  "name": "Akademie Schloss Solitude Fellowship",
+  "country": "Germany",
+  "region_label": "Europe",
+  "kind": "Residency",
+  "card_line": "6–9 months in Stuttgart: €1,300 (≈₹1.29 lakh) a month, free studio flat and travel; open to digital artists of any age.",
+  "level": "Artist residency (no degree)",
+  "funding": "Fully funded",
+  "funding_note": "Monthly stipend, furnished live/work studio with utilities and a one-time travel allowance.",
+  "stipend": "€1,300 (≈₹1.29 lakh) a month",
+  "covers": [
+   {
+    "item": "Stipend",
+    "detail": "€1,300 (≈₹1.29 lakh) a month"
+   },
+   {
+    "item": "Housing",
+    "detail": "Furnished live/work studio in Stuttgart incl. utilities"
+   },
+   {
+    "item": "Travel",
+    "detail": "One-time allowance for arrival and departure (amount not stated)"
+   }
+  ],
+  "eligibility": [
+   {
+    "item": "Academic minimum",
+    "detail": "No degree; 'completed training' then 2–10 years of independent practice"
+   },
+   {
+    "item": "Work experience",
+    "detail": "2–10 years of independent practice"
+   },
+   {
+    "item": "Language",
+    "detail": "Not stated"
+   },
+   {
+    "item": "Age",
+    "detail": "Any age"
+   },
+   {
+    "item": "Portfolio",
+    "detail": "Required in the application"
+   }
+  ],
+  "academic_min": "None stated",
+  "above_70": false,
+  "cycle": {
+   "intake": "Fellowships 2026–2028",
+   "opens": "15 October 2025",
+   "deadline": "14 November 2025 (stage 2: 19 December 2025)",
+   "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+   "Send the short open application in the call window",
+   "If invited, send the full application in stage 2",
+   "Apply in the DIGITAL sphere (new media and digital art)"
+  ],
+  "programs": [
+   {
+    "institute": "Akademie Schloss Solitude",
+    "city": "Stuttgart",
+    "course": "Solitude Fellowship (DIGITAL sphere)",
+    "duration": "6 or 9 months",
+    "language": "Not stated",
+    "tuition": "None",
+    "entry": "2–10 years of independent practice; current students excluded",
+    "link": "https://www.akademie-solitude.de/en/news/ausschreibung-der-solitude-stipendien-2026-2028/",
+    "note": "Games are not named; digital art is",
+    "photo": null
+   }
+  ],
+  "fit": "Suits makers of art-led, experimental games who want paid time in Germany, with no degree or age limit. Current students are excluded, and you need at least two years of independent practice to show.",
+  "sources": [
+   {
+    "label": "Solitude Fellowships 2026–2028 call",
+    "url": "https://www.akademie-solitude.de/en/news/ausschreibung-der-solitude-stipendien-2026-2028/"
+   },
+   {
+    "label": "DAAD: Akademie Schloss Solitude",
+    "url": "https://www.daad.de/en/studying-in-germany/scholarships/music-art/schloss-solitude/"
+   }
+  ],
+  "unconfirmed": [
+   "Date of the next call (the last one was for 2026–2028)",
+   "Whether self-taught practice counts as 'completed training'",
+   "Whether game projects are accepted under DIGITAL",
+   "Fellowship start months"
+  ],
+  "plan": {
+   "start": "Jan",
+   "open": [
+    "Oct",
+    -1
+   ],
+   "close": [
+    "Nov",
+    -1
+   ],
+   "known": {}
+  },
+  "short": "Akademie Schloss Solitude",
+  "deadline_iso": null,
+  "group": "exp",
+  "colors": [
+   "#000000",
+   "#DD0000",
+   "#FFCE00"
+  ]
+ },
+ {
+  "id": "nodeg-tokas",
+  "name": "TOKAS International Creator Residency",
+  "country": "Japan",
+  "region_label": "Tokyo, Japan",
+  "kind": "Residency",
+  "card_line": "Three months in Tokyo with airfare, a room, a daily allowance and a creative fee paid",
+  "level": "3-month residency",
+  "funding": "Fully funded",
+  "funding_note": "Airfare, living expenses, creative fee, single room and shared studio are covered. 20.42% Japanese income tax is deducted from the allowance and fee.",
+  "stipend": "JPY 4,200 (≈₹2,400) per day living expenses plus JPY 300,000 (≈₹1.72 lakh) creative fee",
+  "covers": [
+   {
+    "item": "Travel",
+    "detail": "Round-trip economy airfare from your nearest airport to Tokyo"
+   },
+   {
+    "item": "Living",
+    "detail": "JPY 4,200 (≈₹2,400) per day"
+   },
+   {
+    "item": "Creative fee",
+    "detail": "JPY 300,000 (≈₹1.72 lakh)"
+   },
+   {
+    "item": "Housing",
+    "detail": "Single 25 m² room"
+   },
+   {
+    "item": "Workspace",
+    "detail": "Shared studio"
+   }
+  ],
+  "eligibility": [
+   {
+    "item": "Academic minimum",
+    "detail": "No degree required; students are not eligible (PhD candidates excepted)"
+   },
+   {
+    "item": "Work experience",
+    "detail": "At least 5 years of experience in visual arts (including media art), design or architecture"
+   },
+   {
+    "item": "Language",
+    "detail": "Enough English to communicate with residents and staff"
+   },
+   {
+    "item": "Age",
+    "detail": "No age limit stated"
+   },
+   {
+    "item": "Portfolio",
+    "detail": "PDF portfolio, max 6 A4 pages, up to 3 projects, plus two recommendation letters"
+   }
+  ],
+  "academic_min": "None stated",
+  "above_70": null,
+  "cycle": {
+   "intake": "May 2027 to Mar 2028 (2027 programme)",
+   "opens": "19 May 2026 (2027 call)",
+   "deadline": "16 Jun 2026 (2027 call)",
+   "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+   "Download the ICR application package and outline from the TOKAS open call page",
+   "Fill in the PDF application form in English",
+   "Upload the form, two recommendation letters and a portfolio through the online form"
+  ],
+  "programs": [
+   {
+    "institute": "Tokyo Arts and Space (TOKAS)",
+    "city": "Tokyo",
+    "course": "International Creator Residency Program",
+    "duration": "3 months (period assigned by TOKAS)",
+    "language": "English",
+    "tuition": "None",
+    "entry": "5+ years of practice, not a student",
+    "link": "https://tokyoartsandspace.jp/en/archive/application/2026/20260430-317.html",
+    "note": "6 creators a year, 2 per period; no commercial activity allowed during the stay",
+    "photo": null
+   }
+  ],
+  "fit": "Suits media artists or designers with interactive work who want fully paid time in Tokyo to research and show at an open studio. Games are not named, and the five-year practice rule is the hard part.",
+  "sources": [
+   {
+    "label": "TOKAS ICR 2027 open call",
+    "url": "https://tokyoartsandspace.jp/en/archive/application/2026/20260430-317.html"
+   },
+   {
+    "label": "ICR 2027 outline (PDF)",
+    "url": "https://www.tokyoartsandspace.jp/static/file/open%20call/Residency/2027/Outline_ICR2027.pdf"
+   }
+  ],
+  "unconfirmed": [
+   "Dates of the 2028 call",
+   "Whether game or interactive work is accepted as media art or design"
+  ],
+  "plan": {
+   "start": "May",
+   "open": [
+    "May",
+    -1
+   ],
+   "close": [
+    "Jun",
+    -1
+   ],
+   "known": {}
+  },
+  "short": "Tokyo Arts and Space",
+  "deadline_iso": null,
+  "group": "exp",
+  "colors": [
+   "#FFFFFF",
+   "#BC002D"
+  ]
+ },
+ {
+  "id": "nodeg-delfina-india",
+  "name": "Delfina Foundation Residency for Artists Based in India",
+  "country": "United Kingdom",
+  "region_label": "London, UK",
+  "kind": "Residency",
+  "card_line": "Twelve weeks in London with flights, a room, £40 (≈₹4,700) a day and a materials budget, for India-based artists",
+  "level": "12-week residency",
+  "funding": "Fully funded",
+  "funding_note": "Supported by the Charles Wallace India Trust and the Inlaks Shivdasani Foundation. Flights, visa fees, housing, daily allowance, travel pass and materials are covered.",
+  "stipend": "£40 (≈₹4,700) per day living allowance plus £1,200 (≈₹1.42 lakh) materials budget",
+  "covers": [
+   {
+    "item": "Travel",
+    "detail": "Return economy flight, UK airport transfers, London travel pass"
+   },
+   {
+    "item": "Visa",
+    "detail": "Visa fees reimbursed"
+   },
+   {
+    "item": "Living",
+    "detail": "£40 (≈₹4,700) per day"
+   },
+   {
+    "item": "Production",
+    "detail": "£1,200 (≈₹1.42 lakh) materials budget"
+   },
+   {
+    "item": "Housing",
+    "detail": "Single bedroom at Delfina House, shared with up to 8 residents"
+   }
+  ],
+  "eligibility": [
+   {
+    "item": "Academic minimum",
+    "detail": "None stated"
+   },
+   {
+    "item": "Work experience",
+    "detail": "Must be a contemporary visual artist able to explain the benefit to you and your local network"
+   },
+   {
+    "item": "Language",
+    "detail": "Confident spoken English; interviews in English"
+   },
+   {
+    "item": "Age",
+    "detail": "Under 40"
+   },
+   {
+    "item": "Portfolio",
+    "detail": "Online application with work samples"
+   }
+  ],
+  "academic_min": "None stated",
+  "above_70": null,
+  "cycle": {
+   "intake": "5 Jan to 28 Mar 2027 (last call)",
+   "opens": "Unconfirmed",
+   "deadline": "5 Apr 2026 (last call)",
+   "status": "Closed for this cycle"
+  },
+  "how_to_apply": [
+   "Watch Delfina Foundation, Charles Wallace India Trust and Inlaks for the next India open call",
+   "Read the guidance notes",
+   "Submit the online application form"
+  ],
+  "programs": [
+   {
+    "institute": "Delfina Foundation",
+    "city": "London",
+    "course": "Open call for artists based in India",
+    "duration": "12 weeks",
+    "language": "English",
+    "tuition": "None",
+    "entry": "Indian, living in India, under 40, no CWIT grant in last 5 years, no earlier Inlaks overseas award",
+    "link": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf",
+    "note": "Programme of studio visits, mentoring and crits",
+    "photo": null
+   }
+  ],
+  "fit": "Suits Indian contemporary visual artists and is fully paid, with no degree asked. Game makers fit only if their work reads as art practice: experimental, interactive or narrative pieces rather than commercial titles.",
+  "sources": [
+   {
+    "label": "Delfina India open call guidance notes 2026",
+    "url": "https://www.delfinafoundation.com/wp-content/uploads/media/2026_Guidance_Notes_Delfina_Foundation_India.pdf"
+   }
+  ],
+  "unconfirmed": [
+   "Whether the call repeats for 2028 and its dates",
+   "Whether digital or game-based practice is accepted"
+  ],
+  "plan": {
+   "start": "Jan",
+   "open": null,
+   "close": [
+    "Apr",
+    -1
+   ],
+   "known": {}
+  },
+  "short": "Delfina Foundation India",
+  "deadline_iso": null,
+  "group": "exp",
+  "colors": [
+   "#012169",
+   "#FF9933",
+   "#138808"
+  ]
  }
 ];
+window.MASTERS_BY_EXPERIENCE = [
+ {
+  "institute": "National Film and Television School (NFTS)",
+  "course": "Games Design and Development (MFA, 2 years)",
+  "city": "UK (campus town Unconfirmed)",
+  "rule": "Will consider applicants who do not have a degree if they have an impressive portfolio, a creative track record or an alternative qualification; games development experience welcome but not essential.",
+  "link": "https://nfts.co.uk/games-design-and-development",
+  "funding_without_degree": "NFTS says its funding is for UK citizens meeting residency rules and points international applicants to its funding guide; no international scholarship is listed. International fee £27,600 (≈₹32.7 lakh) a year (Jan 2027 intake). Chevening needs an undergraduate degree, so it cannot pay for this."
+ },
+ {
+  "institute": "Falmouth University",
+  "course": "Game Design MA (1 year, Penryn)",
+  "city": "Penryn, UK",
+  "rule": "Typical applicants hold a 2:2 degree or above, or equivalent experience; learning from work or self-study in the last five years can count through Accreditation of Prior Learning (APL). One portfolio link with about three pieces of work.",
+  "link": "https://www.falmouth.ac.uk/study/postgraduate/game-design",
+  "funding_without_degree": "No international scholarship named on the course page, only a general postgraduate funding page. International fee £19,950 (≈₹23.7 lakh) (2026-27 and 2027-28). No official source found of a full scholarship for applicants admitted without a degree."
+ },
+ {
+  "institute": "Aalto University",
+  "course": "Game Design and Development, Master of Arts (Art and Design)",
+  "city": "Espoo, Finland",
+  "rule": "'Other eligibility' for Master of Arts programmes: applicants without a higher education degree can apply on 'sufficient knowledge and skills, gained by means of other studies and/or work experience', backed by a CV plus study and work certificates. Not usable if you hold or will hold a bachelor's by 31 July 2027. Autumn 2027 applications 7 Dec 2026–5 Jan 2027, documents by 12 Jan 2027.",
+  "link": "https://www.aalto.fi/en/admission-services/other-eligibility-for-higher-education-field-of-art-and-design",
+  "funding_without_degree": "Unconfirmed: the programme page could not be read, so tuition, scholarships and whether they apply to this route were not checked."
+ }
+];
+window.RATES_NOTE = "₹ at x-rates.com mid-market rates, 23 Dec 2026";

@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "institute": "National Film and Television School (NFTS)",
+      "course": "Games Design and Development (MFA, 2 years)",
+      "city": "UK (campus town Unconfirmed)",
+      "rule": "Will consider applicants who do not have a degree if they have an impressive portfolio, a creative track record or an alternative qualification; games development experience welcome but not essential.",
+      "link": "https://nfts.co.uk/games-design-and-development",
+      "funding_without_degree": "NFTS says its funding is for UK citizens meeting residency rules and points international applicants to its funding guide; no international scholarship is listed. International fee £27,600 a year (Jan 2027 intake). Chevening needs an undergraduate degree, so it cannot pay for this."
+    },
+    {
+      "institute": "Falmouth University",
+      "course": "Game Design MA (1 year, Penryn)",
+      "city": "Penryn, UK",
+      "rule": "Typical applicants hold a 2:2 degree or above, or equivalent experience; learning from work or self-study in the last five years can count through Accreditation of Prior Learning (APL). One portfolio link with about three pieces of work.",
+      "link": "https://www.falmouth.ac.uk/study/postgraduate/game-design",
+      "funding_without_degree": "No international scholarship named on the course page, only a general postgraduate funding page. International fee £19,950 (2026-27 and 2027-28). No official source found of a full scholarship for applicants admitted without a degree."
+    },
+    {
+      "institute": "Aalto University",
+      "course": "Game Design and Development, Master of Arts (Art and Design)",
+      "city": "Espoo, Finland",
+      "rule": "'Other eligibility' for Master of Arts programmes: applicants without a higher education degree can apply on 'sufficient knowledge and skills, gained by means of other studies and/or work experience', backed by a CV plus study and work certificates. Not usable if you hold or will hold a bachelor's by 31 July 2027. Autumn 2027 applications 7 Dec 2026–5 Jan 2027, documents by 12 Jan 2027.",
+      "link": "https://www.aalto.fi/en/admission-services/other-eligibility-for-higher-education-field-of-art-and-design",
+      "funding_without_degree": "Unconfirmed: the programme page could not be read, so tuition, scholarships and whether they apply to this route were not checked."
+    }
+  ]
+}

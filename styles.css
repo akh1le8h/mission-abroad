@@ -295,3 +295,17 @@ h1, h2, .card h3, .dl .days, .stats dd, .kpi .v.big { font-family: var(--display
   .prog { grid-template-columns: 1fr; }
   .prog-body { padding: 0 4px 4px; }
 }
+
+/* Experience section */
+.pill.kind { background: var(--ink); color: var(--paper); }
+.mx { margin-top: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-3); padding: 20px 22px; }
+.mx h3 { font-family: var(--display); font-size: 1.15rem; font-weight: 700; margin-bottom: 6px; }
+.mx-row { display: grid; grid-template-columns: 260px minmax(0, 1fr) minmax(0, 1fr); gap: 20px; padding: 14px 0; border-top: 1px solid var(--line); }
+.mx-row:first-of-type { border-top: 0; }
+.mx-name { display: grid; gap: 2px; font-weight: 650; }
+.mx-name a { text-decoration: none; }
+.mx-name a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.mx-name span { color: var(--ink-3); font-weight: 550; font-size: .9rem; }
+.mx-row p { margin: 0; color: var(--ink-2); font-size: .93rem; }
+.mx-row .mx-fund { color: var(--ink-3); }
+@media (max-width: 900px) { .mx-row { grid-template-columns: 1fr; gap: 6px; } }
